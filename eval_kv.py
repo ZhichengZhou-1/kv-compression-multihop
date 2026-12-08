@@ -86,6 +86,7 @@ def build_prompt_parts(tokenizer, document):
         [{"role": "user", "content": INSTRUCTION + document + separator}],
         add_generation_prompt=True,
         tokenize=False,
+        enable_thinking=False,  # Qwen3 thinks by default; the flag is ignored by Qwen2.5 and Llama templates
     )
     context, question_suffix = text.split(separator)
     return context, question_suffix
@@ -100,7 +101,8 @@ NO_CONTROL_SETS = ("none", "all")
 QUESTION_KEYS = ("hop1", "hop2", "two_hop")
 BACKWARD_KEYS = ("b_hop1", "b_hop2", "b_two_hop")
 EVICTION_SEED_STRIDE = 1_000_003  # larger than any item id, so draws never collide across items and seeds
-# Extra wordings of the single-hop questions, filled from item["entities"]; the gold answer is unchanged.
+# Extra wordings of the single-hop questions for data without an item["paraphrases"] field, filled from
+# item["entities"]; the gold answer is unchanged.
 PARAPHRASES = {
     "hop1_p1": ("hop1", "Who is the father of {a}?"),
     "hop1_p2": ("hop1", "What is the name of {a}'s father?"),
@@ -378,8 +380,9 @@ def run_questions(model, tokenizer, cache, item, question_suffix, context_length
     template = COT_QUESTION_TEMPLATE if cot else QUESTION_TEMPLATE
     questions = [(key, item[key]["q"], item[key]["a"], True) for key in order + (BACKWARD_KEYS if backward else ())]
     if paraphrases:
-        questions += [(key, q.format(**item["entities"]), item[src]["a"], False)
-                      for key, (src, q) in PARAPHRASES.items()]
+        # Items from generate_relations.py carry their own wordings; older data uses PARAPHRASES.
+        paras = item.get("paraphrases") or {k: (src, q.format(**item["entities"])) for k, (src, q) in PARAPHRASES.items()}
+        questions += [(key, q, item[src]["a"], False) for key, (src, q) in paras.items()]
     result = {}
     for key, question, gold, direct_lp in questions:
         gold_ids = tokenizer.encode(gold, return_tensors="pt", add_special_tokens=False)

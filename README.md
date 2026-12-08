@@ -76,6 +76,19 @@ Regenerate the dataset (optional; `data/two_hop.jsonl` is already included and g
 python generate_data.py --out data/two_hop.jsonl --tokenizer Qwen/Qwen2.5-1.5B-Instruct
 ```
 
+`generate_relations.py` builds `data/two_hop_relations.jsonl`: four more relation families (`father_work_inv`,
+`mother_city`, `manager_school`, `mentor_birthplace`) next to `father_work`, each with its own paraphrased
+questions. `summarize.py --by relation` splits results by family:
+
+```bash
+python generate_relations.py --relations all --n-items 10 --out data/two_hop_relations.jsonl --tokenizer Qwen/Qwen2.5-7B-Instruct
+python summarize.py results/relations_evict_7b_cot.jsonl results/relations_kivi_7b_cot.jsonl --by relation
+```
+
+Qwen3-8B runs use `--model Qwen/Qwen3-8B`; `eval_kv.py` turns its thinking mode off. `jobs.sh` has the exact
+Slurm submissions behind the `relations_*`, `restore_kivi2_320*`, `kivi4k_320` and `sweep_qwen3_8b_cot_*` results,
+and `progress.py` shows how far they are.
+
 Run directly on a GPU machine:
 
 ```bash

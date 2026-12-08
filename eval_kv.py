@@ -42,6 +42,9 @@ Extra flags:
     --question-order   order in which the three questions are asked, e.g. two_hop:hop2:hop1 (default hop1:hop2:two_hop)
     --attn-probe       record, for hop2 and two_hop, the attention the question tokens pay to each fact and to the
                        restored positions, and the norm of the cached keys relative to the full cache (under "probe")
+    --eviction-seed    another random draw for rand<r> (default 0 = the original draw, seeded by the item id)
+    --backward         also ask the backward questions b_hop1, b_hop2, b_two_hop (C given, answer A), after the
+                       forward ones; needs data from generate_data.py that has them (e.g. data/templates/*.jsonl)
 
 Usage:
     python eval_kv.py --data data/two_hop.jsonl --n-per-config 5 --conditions full nocontext
@@ -95,6 +98,8 @@ RESTORE_SETS = ("fact1", "fact2", "both", "after", "bothafter", "afterearly", "a
                 "prefix", "none", "all")
 NO_CONTROL_SETS = ("none", "all")
 QUESTION_KEYS = ("hop1", "hop2", "two_hop")
+BACKWARD_KEYS = ("b_hop1", "b_hop2", "b_two_hop")
+EVICTION_SEED_STRIDE = 1_000_003  # larger than any item id, so draws never collide across items and seeds
 # Extra wordings of the single-hop questions, filled from item["entities"]; the gold answer is unchanged.
 PARAPHRASES = {
     "hop1_p1": ("hop1", "Who is the father of {a}?"),
@@ -367,11 +372,11 @@ def prefill(model, context_ids, press=None):
 
 
 def run_questions(model, tokenizer, cache, item, question_suffix, context_length, max_new_tokens, cot,
-                  order=QUESTION_KEYS, paraphrases=False, probe_sets=None, originals=None):
+                  order=QUESTION_KEYS, paraphrases=False, backward=False, probe_sets=None, originals=None):
     # gold_logprob is always the direct-answer log-prob (QUESTION_TEMPLATE), even in CoT mode; paraphrased
     # questions only get the log-prob under their own (CoT) prompt.
     template = COT_QUESTION_TEMPLATE if cot else QUESTION_TEMPLATE
-    questions = [(key, item[key]["q"], item[key]["a"], True) for key in order]
+    questions = [(key, item[key]["q"], item[key]["a"], True) for key in order + (BACKWARD_KEYS if backward else ())]
     if paraphrases:
         questions += [(key, q.format(**item["entities"]), item[src]["a"], False)
                       for key, (src, q) in PARAPHRASES.items()]
@@ -414,14 +419,16 @@ def parse_condition(cond):
 
 @torch.inference_mode()
 def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order=QUESTION_KEYS, paraphrases=False,
-                  attn_probe=False):
+                  attn_probe=False, eviction_seed=0, backward=False):
     rows = []
+    # Seed 0 keeps the original draw (seeded by the item id); other seeds give independent draws.
+    draw_seed = item["id"] + EVICTION_SEED_STRIDE * eviction_seed
     context, question_suffix = build_prompt_parts(tokenizer, item["context"])
     context_ids = tokenizer.encode(context, return_tensors="pt", add_special_tokens=False)
     n_ctx = context_ids.shape[1]
     full_entries = n_ctx * model.config.num_hidden_layers * model.config.num_key_value_heads
     spans = document_token_spans(tokenizer, context, item["context"], item)
-    ask = dict(order=order, paraphrases=paraphrases)
+    ask = dict(order=order, paraphrases=paraphrases, backward=backward)
 
     def probe_sets(restored=()):
         # Positions only line up with the full cache when nothing is evicted, so the probe is for full/quant only.
@@ -448,7 +455,7 @@ def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order
             from kvpress import RandomPress
 
             ratio = float(base[4:])
-            torch.manual_seed(item["id"])
+            torch.manual_seed(draw_seed)
             cache = prefill(model, context_ids, RandomPress(compression_ratio=ratio))
             stats = {"kv_fraction": kv_entries(cache) / full_entries}
             res = run_questions(model, tokenizer, cache, item, question_suffix, n_ctx, max_new_tokens, cot, **ask)
@@ -456,6 +463,8 @@ def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order
             name, ratio = press_match.group(1), float(press_match.group(2))
             press = make_press(name, ratio)
             if name == "h2o":  # needs the attention weights during prefill
+                if torch.cuda.is_available():
+                    torch.cuda.empty_cache()  # eager attention over ~4.4k tokens needs ~2 GB contiguous per layer
                 model.set_attn_implementation("eager")
             try:
                 cache = prefill(model, context_ids, press)
@@ -484,7 +493,7 @@ def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order
 
             sets = None
             if base.startswith("rand"):
-                evict_random(full_cache, float(base[4:]), keep, seed=item["id"])
+                evict_random(full_cache, float(base[4:]), keep, seed=draw_seed)
                 stats["kv_fraction"] = kv_entries(full_cache) / full_entries
             else:
                 key_mode, value_mode, bits = parse_quant(base)
@@ -512,6 +521,10 @@ def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order
                "seconds": round(time.time() - t0, 2)}
         if tuple(order) != QUESTION_KEYS:
             row["question_order"] = list(order)
+        if eviction_seed and base.startswith("rand"):
+            row["eviction_seed"] = eviction_seed
+        if "template" in item:
+            row["template"] = item["template"]
         rows.append(row)
     return rows
 
@@ -533,6 +546,10 @@ def main():
                         help="order of the three questions, e.g. two_hop:hop2:hop1 (commas also work)")
     parser.add_argument("--attn-probe", action="store_true",
                         help="record attention to the facts and key-norm ratios (full and quantization conditions)")
+    parser.add_argument("--eviction-seed", type=int, default=0,
+                        help="random draw for rand<r> conditions; 0 reproduces the original runs")
+    parser.add_argument("--backward", action="store_true",
+                        help="also ask the backward questions (b_hop1, b_hop2, b_two_hop) from the same cache")
     args = parser.parse_args()
     order = tuple(re.split(r"[,:]", args.question_order))  # ":" also works inside sbatch --export
     if sorted(order) != sorted(QUESTION_KEYS):
@@ -553,6 +570,10 @@ def main():
                 seen[key] += 1
                 kept.append(it)
         items = kept
+    if args.backward and not all(all(k in it for k in BACKWARD_KEYS) for it in items):
+        parser.error("--backward needs data with b_hop1/b_hop2/b_two_hop (generate it with generate_data.py)")
+    if args.paraphrases and any(it.get("template", "father_work") != "father_work" for it in items):
+        parser.error("--paraphrases only has wordings for the father_work template")
 
     # Resume: skip (id, condition) pairs that are already in the output file.
     done = set()
@@ -588,7 +609,8 @@ def main():
             if not todo:
                 continue
             for row in evaluate_item(model, tokenizer, item, todo, args.max_new_tokens, args.cot, order=order,
-                                     paraphrases=args.paraphrases, attn_probe=args.attn_probe):
+                                     paraphrases=args.paraphrases, attn_probe=args.attn_probe,
+                                     eviction_seed=args.eviction_seed, backward=args.backward):
                 f.write(json.dumps(row) + "\n")
             f.flush()
             if (i + 1) % 20 == 0:

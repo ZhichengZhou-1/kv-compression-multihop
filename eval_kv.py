@@ -45,6 +45,9 @@ Extra flags:
     --eviction-seed    another random draw for rand<r> (default 0 = the original draw, seeded by the item id)
     --backward         also ask the backward questions b_hop1, b_hop2, b_two_hop (C given, answer A), after the
                        forward ones; needs data from generate_data.py that has them (e.g. data/templates/*.jsonl)
+    --given-bridge     also ask the two-hop question with fact 1 stated in it (key given_b), e.g. "Iris Lunby's
+                       father is Nolan Orvski. Where does Iris Lunby's father work?": the bridge entity B is given,
+                       so only the second lookup has to come from the cache
 
 Usage:
     python eval_kv.py --data data/two_hop.jsonl --n-per-config 5 --conditions full nocontext
@@ -374,7 +377,8 @@ def prefill(model, context_ids, press=None):
 
 
 def run_questions(model, tokenizer, cache, item, question_suffix, context_length, max_new_tokens, cot,
-                  order=QUESTION_KEYS, paraphrases=False, backward=False, probe_sets=None, originals=None):
+                  order=QUESTION_KEYS, paraphrases=False, backward=False, given_bridge=False, probe_sets=None,
+                  originals=None):
     # gold_logprob is always the direct-answer log-prob (QUESTION_TEMPLATE), even in CoT mode; paraphrased
     # questions only get the log-prob under their own (CoT) prompt.
     template = COT_QUESTION_TEMPLATE if cot else QUESTION_TEMPLATE
@@ -383,6 +387,9 @@ def run_questions(model, tokenizer, cache, item, question_suffix, context_length
         # Items from generate_relations.py carry their own wordings; older data uses PARAPHRASES.
         paras = item.get("paraphrases") or {k: (src, q.format(**item["entities"])) for k, (src, q) in PARAPHRASES.items()}
         questions += [(key, q, item[src]["a"], False) for key, (src, q) in paras.items()]
+    if given_bridge:
+        fact1 = item["context"][slice(*item["fact1_span"])]
+        questions.append(("given_b", f"{fact1} {item['two_hop']['q']}", item["two_hop"]["a"], True))
     result = {}
     for key, question, gold, direct_lp in questions:
         gold_ids = tokenizer.encode(gold, return_tensors="pt", add_special_tokens=False)
@@ -422,7 +429,7 @@ def parse_condition(cond):
 
 @torch.inference_mode()
 def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order=QUESTION_KEYS, paraphrases=False,
-                  attn_probe=False, eviction_seed=0, backward=False):
+                  attn_probe=False, eviction_seed=0, backward=False, given_bridge=False):
     rows = []
     # Seed 0 keeps the original draw (seeded by the item id); other seeds give independent draws.
     draw_seed = item["id"] + EVICTION_SEED_STRIDE * eviction_seed
@@ -431,7 +438,7 @@ def evaluate_item(model, tokenizer, item, conditions, max_new_tokens, cot, order
     n_ctx = context_ids.shape[1]
     full_entries = n_ctx * model.config.num_hidden_layers * model.config.num_key_value_heads
     spans = document_token_spans(tokenizer, context, item["context"], item)
-    ask = dict(order=order, paraphrases=paraphrases, backward=backward)
+    ask = dict(order=order, paraphrases=paraphrases, backward=backward, given_bridge=given_bridge)
 
     def probe_sets(restored=()):
         # Positions only line up with the full cache when nothing is evicted, so the probe is for full/quant only.
@@ -553,6 +560,8 @@ def main():
                         help="random draw for rand<r> conditions; 0 reproduces the original runs")
     parser.add_argument("--backward", action="store_true",
                         help="also ask the backward questions (b_hop1, b_hop2, b_two_hop) from the same cache")
+    parser.add_argument("--given-bridge", action="store_true",
+                        help="also ask the two-hop question with fact 1 stated in it (key given_b)")
     args = parser.parse_args()
     order = tuple(re.split(r"[,:]", args.question_order))  # ":" also works inside sbatch --export
     if sorted(order) != sorted(QUESTION_KEYS):
@@ -613,7 +622,8 @@ def main():
                 continue
             for row in evaluate_item(model, tokenizer, item, todo, args.max_new_tokens, args.cot, order=order,
                                      paraphrases=args.paraphrases, attn_probe=args.attn_probe,
-                                     eviction_seed=args.eviction_seed, backward=args.backward):
+                                     eviction_seed=args.eviction_seed, backward=args.backward,
+                                     given_bridge=args.given_bridge):
                 f.write(json.dumps(row) + "\n")
             f.flush()
             if (i + 1) % 20 == 0:

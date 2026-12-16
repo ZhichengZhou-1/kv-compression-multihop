@@ -1,0 +1,1201 @@
+task,condition,id,question,gold,location,correct,exact,report,truncated,marker,n_ctx_tokens,n_generated
+1,full,101968,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,76
+1,full,102103,Where is Mary?,hallway,hallway,True,False,True,False,True,42,76
+1,full,102583,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,70
+2,full,205172,Where is the football?,bedroom,,False,False,False,False,True,42,150
+1,full,100708,Where is Mary?,bedroom,bedroom,True,True,True,False,True,42,83
+1,full,101023,Where is Mary?,hallway,hallway,True,True,True,False,True,42,73
+1,full,101143,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,59
+1,full,100813,Where is Daniel?,kitchen,kitchen,True,False,True,False,True,42,85
+1,full,100408,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,43,67
+1,full,100618,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,43,71
+1,full,100288,Where is John?,kitchen,kitchen,True,False,True,False,True,43,78
+1,full,101758,Where is Sandra?,bedroom,,False,False,False,False,True,43,67
+1,full,102868,Where is John?,office,office,True,False,True,False,True,43,87
+1,full,100138,Where is Mary?,kitchen,kitchen,True,False,True,False,True,44,74
+1,full,101743,Where is John?,hallway,hallway,True,True,True,False,True,44,62
+1,full,102283,Where is Sandra?,office,office,True,False,True,False,True,44,77
+1,full,100078,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,44,73
+1,full,100153,Where is John?,bedroom,,False,False,True,True,False,44,160
+1,full,101548,Where is Mary?,bathroom,bathroom,True,False,True,False,True,44,77
+2,full,204305,Where is the football?,bedroom,,False,False,False,False,True,45,153
+1,full,102463,Where is Sandra?,garden,garden,True,True,True,False,True,45,85
+1,full,101773,Where is Sandra?,office,office,True,False,True,False,True,46,152
+2,full,204095,Where is the football?,office,,False,False,True,True,False,54,160
+1,full,100246,Where is John?,bathroom,bathroom,True,False,True,False,True,54,123
+2,full,203375,Where is the apple?,garden,office,False,False,False,False,True,54,150
+1,full,102511,Where is John?,bathroom,bathroom,True,False,True,False,True,54,95
+1,full,102886,Where is Daniel?,bathroom,,False,False,False,False,True,54,94
+1,full,100471,Where is Daniel?,garden,garden,True,False,True,False,True,55,153
+1,full,101101,Where is Sandra?,garden,garden,True,False,True,False,True,56,75
+1,full,101416,Where is Mary?,office,office,True,False,True,False,True,56,88
+1,full,101671,Where is Mary?,kitchen,kitchen,True,True,True,False,True,56,83
+1,full,102766,Where is Mary?,hallway,hallway,True,False,True,False,True,56,129
+1,full,102001,Where is Daniel?,office,,False,False,False,False,True,56,74
+2,full,200244,Where is the milk?,bedroom,bedroom,True,True,True,False,True,56,131
+2,full,205316,Where is the football?,kitchen,bathroom,False,False,False,False,True,56,146
+1,full,102646,Where is Daniel?,hallway,hallway,True,False,True,False,True,56,76
+1,full,101281,Where is John?,kitchen,kitchen,True,False,True,False,True,56,77
+1,full,102301,Where is Daniel?,bathroom,bathroom,True,False,True,False,True,57,64
+1,full,101656,Where is John?,bathroom,bathroom,True,False,True,False,True,57,99
+1,full,102796,Where is Daniel?,office,office,True,True,True,False,True,57,111
+1,full,102901,Where is Mary?,bathroom,bathroom,True,False,True,False,True,57,122
+1,full,100846,Where is Daniel?,garden,,False,False,False,False,True,57,113
+2,full,202238,Where is the football?,bedroom,,False,False,False,False,True,58,117
+1,full,102496,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,58,117
+2,full,204181,Where is the milk?,kitchen,,False,False,True,True,False,58,160
+2,full,201212,Where is the apple?,bedroom,,False,False,True,True,False,59,160
+1,full,101941,Where is Sandra?,hallway,hallway,True,False,True,False,True,59,116
+1,full,101266,Where is Sandra?,hallway,hallway,True,False,True,False,True,59,70
+3,full,302592,Where was the football before the bedroom?,office,,False,False,False,False,True,59,138
+1,full,100906,Where is Mary?,bathroom,bathroom,True,False,True,False,True,59,124
+2,full,201006,Where is the apple?,garden,garden,True,True,True,False,True,65,144
+2,full,202465,Where is the milk?,bedroom,bedroom,True,True,True,False,True,67,118
+1,full,100309,Where is Mary?,office,office,True,True,True,False,True,67,124
+1,full,102574,Where is John?,bedroom,,False,False,False,False,True,68,72
+1,full,101914,Where is John?,kitchen,,False,False,False,False,True,68,134
+1,full,101899,Where is Mary?,bedroom,bedroom,True,True,True,False,True,68,140
+1,full,102679,Where is John?,garden,,False,False,True,True,False,69,160
+1,full,101449,Where is Daniel?,hallway,hallway,True,False,True,False,True,69,84
+1,full,100189,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,69,127
+1,full,100639,Where is Daniel?,hallway,hallway,True,False,True,False,True,69,98
+1,full,102319,Where is John?,office,,False,False,True,True,False,69,160
+1,full,101404,Where is Daniel?,bedroom,bedroom,True,False,True,False,True,69,127
+1,full,102214,Where is John?,bathroom,bathroom,True,True,True,False,True,70,88
+1,full,101044,Where is John?,hallway,hallway,True,False,True,False,True,70,89
+1,full,102154,Where is Daniel?,office,office,True,False,True,False,True,70,96
+1,full,102379,Where is Sandra?,garden,,False,False,False,False,True,70,49
+2,full,204698,Where is the football?,hallway,hallway,True,True,True,False,True,70,142
+1,full,100204,Where is Daniel?,bathroom,,False,False,False,False,True,70,130
+1,full,100804,Where is Sandra?,bedroom,,False,False,False,False,True,71,59
+1,full,102274,Where is John?,office,office,True,True,True,False,True,71,109
+1,full,101509,Where is Daniel?,bathroom,bathroom,True,False,True,False,True,72,144
+1,full,101389,Where is John?,bedroom,bedroom,True,True,True,False,True,72,118
+1,full,100399,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,74,66
+1,full,102742,Where is Daniel?,hallway,hallway,True,False,True,False,True,78,124
+1,full,100687,Where is John?,bathroom,bathroom,True,True,True,False,True,80,78
+1,full,100597,Where is Mary?,bathroom,bathroom,True,False,True,False,True,80,90
+1,full,101377,Where is John?,garden,,False,False,False,False,True,81,128
+2,full,203783,Where is the apple?,bedroom,,False,False,False,False,True,82,132
+1,full,102967,Where is John?,bathroom,bathroom,True,False,True,False,True,82,140
+1,full,101437,Where is John?,garden,garden,True,True,True,False,True,82,87
+3,full,311096,Where was the apple before the bathroom?,hallway,,False,False,True,True,False,82,160
+1,full,102937,Where is Mary?,bedroom,bedroom,True,True,True,False,True,83,57
+1,full,102337,Where is John?,bathroom,,False,False,True,True,False,83,160
+1,full,102232,Where is Sandra?,office,office,True,False,True,False,True,83,55
+1,full,102037,Where is Sandra?,hallway,hallway,True,False,True,False,True,83,128
+2,full,204288,Where is the football?,office,kitchen,False,False,False,False,True,83,113
+1,full,102247,Where is John?,office,,False,False,True,True,False,83,160
+1,full,101332,Where is Mary?,garden,garden,True,True,True,False,True,83,114
+1,full,100492,Where is Mary?,garden,,False,False,True,True,False,84,160
+1,full,101137,Where is Sandra?,bathroom,,False,False,False,False,True,84,58
+1,full,101227,Where is Mary?,garden,garden,True,False,True,False,True,84,134
+2,full,201472,Where is the milk?,hallway,,False,False,False,True,True,84,160
+1,full,102787,Where is Daniel?,office,office,True,True,True,False,True,84,92
+1,full,102832,Where is John?,kitchen,kitchen,True,False,True,False,True,85,147
+1,full,101167,Where is Mary?,office,,False,False,True,True,False,85,160
+1,full,101242,Where is Daniel?,hallway,,False,False,False,False,True,85,59
+2,full,202551,Where is the football?,garden,bathroom,False,False,False,True,True,86,160
+1,full,100282,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,87,120
+2,full,200327,Where is the football?,kitchen,,False,False,True,True,False,92,160
+2,full,200224,Where is the milk?,office,,False,False,True,True,False,93,160
+1,full,102025,Where is Mary?,kitchen,kitchen,True,False,True,False,True,93,61
+2,full,200014,Where is the football?,hallway,,False,False,True,True,False,93,160
+2,full,203655,Where is the football?,garden,,False,False,True,True,False,94,160
+1,full,100555,Where is Sandra?,bedroom,bedroom,True,True,True,False,True,94,136
+2,full,202586,Where is the football?,office,,False,False,True,True,False,94,160
+1,full,102565,Where is Mary?,bedroom,bedroom,True,True,True,False,True,94,136
+1,full,102370,Where is Sandra?,garden,,False,False,False,False,True,94,68
+2,full,201944,Where is the milk?,office,hallway,False,False,False,False,True,94,140
+2,full,205126,Where is the apple?,bedroom,,False,False,True,True,False,94,160
+1,full,100840,Where is John?,bathroom,bathroom,True,True,True,False,True,94,90
+2,full,205195,Where is the milk?,hallway,,False,False,False,True,False,95,160
+1,full,102400,Where is Sandra?,office,office,True,False,True,False,True,95,84
+1,full,100225,Where is Mary?,bathroom,bathroom,True,True,True,False,True,95,87
+2,full,205009,Where is the football?,bedroom,,False,False,True,True,False,95,160
+1,full,102535,Where is John?,kitchen,,False,False,False,False,True,95,113
+1,full,100375,Where is Mary?,bedroom,,False,False,True,True,False,96,160
+1,full,100075,Where is Daniel?,bedroom,bedroom,True,False,True,False,True,96,146
+1,full,102865,Where is Sandra?,office,office,True,False,True,False,True,96,155
+2,full,200771,Where is the football?,bedroom,,False,False,True,True,False,96,160
+1,full,100705,Where is John?,hallway,,False,False,False,True,True,96,160
+1,full,101500,Where is John?,hallway,,False,False,False,False,True,97,142
+1,full,101065,Where is Sandra?,bedroom,,False,False,False,False,True,97,67
+2,full,201805,Where is the football?,garden,kitchen,False,False,False,False,True,97,151
+1,full,101695,Where is Sandra?,bedroom,,False,False,False,False,True,97,60
+1,full,100450,Where is Daniel?,kitchen,,False,False,True,True,False,97,160
+1,full,100180,Where is Sandra?,hallway,hallway,True,True,True,False,True,97,84
+1,full,102985,Where is Mary?,garden,garden,True,False,True,False,True,97,77
+2,full,204980,Where is the milk?,kitchen,kitchen,True,True,True,False,True,98,110
+2,full,200656,Where is the milk?,bedroom,,False,False,True,True,False,98,160
+2,full,201906,Where is the apple?,garden,garden,True,True,True,False,True,98,137
+1,full,100240,Where is Daniel?,office,office,True,False,True,False,True,98,99
+3,full,309057,Where was the football before the bedroom?,garden,garden,True,True,True,False,True,98,134
+1,full,102490,Where is Daniel?,kitchen,kitchen,True,False,True,False,True,98,64
+2,full,205156,Where is the football?,hallway,,False,False,True,True,False,98,160
+2,full,204748,Where is the football?,garden,,False,False,True,True,False,98,160
+2,full,202348,Where is the apple?,hallway,bathroom,False,False,False,False,True,99,137
+2,full,203611,Where is the apple?,garden,,False,False,True,True,False,100,160
+2,full,203855,Where is the football?,bedroom,,False,False,True,True,False,106,160
+2,full,202220,Where is the milk?,garden,bathroom,False,False,False,False,True,107,152
+2,full,204789,Where is the football?,kitchen,garden,False,False,False,False,True,109,54
+2,full,204405,Where is the football?,bathroom,,False,False,True,True,False,109,160
+2,full,202170,Where is the football?,garden,,False,False,True,True,False,109,160
+2,full,202018,Where is the apple?,kitchen,kitchen,True,True,True,False,True,110,142
+2,full,205277,Where is the football?,garden,,False,False,False,True,False,110,160
+2,full,202278,Where is the apple?,kitchen,,False,False,True,True,False,111,160
+2,full,202143,Where is the apple?,bedroom,,False,False,True,True,False,112,160
+2,full,202391,Where is the milk?,hallway,,False,False,True,True,False,114,160
+2,full,200062,Where is the milk?,garden,,False,False,True,True,False,117,160
+2,full,204551,Where is the football?,kitchen,,False,False,True,True,False,117,160
+2,full,203355,Where is the milk?,bedroom,,False,False,True,True,False,118,160
+2,full,202980,Where is the milk?,kitchen,,False,False,True,True,False,118,160
+2,full,200411,Where is the milk?,hallway,,False,False,True,True,False,118,160
+2,full,200607,Where is the football?,bedroom,,False,False,True,True,False,118,160
+2,full,203500,Where is the football?,garden,,False,False,True,True,False,119,160
+2,full,201617,Where is the football?,office,,False,False,True,True,False,120,160
+2,full,204170,Where is the apple?,kitchen,,False,False,True,True,False,122,160
+2,full,201362,Where is the apple?,hallway,,False,False,True,True,False,122,160
+2,full,204574,Where is the apple?,office,,False,False,True,True,False,127,160
+2,full,205231,Where is the football?,bedroom,,False,False,True,True,False,130,160
+2,full,203881,Where is the apple?,garden,,False,False,True,True,False,130,160
+3,full,306573,Where was the apple before the garden?,hallway,,False,False,True,True,False,131,160
+2,full,201301,Where is the apple?,kitchen,,False,False,True,True,False,134,160
+3,full,304893,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,134,138
+2,full,200912,Where is the football?,office,office,True,True,True,False,True,135,98
+2,full,201065,Where is the milk?,office,,False,False,True,True,False,136,160
+2,full,204002,Where is the apple?,bathroom,,False,False,True,True,False,136,160
+2,full,200480,Where is the apple?,kitchen,kitchen,True,True,True,False,True,139,77
+3,full,308460,Where was the apple before the office?,garden,garden,True,True,True,False,True,142,126
+2,full,200087,Where is the milk?,garden,garden,True,True,True,False,True,142,102
+2,full,200501,Where is the milk?,kitchen,kitchen,True,True,True,False,True,146,144
+2,full,203839,Where is the apple?,office,,False,False,True,True,False,146,160
+2,full,202839,Where is the apple?,office,,False,False,True,True,False,147,160
+2,full,201731,Where is the football?,bathroom,,False,False,True,True,False,148,160
+2,full,203084,Where is the apple?,office,,False,False,True,True,False,148,160
+2,full,202815,Where is the apple?,hallway,garden,False,False,False,False,True,152,110
+2,full,203217,Where is the milk?,garden,,False,False,False,True,False,153,160
+2,full,203011,Where is the apple?,bedroom,,False,False,True,True,False,154,160
+3,full,309308,Where was the milk before the bathroom?,bedroom,,False,False,True,True,False,155,160
+2,full,203411,Where is the football?,garden,,False,False,True,True,False,158,160
+2,full,202105,Where is the apple?,hallway,,False,False,True,True,False,159,160
+2,full,204920,Where is the football?,garden,kitchen,False,False,False,False,True,160,80
+2,full,204691,Where is the milk?,hallway,,False,False,True,True,False,160,160
+3,full,301984,Where was the milk before the garden?,kitchen,bedroom,False,False,False,False,True,162,123
+2,full,204820,Where is the apple?,bedroom,,False,False,True,True,False,163,160
+2,full,201170,Where is the apple?,office,bedroom,False,False,False,False,True,163,158
+3,full,305101,Where was the apple before the bathroom?,office,garden,False,False,False,False,True,166,147
+2,full,201530,Where is the football?,bedroom,,False,False,True,True,False,167,160
+2,full,200700,Where is the football?,bedroom,,False,False,True,True,False,168,160
+2,full,204869,Where is the milk?,garden,garden,True,True,True,False,True,171,65
+2,full,200386,Where is the apple?,bathroom,garden,False,False,False,False,True,171,110
+2,full,204627,Where is the football?,office,office,True,True,True,False,True,172,109
+2,full,202623,Where is the football?,bathroom,,False,False,True,True,False,174,160
+2,full,201255,Where is the football?,bathroom,,False,False,False,False,True,174,94
+3,full,301749,Where was the football before the kitchen?,hallway,bathroom,False,False,False,False,True,175,120
+2,full,200758,Where is the football?,bathroom,hallway,False,False,False,False,True,175,80
+2,full,200177,Where is the apple?,kitchen,kitchen,True,True,True,False,True,175,72
+3,full,311682,Where was the apple before the bathroom?,hallway,,False,False,True,True,False,177,160
+2,full,200810,Where is the apple?,kitchen,kitchen,True,True,True,False,True,179,67
+2,full,205263,Where is the apple?,office,kitchen,False,False,False,False,True,179,145
+2,full,203978,Where is the football?,kitchen,,False,False,True,True,False,180,160
+2,full,202662,Where is the apple?,bedroom,,False,False,False,True,False,181,160
+2,full,201979,Where is the football?,bedroom,bedroom,True,True,True,False,True,183,126
+2,full,200311,Where is the milk?,kitchen,,False,False,True,True,False,185,160
+2,full,201590,Where is the milk?,hallway,bathroom,False,False,False,False,True,189,145
+3,full,305935,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,191,86
+3,full,307254,Where was the milk before the kitchen?,bedroom,bedroom,True,True,True,False,True,193,96
+3,full,312915,Where was the football before the hallway?,bedroom,kitchen,False,False,False,False,True,193,133
+3,full,308399,Where was the milk before the bedroom?,garden,kitchen,False,False,False,False,True,194,105
+3,full,312345,Where was the milk before the hallway?,bathroom,,False,False,True,True,False,195,160
+2,full,204666,Where is the apple?,bedroom,,False,False,False,True,False,200,160
+3,full,312033,Where was the football before the kitchen?,bedroom,bedroom,True,True,True,False,True,201,93
+3,full,309618,Where was the apple before the bedroom?,office,,False,False,True,True,False,201,160
+3,full,309583,Where was the football before the garden?,bathroom,,False,False,True,True,False,208,160
+2,full,203336,Where is the apple?,garden,,False,False,True,True,False,210,160
+2,full,203596,Where is the football?,garden,,False,False,True,True,False,211,160
+3,full,300737,Where was the apple before the bathroom?,bedroom,hallway,False,False,False,False,True,215,73
+3,full,312292,Where was the apple before the bathroom?,kitchen,,False,False,False,True,False,215,160
+2,full,205051,Where is the milk?,garden,garden,True,True,True,False,True,218,150
+3,full,314966,Where was the milk before the hallway?,bathroom,bathroom,True,True,True,False,True,220,150
+3,full,301207,Where was the milk before the office?,hallway,,False,False,False,True,False,220,160
+3,full,300470,Where was the apple before the kitchen?,office,garden,False,False,False,False,True,220,83
+3,full,309671,Where was the milk before the kitchen?,bathroom,kitchen,False,False,False,False,True,230,156
+3,full,307818,Where was the football before the hallway?,garden,,False,False,False,True,False,230,160
+3,full,305138,Where was the milk before the bedroom?,garden,office,False,False,False,False,True,231,139
+2,full,200212,Where is the milk?,bedroom,,False,False,True,True,False,232,160
+3,full,304153,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,238,160
+3,full,303453,Where was the milk before the garden?,bedroom,,False,False,False,False,True,242,155
+3,full,309957,Where was the milk before the office?,bedroom,hallway,False,False,False,False,True,245,81
+2,full,204146,Where is the football?,bedroom,bedroom,True,True,True,False,True,246,68
+3,full,303970,Where was the apple before the hallway?,bathroom,kitchen,False,False,False,False,True,250,119
+3,full,300189,Where was the apple before the bedroom?,garden,,False,False,True,True,False,255,160
+3,full,305458,Where was the milk before the hallway?,bedroom,,False,False,True,True,False,262,160
+3,full,308581,Where was the football before the bathroom?,office,,False,False,False,True,False,263,160
+3,full,306732,Where was the football before the office?,kitchen,,False,False,False,True,True,265,160
+3,full,300042,Where was the apple before the hallway?,office,,False,False,True,True,False,269,160
+3,full,310135,Where was the apple before the bedroom?,hallway,hallway,True,True,True,False,True,273,91
+3,full,314137,Where was the milk before the garden?,hallway,,False,False,True,True,False,276,160
+3,full,311165,Where was the milk before the bathroom?,office,,False,False,False,True,False,277,160
+3,full,301903,Where was the apple before the kitchen?,garden,,False,False,False,False,True,278,104
+3,full,307082,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,281,93
+3,full,315338,Where was the football before the office?,bedroom,hallway,False,False,False,False,True,281,145
+2,full,204464,Where is the apple?,garden,garden,True,True,True,False,True,283,82
+3,full,309754,Where was the football before the bedroom?,kitchen,,False,False,False,True,False,288,160
+3,full,312743,Where was the milk before the garden?,hallway,,False,False,True,True,False,291,160
+3,full,308356,Where was the football before the bedroom?,garden,,False,False,False,True,False,291,160
+3,full,313726,Where was the milk before the hallway?,bathroom,kitchen,False,False,False,False,True,297,137
+3,full,307889,Where was the apple before the bedroom?,office,garden,False,False,False,False,True,298,153
+3,full,310377,Where was the apple before the office?,kitchen,bedroom,False,False,False,False,True,300,120
+3,full,300321,Where was the football before the garden?,hallway,,False,False,True,True,False,300,160
+3,full,306081,Where was the milk before the bedroom?,office,garden,False,False,False,False,True,301,118
+3,full,302263,Where was the football before the hallway?,garden,bedroom,False,False,False,False,True,303,152
+3,full,301532,Where was the milk before the bedroom?,bathroom,,False,False,False,False,True,303,89
+3,full,306692,Where was the apple before the garden?,kitchen,kitchen,True,True,True,False,True,312,114
+3,full,311439,Where was the apple before the hallway?,bedroom,,False,False,False,False,True,312,143
+3,full,302587,Where was the milk before the office?,bathroom,,False,False,False,True,False,314,160
+3,full,310254,Where was the milk before the bathroom?,garden,kitchen,False,False,False,False,True,314,124
+3,full,303234,Where was the football before the kitchen?,hallway,bedroom,False,False,False,False,True,314,121
+3,full,312676,Where was the apple before the bedroom?,hallway,hallway,True,True,True,False,True,316,138
+3,full,302449,Where was the apple before the bathroom?,bedroom,,False,False,False,True,False,321,160
+3,full,315153,Where was the milk before the bedroom?,hallway,kitchen,False,False,False,False,True,324,116
+3,full,300980,Where was the milk before the office?,bathroom,,False,False,False,True,False,325,160
+3,full,314271,Where was the football before the bedroom?,garden,,False,False,False,True,False,328,160
+3,full,308842,Where was the milk before the office?,garden,,False,False,False,True,False,337,160
+3,full,302981,Where was the apple before the office?,bathroom,bathroom,True,True,True,False,True,342,95
+3,full,307941,Where was the apple before the bathroom?,garden,kitchen,False,False,False,False,True,344,151
+3,full,302214,Where was the football before the hallway?,bathroom,,False,False,True,True,False,344,160
+3,full,306290,Where was the milk before the bathroom?,office,,False,False,True,True,False,365,160
+3,full,301450,Where was the football before the kitchen?,bedroom,,False,False,True,True,False,397,160
+3,full,301090,Where was the apple before the bathroom?,kitchen,office,False,False,False,False,True,423,109
+3,full,304118,Where was the football before the hallway?,garden,,False,False,True,True,False,435,160
+3,full,313324,Where was the milk before the bathroom?,hallway,,False,False,False,True,False,471,160
+3,full,305069,Where was the milk before the bedroom?,hallway,,False,False,True,True,False,477,160
+3,full,307739,Where was the apple before the office?,garden,,False,False,True,True,False,485,160
+3,full,300432,Where was the football before the office?,garden,,False,False,False,True,False,495,160
+3,full,301377,Where was the milk before the bathroom?,garden,kitchen,False,False,False,False,True,495,72
+3,full,300137,Where was the apple before the office?,kitchen,office,False,False,False,False,True,499,121
+3,full,303367,Where was the apple before the bedroom?,hallway,bathroom,False,False,False,False,True,508,105
+3,full,307479,Where was the milk before the bedroom?,garden,,False,False,True,True,False,515,160
+3,full,315295,Where was the football before the garden?,hallway,,False,False,False,True,False,527,160
+3,full,308687,Where was the football before the office?,bedroom,,False,False,False,True,True,528,160
+3,full,315668,Where was the apple before the office?,hallway,kitchen,False,False,False,False,True,565,142
+3,full,309169,Where was the football before the garden?,bathroom,hallway,False,False,False,False,True,568,105
+3,full,302719,Where was the football before the office?,bathroom,,False,False,True,True,False,580,160
+3,full,306961,Where was the football before the hallway?,garden,,False,False,False,True,False,584,160
+3,full,311546,Where was the football before the bathroom?,kitchen,,False,False,False,True,False,585,160
+3,full,300572,Where was the apple before the kitchen?,bathroom,,False,False,True,True,False,603,160
+3,full,303653,Where was the football before the bedroom?,garden,bathroom,False,False,False,False,True,632,119
+3,full,304391,Where was the football before the kitchen?,office,,False,False,True,True,False,637,160
+3,full,309552,Where was the apple before the bathroom?,bedroom,,False,False,False,True,False,659,160
+3,full,305829,Where was the apple before the bedroom?,bathroom,,False,False,False,True,False,666,160
+3,full,312544,Where was the apple before the garden?,kitchen,,False,False,False,True,False,680,160
+3,full,314388,Where was the apple before the hallway?,bathroom,garden,False,False,False,False,True,755,73
+3,full,302396,Where was the milk before the kitchen?,bathroom,,False,False,True,True,False,782,160
+3,full,300705,Where was the football before the hallway?,bathroom,,False,False,False,True,False,785,160
+3,full,313931,Where was the football before the bathroom?,hallway,,False,False,True,True,False,788,160
+3,full,310623,Where was the milk before the kitchen?,office,office,True,True,True,False,True,824,151
+3,full,304570,Where was the football before the bedroom?,hallway,,False,False,True,True,False,863,160
+3,full,301675,Where was the milk before the bathroom?,office,,False,False,True,True,False,891,160
+3,full,306556,Where was the milk before the bathroom?,office,,False,False,True,True,False,950,160
+3,full,315556,Where was the milk before the bedroom?,hallway,kitchen,False,False,False,False,True,1319,90
+1,rand0.25,101968,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,53
+1,rand0.25,102103,Where is Mary?,hallway,hallway,True,False,True,False,True,42,84
+1,rand0.25,102583,Where is Mary?,bathroom,,False,False,False,False,True,42,133
+2,rand0.25,205172,Where is the football?,bedroom,,False,False,False,False,True,42,142
+1,rand0.25,100708,Where is Mary?,bedroom,bedroom,True,True,True,False,True,42,44
+1,rand0.25,101023,Where is Mary?,hallway,hallway,True,True,True,False,True,42,62
+1,rand0.25,101143,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,56
+1,rand0.25,100813,Where is Daniel?,kitchen,kitchen,True,True,True,False,True,42,74
+1,rand0.25,100408,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,43,55
+1,rand0.25,100618,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,43,62
+1,rand0.25,100288,Where is John?,kitchen,kitchen,True,False,True,False,True,43,101
+1,rand0.25,101758,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,43,36
+1,rand0.25,102868,Where is John?,office,office,True,False,True,False,True,43,58
+1,rand0.25,100138,Where is Mary?,kitchen,kitchen,True,True,True,False,True,44,62
+1,rand0.25,101743,Where is John?,hallway,hallway,True,False,True,False,True,44,8
+1,rand0.25,102283,Where is Sandra?,office,office,True,False,True,False,True,44,88
+1,rand0.25,100078,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,44,76
+1,rand0.25,100153,Where is John?,bedroom,,False,False,True,False,True,44,145
+1,rand0.25,101548,Where is Mary?,bathroom,bathroom,True,False,True,False,True,44,87
+2,rand0.25,204305,Where is the football?,bedroom,,False,False,False,False,True,45,151
+1,rand0.25,102463,Where is Sandra?,garden,garden,True,True,True,False,True,45,84
+1,rand0.25,101773,Where is Sandra?,office,office,True,True,True,False,True,46,130
+2,rand0.25,204095,Where is the football?,office,,False,False,True,True,False,54,160
+1,rand0.25,100246,Where is John?,bathroom,bathroom,True,True,True,False,True,54,99
+2,rand0.25,203375,Where is the apple?,garden,office,False,False,False,False,True,54,139
+1,rand0.25,102511,Where is John?,bathroom,bathroom,True,True,True,False,True,54,149
+1,rand0.25,102886,Where is Daniel?,bathroom,bathroom,True,True,True,False,True,54,102
+1,rand0.25,100471,Where is Daniel?,garden,garden,True,True,True,False,True,55,115
+1,rand0.25,101101,Where is Sandra?,garden,,False,False,False,False,True,56,82
+1,rand0.25,101416,Where is Mary?,office,,False,False,False,False,True,56,106
+1,rand0.25,101671,Where is Mary?,kitchen,kitchen,True,True,True,False,True,56,131
+1,rand0.25,102766,Where is Mary?,hallway,,False,False,False,False,True,56,142
+1,rand0.25,102001,Where is Daniel?,office,,False,False,False,False,True,56,139
+2,rand0.25,200244,Where is the milk?,bedroom,bedroom,True,False,True,False,True,56,96
+2,rand0.25,205316,Where is the football?,kitchen,kitchen,True,True,True,False,True,56,94
+1,rand0.25,102646,Where is Daniel?,hallway,hallway,True,False,True,False,True,56,71
+1,rand0.25,101281,Where is John?,kitchen,kitchen,True,True,True,False,True,56,85
+1,rand0.25,102301,Where is Daniel?,bathroom,bathroom,True,True,True,False,True,57,63
+1,rand0.25,101656,Where is John?,bathroom,bathroom,True,True,True,False,True,57,44
+1,rand0.25,102796,Where is Daniel?,office,office,True,True,True,False,True,57,87
+1,rand0.25,102901,Where is Mary?,bathroom,office,False,False,False,False,True,57,104
+1,rand0.25,100846,Where is Daniel?,garden,garden,True,True,True,False,True,57,99
+2,rand0.25,202238,Where is the football?,bedroom,,False,False,False,False,True,58,39
+1,rand0.25,102496,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,58,86
+2,rand0.25,204181,Where is the milk?,kitchen,kitchen,True,False,True,False,True,58,131
+2,rand0.25,201212,Where is the apple?,bedroom,,False,False,False,True,True,59,160
+1,rand0.25,101941,Where is Sandra?,hallway,hallway,True,True,True,False,True,59,62
+1,rand0.25,101266,Where is Sandra?,hallway,,False,False,False,False,True,59,45
+3,rand0.25,302592,Where was the football before the bedroom?,office,,False,False,True,True,False,59,160
+1,rand0.25,100906,Where is Mary?,bathroom,bathroom,True,False,True,False,True,59,133
+2,rand0.25,201006,Where is the apple?,garden,garden,True,True,True,False,True,65,97
+2,rand0.25,202465,Where is the milk?,bedroom,bedroom,True,True,True,False,True,67,89
+1,rand0.25,100309,Where is Mary?,office,office,True,True,True,False,True,67,93
+1,rand0.25,102574,Where is John?,bedroom,bedroom,True,False,True,False,True,68,96
+1,rand0.25,101914,Where is John?,kitchen,kitchen,True,False,True,False,True,68,67
+1,rand0.25,101899,Where is Mary?,bedroom,bedroom,True,True,True,False,True,68,99
+1,rand0.25,102679,Where is John?,garden,garden,True,True,True,False,True,69,136
+1,rand0.25,101449,Where is Daniel?,hallway,hallway,True,True,True,False,True,69,94
+1,rand0.25,100189,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,69,92
+1,rand0.25,100639,Where is Daniel?,hallway,hallway,True,True,True,False,True,69,107
+1,rand0.25,102319,Where is John?,office,office,True,True,True,False,True,69,77
+1,rand0.25,101404,Where is Daniel?,bedroom,bedroom,True,False,True,False,True,69,103
+1,rand0.25,102214,Where is John?,bathroom,bathroom,True,True,True,False,True,70,98
+1,rand0.25,101044,Where is John?,hallway,hallway,True,False,True,False,True,70,76
+1,rand0.25,102154,Where is Daniel?,office,office,True,False,True,False,True,70,67
+1,rand0.25,102379,Where is Sandra?,garden,,False,False,False,False,True,70,46
+2,rand0.25,204698,Where is the football?,hallway,hallway,True,False,True,False,True,70,96
+1,rand0.25,100204,Where is Daniel?,bathroom,bathroom,True,False,True,False,True,70,52
+1,rand0.25,100804,Where is Sandra?,bedroom,bedroom,True,True,True,False,True,71,76
+1,rand0.25,102274,Where is John?,office,office,True,False,True,False,True,71,101
+1,rand0.25,101509,Where is Daniel?,bathroom,,False,False,False,False,True,72,59
+1,rand0.25,101389,Where is John?,bedroom,office,False,False,False,False,True,72,101
+1,rand0.25,100399,Where is Sandra?,bathroom,,False,False,False,False,True,74,114
+1,rand0.25,102742,Where is Daniel?,hallway,,False,False,True,True,False,78,160
+1,rand0.25,100687,Where is John?,bathroom,bathroom,True,True,True,False,True,80,105
+1,rand0.25,100597,Where is Mary?,bathroom,bathroom,True,True,True,False,True,80,71
+1,rand0.25,101377,Where is John?,garden,garden,True,True,True,False,True,81,73
+2,rand0.25,203783,Where is the apple?,bedroom,,False,False,False,False,True,82,98
+1,rand0.25,102967,Where is John?,bathroom,bathroom,True,True,True,False,True,82,65
+1,rand0.25,101437,Where is John?,garden,garden,True,True,True,False,True,82,86
+3,rand0.25,311096,Where was the apple before the bathroom?,hallway,,False,False,True,True,False,82,160
+1,rand0.25,102937,Where is Mary?,bedroom,bedroom,True,True,True,False,True,83,49
+1,rand0.25,102337,Where is John?,bathroom,bathroom,True,False,True,False,True,83,124
+1,rand0.25,102232,Where is Sandra?,office,office,True,True,True,False,True,83,54
+1,rand0.25,102037,Where is Sandra?,hallway,hallway,True,False,True,False,True,83,123
+2,rand0.25,204288,Where is the football?,office,,False,False,False,True,True,83,160
+1,rand0.25,102247,Where is John?,office,,False,False,True,True,False,83,160
+1,rand0.25,101332,Where is Mary?,garden,,False,False,True,True,False,83,160
+1,rand0.25,100492,Where is Mary?,garden,garden,True,False,True,False,True,84,84
+1,rand0.25,101137,Where is Sandra?,bathroom,,False,False,False,False,True,84,55
+1,rand0.25,101227,Where is Mary?,garden,garden,True,True,True,False,True,84,53
+2,rand0.25,201472,Where is the milk?,hallway,hallway,True,True,True,False,True,84,132
+1,rand0.25,102787,Where is Daniel?,office,,False,False,True,True,False,84,160
+1,rand0.25,102832,Where is John?,kitchen,,False,False,True,True,False,85,160
+1,rand0.25,101167,Where is Mary?,office,office,True,True,True,False,True,85,120
+1,rand0.25,101242,Where is Daniel?,hallway,hallway,True,True,True,False,True,85,126
+2,rand0.25,202551,Where is the football?,garden,bathroom,False,False,False,False,True,86,150
+1,rand0.25,100282,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,87,101
+2,rand0.25,200327,Where is the football?,kitchen,garden,False,False,False,False,True,92,145
+2,rand0.25,200224,Where is the milk?,office,,False,False,False,True,False,93,160
+1,rand0.25,102025,Where is Mary?,kitchen,kitchen,True,True,True,False,True,93,115
+2,rand0.25,200014,Where is the football?,hallway,,False,False,True,True,False,93,160
+2,rand0.25,203655,Where is the football?,garden,garden,True,False,True,False,True,94,159
+1,rand0.25,100555,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,94,120
+2,rand0.25,202586,Where is the football?,office,kitchen,False,False,False,False,True,94,146
+1,rand0.25,102565,Where is Mary?,bedroom,bathroom,False,False,False,False,True,94,119
+1,rand0.25,102370,Where is Sandra?,garden,bedroom,False,False,False,False,True,94,69
+2,rand0.25,201944,Where is the milk?,office,hallway,False,False,False,False,True,94,119
+2,rand0.25,205126,Where is the apple?,bedroom,,False,False,True,True,False,94,160
+1,rand0.25,100840,Where is John?,bathroom,bathroom,True,True,True,False,True,94,74
+2,rand0.25,205195,Where is the milk?,hallway,,False,False,False,True,False,95,160
+1,rand0.25,102400,Where is Sandra?,office,office,True,False,True,False,True,95,83
+1,rand0.25,100225,Where is Mary?,bathroom,bathroom,True,False,True,False,True,95,88
+2,rand0.25,205009,Where is the football?,bedroom,bedroom,True,True,True,False,True,95,156
+1,rand0.25,102535,Where is John?,kitchen,,False,False,False,False,True,95,93
+1,rand0.25,100375,Where is Mary?,bedroom,bedroom,True,True,True,False,True,96,150
+1,rand0.25,100075,Where is Daniel?,bedroom,bedroom,True,True,True,False,True,96,137
+1,rand0.25,102865,Where is Sandra?,office,office,True,False,True,False,True,96,154
+2,rand0.25,200771,Where is the football?,bedroom,,False,False,True,True,False,96,160
+1,rand0.25,100705,Where is John?,hallway,,False,False,False,False,True,96,54
+1,rand0.25,101500,Where is John?,hallway,hallway,True,True,True,False,True,97,143
+1,rand0.25,101065,Where is Sandra?,bedroom,,False,False,True,True,False,97,160
+2,rand0.25,201805,Where is the football?,garden,garden,True,True,True,False,True,97,91
+1,rand0.25,101695,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,97,145
+1,rand0.25,100450,Where is Daniel?,kitchen,kitchen,True,False,True,False,True,97,73
+1,rand0.25,100180,Where is Sandra?,hallway,hallway,True,True,True,False,True,97,75
+1,rand0.25,102985,Where is Mary?,garden,garden,True,False,True,False,True,97,73
+2,rand0.25,204980,Where is the milk?,kitchen,kitchen,True,True,True,False,True,98,130
+2,rand0.25,200656,Where is the milk?,bedroom,,False,False,True,True,False,98,160
+2,rand0.25,201906,Where is the apple?,garden,,False,False,False,False,True,98,143
+1,rand0.25,100240,Where is Daniel?,office,office,True,False,True,False,True,98,116
+3,rand0.25,309057,Where was the football before the bedroom?,garden,bedroom,False,False,False,False,True,98,93
+1,rand0.25,102490,Where is Daniel?,kitchen,hallway,False,False,False,False,True,98,141
+2,rand0.25,205156,Where is the football?,hallway,,False,False,False,True,False,98,160
+2,rand0.25,204748,Where is the football?,garden,,False,False,True,True,False,98,160
+2,rand0.25,202348,Where is the apple?,hallway,,False,False,False,True,False,99,160
+2,rand0.25,203611,Where is the apple?,garden,,False,False,False,True,False,100,160
+2,rand0.25,203855,Where is the football?,bedroom,,False,False,False,True,False,106,160
+2,rand0.25,202220,Where is the milk?,garden,,False,False,True,True,False,107,160
+2,rand0.25,204789,Where is the football?,kitchen,garden,False,False,False,False,True,109,140
+2,rand0.25,204405,Where is the football?,bathroom,,False,False,True,True,False,109,160
+2,rand0.25,202170,Where is the football?,garden,garden,True,True,True,False,True,109,144
+2,rand0.25,202018,Where is the apple?,kitchen,,False,False,True,True,False,110,160
+2,rand0.25,205277,Where is the football?,garden,,False,False,True,True,False,110,160
+2,rand0.25,202278,Where is the apple?,kitchen,,False,False,False,True,True,111,160
+2,rand0.25,202143,Where is the apple?,bedroom,,False,False,True,True,False,112,160
+2,rand0.25,202391,Where is the milk?,hallway,,False,False,True,True,False,114,160
+2,rand0.25,200062,Where is the milk?,garden,,False,False,False,True,False,117,160
+2,rand0.25,204551,Where is the football?,kitchen,,False,False,True,True,False,117,160
+2,rand0.25,203355,Where is the milk?,bedroom,,False,False,True,True,False,118,160
+2,rand0.25,202980,Where is the milk?,kitchen,,False,False,True,True,False,118,160
+2,rand0.25,200411,Where is the milk?,hallway,hallway,True,True,True,False,True,118,127
+2,rand0.25,200607,Where is the football?,bedroom,,False,False,True,True,False,118,160
+2,rand0.25,203500,Where is the football?,garden,,False,False,True,True,False,119,160
+2,rand0.25,201617,Where is the football?,office,office,True,True,True,False,True,120,147
+2,rand0.25,204170,Where is the apple?,kitchen,kitchen,True,False,True,False,True,122,141
+2,rand0.25,201362,Where is the apple?,hallway,,False,False,True,True,False,122,160
+2,rand0.25,204574,Where is the apple?,office,,False,False,True,True,False,127,160
+2,rand0.25,205231,Where is the football?,bedroom,bedroom,True,True,True,False,True,130,97
+2,rand0.25,203881,Where is the apple?,garden,,False,False,True,True,False,130,160
+3,rand0.25,306573,Where was the apple before the garden?,hallway,,False,False,True,True,False,131,160
+2,rand0.25,201301,Where is the apple?,kitchen,,False,False,True,True,False,134,160
+3,rand0.25,304893,Where was the milk before the garden?,kitchen,hallway,False,False,False,False,True,134,148
+2,rand0.25,200912,Where is the football?,office,,False,False,True,True,False,135,160
+2,rand0.25,201065,Where is the milk?,office,office,True,True,True,False,True,136,68
+2,rand0.25,204002,Where is the apple?,bathroom,,False,False,True,True,False,136,160
+2,rand0.25,200480,Where is the apple?,kitchen,,False,False,False,False,True,139,68
+3,rand0.25,308460,Where was the apple before the office?,garden,,False,False,False,False,True,142,89
+2,rand0.25,200087,Where is the milk?,garden,,False,False,True,True,False,142,160
+2,rand0.25,200501,Where is the milk?,kitchen,,False,False,True,True,False,146,160
+2,rand0.25,203839,Where is the apple?,office,,False,False,False,False,True,146,69
+2,rand0.25,202839,Where is the apple?,office,,False,False,True,True,False,147,160
+2,rand0.25,201731,Where is the football?,bathroom,,False,False,True,True,False,148,160
+2,rand0.25,203084,Where is the apple?,office,bathroom,False,False,False,False,True,148,55
+2,rand0.25,202815,Where is the apple?,hallway,hallway,True,False,True,False,True,152,125
+2,rand0.25,203217,Where is the milk?,garden,,False,False,True,True,False,153,160
+2,rand0.25,203011,Where is the apple?,bedroom,bedroom,True,True,True,False,True,154,63
+3,rand0.25,309308,Where was the milk before the bathroom?,bedroom,,False,False,False,False,True,155,123
+2,rand0.25,203411,Where is the football?,garden,,False,False,True,True,False,158,160
+2,rand0.25,202105,Where is the apple?,hallway,bathroom,False,False,False,False,True,159,74
+2,rand0.25,204920,Where is the football?,garden,kitchen,False,False,False,False,True,160,158
+2,rand0.25,204691,Where is the milk?,hallway,,False,False,True,True,False,160,160
+3,rand0.25,301984,Where was the milk before the garden?,kitchen,bedroom,False,False,False,False,True,162,93
+2,rand0.25,204820,Where is the apple?,bedroom,,False,False,True,True,False,163,160
+2,rand0.25,201170,Where is the apple?,office,,False,False,False,True,False,163,160
+3,rand0.25,305101,Where was the apple before the bathroom?,office,,False,False,True,True,False,166,160
+2,rand0.25,201530,Where is the football?,bedroom,,False,False,True,True,False,167,160
+2,rand0.25,200700,Where is the football?,bedroom,kitchen,False,False,False,False,True,168,144
+2,rand0.25,204869,Where is the milk?,garden,,False,False,True,True,False,171,160
+2,rand0.25,200386,Where is the apple?,bathroom,,False,False,True,True,False,171,160
+2,rand0.25,204627,Where is the football?,office,office,True,True,True,False,True,172,104
+2,rand0.25,202623,Where is the football?,bathroom,,False,False,True,True,False,174,160
+2,rand0.25,201255,Where is the football?,bathroom,,False,False,True,True,False,174,160
+3,rand0.25,301749,Where was the football before the kitchen?,hallway,,False,False,False,True,False,175,160
+2,rand0.25,200758,Where is the football?,bathroom,,False,False,False,False,True,175,106
+2,rand0.25,200177,Where is the apple?,kitchen,kitchen,True,True,True,False,True,175,99
+3,rand0.25,311682,Where was the apple before the bathroom?,hallway,hallway,True,True,True,False,True,177,152
+2,rand0.25,200810,Where is the apple?,kitchen,garden,False,False,False,False,True,179,6
+2,rand0.25,205263,Where is the apple?,office,office,True,True,True,False,True,179,112
+2,rand0.25,203978,Where is the football?,kitchen,,False,False,False,False,True,180,128
+2,rand0.25,202662,Where is the apple?,bedroom,,False,False,True,True,False,181,160
+2,rand0.25,201979,Where is the football?,bedroom,bedroom,True,False,True,False,True,183,84
+2,rand0.25,200311,Where is the milk?,kitchen,,False,False,True,True,False,185,160
+2,rand0.25,201590,Where is the milk?,hallway,,False,False,True,True,False,189,160
+3,rand0.25,305935,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,191,107
+3,rand0.25,307254,Where was the milk before the kitchen?,bedroom,,False,False,False,False,True,193,91
+3,rand0.25,312915,Where was the football before the hallway?,bedroom,,False,False,True,True,False,193,160
+3,rand0.25,308399,Where was the milk before the bedroom?,garden,,False,False,True,True,False,194,160
+3,rand0.25,312345,Where was the milk before the hallway?,bathroom,,False,False,True,True,False,195,160
+2,rand0.25,204666,Where is the apple?,bedroom,,False,False,True,True,False,200,160
+3,rand0.25,312033,Where was the football before the kitchen?,bedroom,kitchen,False,False,False,False,True,201,124
+3,rand0.25,309618,Where was the apple before the bedroom?,office,hallway,False,False,False,False,True,201,99
+3,rand0.25,309583,Where was the football before the garden?,bathroom,,False,False,False,True,False,208,160
+2,rand0.25,203336,Where is the apple?,garden,,False,False,True,True,False,210,160
+2,rand0.25,203596,Where is the football?,garden,hallway,False,False,False,False,True,211,148
+3,rand0.25,300737,Where was the apple before the bathroom?,bedroom,hallway,False,False,False,False,True,215,72
+3,rand0.25,312292,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,215,160
+2,rand0.25,205051,Where is the milk?,garden,,False,False,True,True,False,218,160
+3,rand0.25,314966,Where was the milk before the hallway?,bathroom,bathroom,True,True,True,False,True,220,98
+3,rand0.25,301207,Where was the milk before the office?,hallway,office,False,False,False,False,True,220,65
+3,rand0.25,300470,Where was the apple before the kitchen?,office,office,True,True,True,False,True,220,126
+3,rand0.25,309671,Where was the milk before the kitchen?,bathroom,kitchen,False,False,False,False,True,230,148
+3,rand0.25,307818,Where was the football before the hallway?,garden,,False,False,False,True,True,230,160
+3,rand0.25,305138,Where was the milk before the bedroom?,garden,bathroom,False,False,False,False,True,231,118
+2,rand0.25,200212,Where is the milk?,bedroom,,False,False,True,True,False,232,160
+3,rand0.25,304153,Where was the apple before the bathroom?,kitchen,bedroom,False,False,False,False,True,238,126
+3,rand0.25,303453,Where was the milk before the garden?,bedroom,,False,False,False,False,True,242,83
+3,rand0.25,309957,Where was the milk before the office?,bedroom,hallway,False,False,False,False,True,245,85
+2,rand0.25,204146,Where is the football?,bedroom,,False,False,True,True,False,246,160
+3,rand0.25,303970,Where was the apple before the hallway?,bathroom,kitchen,False,False,False,False,True,250,137
+3,rand0.25,300189,Where was the apple before the bedroom?,garden,,False,False,True,True,False,255,160
+3,rand0.25,305458,Where was the milk before the hallway?,bedroom,,False,False,True,True,False,262,160
+3,rand0.25,308581,Where was the football before the bathroom?,office,bedroom,False,False,False,False,True,263,153
+3,rand0.25,306732,Where was the football before the office?,kitchen,,False,False,False,True,False,265,160
+3,rand0.25,300042,Where was the apple before the hallway?,office,,False,False,False,True,False,269,160
+3,rand0.25,310135,Where was the apple before the bedroom?,hallway,hallway,True,True,True,False,True,273,95
+3,rand0.25,314137,Where was the milk before the garden?,hallway,,False,False,True,True,False,276,160
+3,rand0.25,311165,Where was the milk before the bathroom?,office,,False,False,True,True,False,277,160
+3,rand0.25,301903,Where was the apple before the kitchen?,garden,,False,False,False,True,False,278,160
+3,rand0.25,307082,Where was the milk before the garden?,kitchen,kitchen,True,False,True,False,True,281,84
+3,rand0.25,315338,Where was the football before the office?,bedroom,,False,False,True,True,False,281,160
+2,rand0.25,204464,Where is the apple?,garden,garden,True,True,True,False,True,283,73
+3,rand0.25,309754,Where was the football before the bedroom?,kitchen,,False,False,False,True,False,288,160
+3,rand0.25,312743,Where was the milk before the garden?,hallway,,False,False,True,True,False,291,160
+3,rand0.25,308356,Where was the football before the bedroom?,garden,bedroom,False,False,False,False,True,291,134
+3,rand0.25,313726,Where was the milk before the hallway?,bathroom,kitchen,False,False,False,False,True,297,72
+3,rand0.25,307889,Where was the apple before the bedroom?,office,,False,False,False,True,False,298,160
+3,rand0.25,310377,Where was the apple before the office?,kitchen,,False,False,False,True,False,300,160
+3,rand0.25,300321,Where was the football before the garden?,hallway,,False,False,True,True,False,300,160
+3,rand0.25,306081,Where was the milk before the bedroom?,office,,False,False,True,True,False,301,160
+3,rand0.25,302263,Where was the football before the hallway?,garden,bedroom,False,False,False,False,True,303,73
+3,rand0.25,301532,Where was the milk before the bedroom?,bathroom,,False,False,True,True,False,303,160
+3,rand0.25,306692,Where was the apple before the garden?,kitchen,,False,False,True,True,False,312,160
+3,rand0.25,311439,Where was the apple before the hallway?,bedroom,hallway,False,False,False,False,True,312,142
+3,rand0.25,302587,Where was the milk before the office?,bathroom,kitchen,False,False,False,False,True,314,98
+3,rand0.25,310254,Where was the milk before the bathroom?,garden,,False,False,True,True,False,314,160
+3,rand0.25,303234,Where was the football before the kitchen?,hallway,,False,False,True,True,False,314,160
+3,rand0.25,312676,Where was the apple before the bedroom?,hallway,,False,False,True,True,False,316,160
+3,rand0.25,302449,Where was the apple before the bathroom?,bedroom,,False,False,True,True,False,321,160
+3,rand0.25,315153,Where was the milk before the bedroom?,hallway,kitchen,False,False,False,False,True,324,108
+3,rand0.25,300980,Where was the milk before the office?,bathroom,,False,False,True,True,False,325,160
+3,rand0.25,314271,Where was the football before the bedroom?,garden,bedroom,False,False,False,False,True,328,99
+3,rand0.25,308842,Where was the milk before the office?,garden,,False,False,True,True,False,337,160
+3,rand0.25,302981,Where was the apple before the office?,bathroom,,False,False,True,True,False,342,160
+3,rand0.25,307941,Where was the apple before the bathroom?,garden,hallway,False,False,False,False,True,344,136
+3,rand0.25,302214,Where was the football before the hallway?,bathroom,hallway,False,False,False,False,True,344,93
+3,rand0.25,306290,Where was the milk before the bathroom?,office,kitchen,False,False,False,False,True,365,139
+3,rand0.25,301450,Where was the football before the kitchen?,bedroom,,False,False,True,True,False,397,160
+3,rand0.25,301090,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,423,160
+3,rand0.25,304118,Where was the football before the hallway?,garden,,False,False,True,True,False,435,160
+3,rand0.25,313324,Where was the milk before the bathroom?,hallway,,False,False,True,True,False,471,160
+3,rand0.25,305069,Where was the milk before the bedroom?,hallway,,False,False,True,True,False,477,160
+3,rand0.25,307739,Where was the apple before the office?,garden,office,False,False,False,False,True,485,116
+3,rand0.25,300432,Where was the football before the office?,garden,bedroom,False,False,False,False,True,495,105
+3,rand0.25,301377,Where was the milk before the bathroom?,garden,,False,False,False,True,False,495,160
+3,rand0.25,300137,Where was the apple before the office?,kitchen,,False,False,False,True,False,499,160
+3,rand0.25,303367,Where was the apple before the bedroom?,hallway,,False,False,True,True,False,508,160
+3,rand0.25,307479,Where was the milk before the bedroom?,garden,,False,False,False,True,False,515,160
+3,rand0.25,315295,Where was the football before the garden?,hallway,,False,False,False,True,False,527,160
+3,rand0.25,308687,Where was the football before the office?,bedroom,,False,False,False,True,False,528,160
+3,rand0.25,315668,Where was the apple before the office?,hallway,,False,False,True,True,False,565,160
+3,rand0.25,309169,Where was the football before the garden?,bathroom,,False,False,True,True,False,568,160
+3,rand0.25,302719,Where was the football before the office?,bathroom,,False,False,True,True,False,580,160
+3,rand0.25,306961,Where was the football before the hallway?,garden,bathroom,False,False,False,False,True,584,156
+3,rand0.25,311546,Where was the football before the bathroom?,kitchen,office,False,False,False,False,True,585,76
+3,rand0.25,300572,Where was the apple before the kitchen?,bathroom,bathroom,True,True,True,False,True,603,126
+3,rand0.25,303653,Where was the football before the bedroom?,garden,bathroom,False,False,False,False,True,632,86
+3,rand0.25,304391,Where was the football before the kitchen?,office,bathroom,False,False,False,False,True,637,147
+3,rand0.25,309552,Where was the apple before the bathroom?,bedroom,,False,False,True,True,False,659,160
+3,rand0.25,305829,Where was the apple before the bedroom?,bathroom,,False,False,False,True,False,666,160
+3,rand0.25,312544,Where was the apple before the garden?,kitchen,,False,False,False,True,False,680,160
+3,rand0.25,314388,Where was the apple before the hallway?,bathroom,bedroom,False,False,False,False,True,755,154
+3,rand0.25,302396,Where was the milk before the kitchen?,bathroom,,False,False,True,True,False,782,160
+3,rand0.25,300705,Where was the football before the hallway?,bathroom,,False,False,False,False,True,785,84
+3,rand0.25,313931,Where was the football before the bathroom?,hallway,hallway,True,False,True,False,True,788,66
+3,rand0.25,310623,Where was the milk before the kitchen?,office,,False,False,False,True,False,824,160
+3,rand0.25,304570,Where was the football before the bedroom?,hallway,bathroom,False,False,False,False,True,863,132
+3,rand0.25,301675,Where was the milk before the bathroom?,office,kitchen,False,False,False,False,True,891,100
+3,rand0.25,306556,Where was the milk before the bathroom?,office,,False,False,False,True,False,950,160
+3,rand0.25,315556,Where was the milk before the bedroom?,hallway,hallway,True,True,True,False,True,1319,75
+1,kivi4,101968,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,76
+1,kivi4,102103,Where is Mary?,hallway,hallway,True,False,True,False,True,42,73
+1,kivi4,102583,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,71
+2,kivi4,205172,Where is the football?,bedroom,,False,False,True,True,False,42,160
+1,kivi4,100708,Where is Mary?,bedroom,bedroom,True,True,True,False,True,42,84
+1,kivi4,101023,Where is Mary?,hallway,hallway,True,False,True,False,True,42,78
+1,kivi4,101143,Where is Mary?,bathroom,bathroom,True,True,True,False,True,42,64
+1,kivi4,100813,Where is Daniel?,kitchen,kitchen,True,False,True,False,True,42,85
+1,kivi4,100408,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,43,73
+1,kivi4,100618,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,43,75
+1,kivi4,100288,Where is John?,kitchen,kitchen,True,False,True,False,True,43,78
+1,kivi4,101758,Where is Sandra?,bedroom,,False,False,False,False,True,43,79
+1,kivi4,102868,Where is John?,office,office,True,False,True,False,True,43,97
+1,kivi4,100138,Where is Mary?,kitchen,kitchen,True,False,True,False,True,44,74
+1,kivi4,101743,Where is John?,hallway,hallway,True,False,True,False,True,44,76
+1,kivi4,102283,Where is Sandra?,office,,False,False,False,False,True,44,72
+1,kivi4,100078,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,44,91
+1,kivi4,100153,Where is John?,bedroom,,False,False,False,False,True,44,114
+1,kivi4,101548,Where is Mary?,bathroom,bathroom,True,False,True,False,True,44,89
+2,kivi4,204305,Where is the football?,bedroom,,False,False,False,True,True,45,160
+1,kivi4,102463,Where is Sandra?,garden,garden,True,False,True,False,True,45,98
+1,kivi4,101773,Where is Sandra?,office,office,True,False,True,False,True,46,98
+2,kivi4,204095,Where is the football?,office,,False,False,True,True,False,54,160
+1,kivi4,100246,Where is John?,bathroom,bathroom,True,False,True,False,True,54,139
+2,kivi4,203375,Where is the apple?,garden,office,False,False,False,False,True,54,107
+1,kivi4,102511,Where is John?,bathroom,,False,False,False,False,True,54,131
+1,kivi4,102886,Where is Daniel?,bathroom,,False,False,False,False,True,54,94
+1,kivi4,100471,Where is Daniel?,garden,garden,True,False,True,False,True,55,85
+1,kivi4,101101,Where is Sandra?,garden,,False,False,False,False,True,56,57
+1,kivi4,101416,Where is Mary?,office,office,True,False,True,False,True,56,99
+1,kivi4,101671,Where is Mary?,kitchen,kitchen,True,True,True,False,True,56,77
+1,kivi4,102766,Where is Mary?,hallway,hallway,True,False,True,False,True,56,129
+1,kivi4,102001,Where is Daniel?,office,,False,False,False,False,True,56,79
+2,kivi4,200244,Where is the milk?,bedroom,bathroom,False,False,False,False,True,56,112
+2,kivi4,205316,Where is the football?,kitchen,kitchen,True,True,True,False,True,56,98
+1,kivi4,102646,Where is Daniel?,hallway,hallway,True,True,True,False,True,56,86
+1,kivi4,101281,Where is John?,kitchen,kitchen,True,False,True,False,True,56,77
+1,kivi4,102301,Where is Daniel?,bathroom,bathroom,True,False,True,False,True,57,75
+1,kivi4,101656,Where is John?,bathroom,bathroom,True,False,True,False,True,57,142
+1,kivi4,102796,Where is Daniel?,office,office,True,False,True,False,True,57,104
+1,kivi4,102901,Where is Mary?,bathroom,bathroom,True,False,True,False,True,57,138
+1,kivi4,100846,Where is Daniel?,garden,garden,True,False,True,False,True,57,116
+2,kivi4,202238,Where is the football?,bedroom,,False,False,False,False,True,58,139
+1,kivi4,102496,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,58,121
+2,kivi4,204181,Where is the milk?,kitchen,kitchen,True,True,True,False,True,58,140
+2,kivi4,201212,Where is the apple?,bedroom,,False,False,True,True,False,59,160
+1,kivi4,101941,Where is Sandra?,hallway,hallway,True,False,True,False,True,59,156
+1,kivi4,101266,Where is Sandra?,hallway,hallway,True,False,True,False,True,59,70
+3,kivi4,302592,Where was the football before the bedroom?,office,,False,False,False,False,True,59,153
+1,kivi4,100906,Where is Mary?,bathroom,bathroom,True,False,True,False,True,59,124
+2,kivi4,201006,Where is the apple?,garden,,False,False,True,True,False,65,160
+2,kivi4,202465,Where is the milk?,bedroom,bedroom,True,True,True,False,True,67,118
+1,kivi4,100309,Where is Mary?,office,office,True,True,True,False,True,67,95
+1,kivi4,102574,Where is John?,bedroom,,False,False,False,False,True,68,80
+1,kivi4,101914,Where is John?,kitchen,kitchen,True,False,True,False,True,68,91
+1,kivi4,101899,Where is Mary?,bedroom,bedroom,True,True,True,False,True,68,83
+1,kivi4,102679,Where is John?,garden,,False,False,True,True,False,69,160
+1,kivi4,101449,Where is Daniel?,hallway,,False,False,False,False,True,69,75
+1,kivi4,100189,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,69,125
+1,kivi4,100639,Where is Daniel?,hallway,hallway,True,False,True,False,True,69,98
+1,kivi4,102319,Where is John?,office,,False,False,False,False,True,69,79
+1,kivi4,101404,Where is Daniel?,bedroom,,False,False,False,False,True,69,122
+1,kivi4,102214,Where is John?,bathroom,bathroom,True,True,True,False,True,70,88
+1,kivi4,101044,Where is John?,hallway,hallway,True,True,True,False,True,70,100
+1,kivi4,102154,Where is Daniel?,office,,False,False,False,False,True,70,102
+1,kivi4,102379,Where is Sandra?,garden,,False,False,False,False,True,70,49
+2,kivi4,204698,Where is the football?,hallway,hallway,True,True,True,False,True,70,112
+1,kivi4,100204,Where is Daniel?,bathroom,,False,False,False,False,True,70,129
+1,kivi4,100804,Where is Sandra?,bedroom,,False,False,False,False,True,71,59
+1,kivi4,102274,Where is John?,office,office,True,True,True,False,True,71,108
+1,kivi4,101509,Where is Daniel?,bathroom,bathroom,True,False,True,False,True,72,138
+1,kivi4,101389,Where is John?,bedroom,bedroom,True,False,True,False,True,72,123
+1,kivi4,100399,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,74,65
+1,kivi4,102742,Where is Daniel?,hallway,hallway,True,False,True,False,True,78,129
+1,kivi4,100687,Where is John?,bathroom,bathroom,True,True,True,False,True,80,78
+1,kivi4,100597,Where is Mary?,bathroom,bathroom,True,False,True,False,True,80,74
+1,kivi4,101377,Where is John?,garden,,False,False,False,False,True,81,128
+2,kivi4,203783,Where is the apple?,bedroom,,False,False,False,False,True,82,141
+1,kivi4,102967,Where is John?,bathroom,bathroom,True,False,True,False,True,82,126
+1,kivi4,101437,Where is John?,garden,garden,True,True,True,False,True,82,99
+3,kivi4,311096,Where was the apple before the bathroom?,hallway,,False,False,False,True,True,82,160
+1,kivi4,102937,Where is Mary?,bedroom,bedroom,True,True,True,False,True,83,56
+1,kivi4,102337,Where is John?,bathroom,,False,False,True,True,False,83,160
+1,kivi4,102232,Where is Sandra?,office,office,True,False,True,False,True,83,55
+1,kivi4,102037,Where is Sandra?,hallway,hallway,True,True,True,False,True,83,132
+2,kivi4,204288,Where is the football?,office,kitchen,False,False,False,False,True,83,114
+1,kivi4,102247,Where is John?,office,,False,False,True,True,False,83,160
+1,kivi4,101332,Where is Mary?,garden,garden,True,True,True,False,True,83,119
+1,kivi4,100492,Where is Mary?,garden,,False,False,True,True,False,84,160
+1,kivi4,101137,Where is Sandra?,bathroom,,False,False,False,False,True,84,58
+1,kivi4,101227,Where is Mary?,garden,garden,True,False,True,False,True,84,80
+2,kivi4,201472,Where is the milk?,hallway,,False,False,True,True,False,84,160
+1,kivi4,102787,Where is Daniel?,office,office,True,False,True,False,True,84,99
+1,kivi4,102832,Where is John?,kitchen,kitchen,True,False,True,False,True,85,147
+1,kivi4,101167,Where is Mary?,office,office,True,False,True,False,True,85,104
+1,kivi4,101242,Where is Daniel?,hallway,hallway,True,False,True,False,True,85,63
+2,kivi4,202551,Where is the football?,garden,,False,False,True,True,False,86,160
+1,kivi4,100282,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,87,120
+2,kivi4,200327,Where is the football?,kitchen,garden,False,False,False,False,True,92,146
+2,kivi4,200224,Where is the milk?,office,,False,False,True,True,False,93,160
+1,kivi4,102025,Where is Mary?,kitchen,kitchen,True,False,True,False,True,93,61
+2,kivi4,200014,Where is the football?,hallway,,False,False,True,True,False,93,160
+2,kivi4,203655,Where is the football?,garden,,False,False,True,True,False,94,160
+1,kivi4,100555,Where is Sandra?,bedroom,,False,False,False,False,True,94,129
+2,kivi4,202586,Where is the football?,office,kitchen,False,False,False,False,True,94,151
+1,kivi4,102565,Where is Mary?,bedroom,bedroom,True,True,True,False,True,94,136
+1,kivi4,102370,Where is Sandra?,garden,,False,False,False,False,True,94,77
+2,kivi4,201944,Where is the milk?,office,hallway,False,False,False,False,True,94,138
+2,kivi4,205126,Where is the apple?,bedroom,,False,False,True,True,False,94,160
+1,kivi4,100840,Where is John?,bathroom,bathroom,True,False,True,False,True,94,103
+2,kivi4,205195,Where is the milk?,hallway,,False,False,False,True,False,95,160
+1,kivi4,102400,Where is Sandra?,office,office,True,False,True,False,True,95,89
+1,kivi4,100225,Where is Mary?,bathroom,bathroom,True,False,True,False,True,95,92
+2,kivi4,205009,Where is the football?,bedroom,,False,False,True,True,False,95,160
+1,kivi4,102535,Where is John?,kitchen,,False,False,False,False,True,95,116
+1,kivi4,100375,Where is Mary?,bedroom,,False,False,True,True,False,96,160
+1,kivi4,100075,Where is Daniel?,bedroom,bedroom,True,False,True,False,True,96,146
+1,kivi4,102865,Where is Sandra?,office,,False,False,False,True,True,96,160
+2,kivi4,200771,Where is the football?,bedroom,,False,False,False,False,True,96,131
+1,kivi4,100705,Where is John?,hallway,hallway,True,False,True,False,True,96,147
+1,kivi4,101500,Where is John?,hallway,,False,False,False,False,True,97,142
+1,kivi4,101065,Where is Sandra?,bedroom,kitchen,False,False,False,False,True,97,80
+2,kivi4,201805,Where is the football?,garden,kitchen,False,False,False,False,True,97,151
+1,kivi4,101695,Where is Sandra?,bedroom,garden,False,False,False,False,True,97,51
+1,kivi4,100450,Where is Daniel?,kitchen,,False,False,True,True,False,97,160
+1,kivi4,100180,Where is Sandra?,hallway,hallway,True,False,True,False,True,97,92
+1,kivi4,102985,Where is Mary?,garden,garden,True,False,True,False,True,97,77
+2,kivi4,204980,Where is the milk?,kitchen,,False,False,False,False,True,98,120
+2,kivi4,200656,Where is the milk?,bedroom,,False,False,True,True,False,98,160
+2,kivi4,201906,Where is the apple?,garden,,False,False,True,True,False,98,160
+1,kivi4,100240,Where is Daniel?,office,office,True,False,True,False,True,98,99
+3,kivi4,309057,Where was the football before the bedroom?,garden,garden,True,True,True,False,True,98,150
+1,kivi4,102490,Where is Daniel?,kitchen,kitchen,True,False,True,False,True,98,64
+2,kivi4,205156,Where is the football?,hallway,,False,False,True,True,False,98,160
+2,kivi4,204748,Where is the football?,garden,,False,False,True,True,False,98,160
+2,kivi4,202348,Where is the apple?,hallway,bathroom,False,False,False,False,True,99,130
+2,kivi4,203611,Where is the apple?,garden,kitchen,False,False,False,False,True,100,150
+2,kivi4,203855,Where is the football?,bedroom,kitchen,False,False,False,False,True,106,102
+2,kivi4,202220,Where is the milk?,garden,,False,False,True,True,False,107,160
+2,kivi4,204789,Where is the football?,kitchen,garden,False,False,False,False,True,109,54
+2,kivi4,204405,Where is the football?,bathroom,,False,False,True,True,False,109,160
+2,kivi4,202170,Where is the football?,garden,,False,False,True,True,False,109,160
+2,kivi4,202018,Where is the apple?,kitchen,kitchen,True,True,True,False,True,110,137
+2,kivi4,205277,Where is the football?,garden,,False,False,False,True,False,110,160
+2,kivi4,202278,Where is the apple?,kitchen,,False,False,True,True,False,111,160
+2,kivi4,202143,Where is the apple?,bedroom,,False,False,True,True,False,112,160
+2,kivi4,202391,Where is the milk?,hallway,,False,False,True,True,False,114,160
+2,kivi4,200062,Where is the milk?,garden,,False,False,True,True,False,117,160
+2,kivi4,204551,Where is the football?,kitchen,,False,False,True,True,False,117,160
+2,kivi4,203355,Where is the milk?,bedroom,,False,False,True,True,False,118,160
+2,kivi4,202980,Where is the milk?,kitchen,,False,False,True,True,False,118,160
+2,kivi4,200411,Where is the milk?,hallway,,False,False,True,True,False,118,160
+2,kivi4,200607,Where is the football?,bedroom,,False,False,True,True,False,118,160
+2,kivi4,203500,Where is the football?,garden,,False,False,True,True,False,119,160
+2,kivi4,201617,Where is the football?,office,,False,False,True,True,False,120,160
+2,kivi4,204170,Where is the apple?,kitchen,,False,False,True,True,False,122,160
+2,kivi4,201362,Where is the apple?,hallway,,False,False,True,True,False,122,160
+2,kivi4,204574,Where is the apple?,office,,False,False,True,True,False,127,160
+2,kivi4,205231,Where is the football?,bedroom,,False,False,True,True,False,130,160
+2,kivi4,203881,Where is the apple?,garden,,False,False,True,True,False,130,160
+3,kivi4,306573,Where was the apple before the garden?,hallway,,False,False,True,True,False,131,160
+2,kivi4,201301,Where is the apple?,kitchen,,False,False,True,True,False,134,160
+3,kivi4,304893,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,134,138
+2,kivi4,200912,Where is the football?,office,office,True,True,True,False,True,135,137
+2,kivi4,201065,Where is the milk?,office,,False,False,True,True,False,136,160
+2,kivi4,204002,Where is the apple?,bathroom,,False,False,True,True,False,136,160
+2,kivi4,200480,Where is the apple?,kitchen,kitchen,True,True,True,False,True,139,130
+3,kivi4,308460,Where was the apple before the office?,garden,garden,True,True,True,False,True,142,121
+2,kivi4,200087,Where is the milk?,garden,garden,True,True,True,False,True,142,153
+2,kivi4,200501,Where is the milk?,kitchen,,False,False,False,False,True,146,142
+2,kivi4,203839,Where is the apple?,office,,False,False,True,True,False,146,160
+2,kivi4,202839,Where is the apple?,office,,False,False,True,True,False,147,160
+2,kivi4,201731,Where is the football?,bathroom,,False,False,True,True,False,148,160
+2,kivi4,203084,Where is the apple?,office,,False,False,True,True,False,148,160
+2,kivi4,202815,Where is the apple?,hallway,garden,False,False,False,False,True,152,110
+2,kivi4,203217,Where is the milk?,garden,,False,False,True,True,False,153,160
+2,kivi4,203011,Where is the apple?,bedroom,,False,False,True,True,False,154,160
+3,kivi4,309308,Where was the milk before the bathroom?,bedroom,,False,False,True,True,False,155,160
+2,kivi4,203411,Where is the football?,garden,garden,True,True,True,False,True,158,124
+2,kivi4,202105,Where is the apple?,hallway,,False,False,False,True,False,159,160
+2,kivi4,204920,Where is the football?,garden,kitchen,False,False,False,False,True,160,87
+2,kivi4,204691,Where is the milk?,hallway,,False,False,True,True,False,160,160
+3,kivi4,301984,Where was the milk before the garden?,kitchen,bedroom,False,False,False,False,True,162,122
+2,kivi4,204820,Where is the apple?,bedroom,,False,False,True,True,False,163,160
+2,kivi4,201170,Where is the apple?,office,bedroom,False,False,False,True,True,163,160
+3,kivi4,305101,Where was the apple before the bathroom?,office,garden,False,False,False,False,True,166,147
+2,kivi4,201530,Where is the football?,bedroom,,False,False,True,True,False,167,160
+2,kivi4,200700,Where is the football?,bedroom,,False,False,True,True,False,168,160
+2,kivi4,204869,Where is the milk?,garden,garden,True,True,True,False,True,171,119
+2,kivi4,200386,Where is the apple?,bathroom,,False,False,True,True,False,171,160
+2,kivi4,204627,Where is the football?,office,hallway,False,False,False,False,True,172,117
+2,kivi4,202623,Where is the football?,bathroom,,False,False,True,True,False,174,160
+2,kivi4,201255,Where is the football?,bathroom,bathroom,True,True,True,False,True,174,67
+3,kivi4,301749,Where was the football before the kitchen?,hallway,,False,False,True,True,False,175,160
+2,kivi4,200758,Where is the football?,bathroom,,False,False,False,True,False,175,160
+2,kivi4,200177,Where is the apple?,kitchen,kitchen,True,True,True,False,True,175,72
+3,kivi4,311682,Where was the apple before the bathroom?,hallway,,False,False,True,True,False,177,160
+2,kivi4,200810,Where is the apple?,kitchen,,False,False,False,False,True,179,67
+2,kivi4,205263,Where is the apple?,office,,False,False,False,True,False,179,160
+2,kivi4,203978,Where is the football?,kitchen,,False,False,True,True,False,180,160
+2,kivi4,202662,Where is the apple?,bedroom,,False,False,True,True,False,181,160
+2,kivi4,201979,Where is the football?,bedroom,bedroom,True,True,True,False,True,183,150
+2,kivi4,200311,Where is the milk?,kitchen,,False,False,True,True,False,185,160
+2,kivi4,201590,Where is the milk?,hallway,bathroom,False,False,False,False,True,189,143
+3,kivi4,305935,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,191,85
+3,kivi4,307254,Where was the milk before the kitchen?,bedroom,bedroom,True,True,True,False,True,193,96
+3,kivi4,312915,Where was the football before the hallway?,bedroom,kitchen,False,False,False,False,True,193,133
+3,kivi4,308399,Where was the milk before the bedroom?,garden,bathroom,False,False,False,False,True,194,132
+3,kivi4,312345,Where was the milk before the hallway?,bathroom,,False,False,True,True,False,195,160
+2,kivi4,204666,Where is the apple?,bedroom,,False,False,False,True,False,200,160
+3,kivi4,312033,Where was the football before the kitchen?,bedroom,bedroom,True,True,True,False,True,201,154
+3,kivi4,309618,Where was the apple before the bedroom?,office,,False,False,True,True,False,201,160
+3,kivi4,309583,Where was the football before the garden?,bathroom,,False,False,True,True,False,208,160
+2,kivi4,203336,Where is the apple?,garden,,False,False,True,True,False,210,160
+2,kivi4,203596,Where is the football?,garden,,False,False,False,True,False,211,160
+3,kivi4,300737,Where was the apple before the bathroom?,bedroom,hallway,False,False,False,False,True,215,73
+3,kivi4,312292,Where was the apple before the bathroom?,kitchen,,False,False,False,True,False,215,160
+2,kivi4,205051,Where is the milk?,garden,garden,True,True,True,False,True,218,154
+3,kivi4,314966,Where was the milk before the hallway?,bathroom,,False,False,True,True,False,220,160
+3,kivi4,301207,Where was the milk before the office?,hallway,,False,False,True,True,False,220,160
+3,kivi4,300470,Where was the apple before the kitchen?,office,garden,False,False,False,False,True,220,99
+3,kivi4,309671,Where was the milk before the kitchen?,bathroom,kitchen,False,False,False,False,True,230,135
+3,kivi4,307818,Where was the football before the hallway?,garden,,False,False,False,True,False,230,160
+3,kivi4,305138,Where was the milk before the bedroom?,garden,office,False,False,False,False,True,231,110
+2,kivi4,200212,Where is the milk?,bedroom,,False,False,True,True,False,232,160
+3,kivi4,304153,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,238,160
+3,kivi4,303453,Where was the milk before the garden?,bedroom,,False,False,False,False,True,242,90
+3,kivi4,309957,Where was the milk before the office?,bedroom,hallway,False,False,False,False,True,245,81
+2,kivi4,204146,Where is the football?,bedroom,bedroom,True,True,True,False,True,246,126
+3,kivi4,303970,Where was the apple before the hallway?,bathroom,kitchen,False,False,False,False,True,250,119
+3,kivi4,300189,Where was the apple before the bedroom?,garden,,False,False,True,True,False,255,160
+3,kivi4,305458,Where was the milk before the hallway?,bedroom,hallway,False,False,False,False,True,262,149
+3,kivi4,308581,Where was the football before the bathroom?,office,bedroom,False,False,False,False,True,263,147
+3,kivi4,306732,Where was the football before the office?,kitchen,,False,False,False,True,False,265,160
+3,kivi4,300042,Where was the apple before the hallway?,office,,False,False,True,True,False,269,160
+3,kivi4,310135,Where was the apple before the bedroom?,hallway,hallway,True,False,True,False,True,273,109
+3,kivi4,314137,Where was the milk before the garden?,hallway,,False,False,True,True,False,276,160
+3,kivi4,311165,Where was the milk before the bathroom?,office,,False,False,False,True,False,277,160
+3,kivi4,301903,Where was the apple before the kitchen?,garden,,False,False,False,False,True,278,146
+3,kivi4,307082,Where was the milk before the garden?,kitchen,bathroom,False,False,False,False,True,281,101
+3,kivi4,315338,Where was the football before the office?,bedroom,kitchen,False,False,False,False,True,281,136
+2,kivi4,204464,Where is the apple?,garden,garden,True,True,True,False,True,283,82
+3,kivi4,309754,Where was the football before the bedroom?,kitchen,,False,False,False,True,False,288,160
+3,kivi4,312743,Where was the milk before the garden?,hallway,kitchen,False,False,False,False,True,291,123
+3,kivi4,308356,Where was the football before the bedroom?,garden,,False,False,False,True,False,291,160
+3,kivi4,313726,Where was the milk before the hallway?,bathroom,kitchen,False,False,False,False,True,297,101
+3,kivi4,307889,Where was the apple before the bedroom?,office,bathroom,False,False,False,False,True,298,87
+3,kivi4,310377,Where was the apple before the office?,kitchen,,False,False,True,True,False,300,160
+3,kivi4,300321,Where was the football before the garden?,hallway,,False,False,True,True,False,300,160
+3,kivi4,306081,Where was the milk before the bedroom?,office,office,True,True,True,False,True,301,128
+3,kivi4,302263,Where was the football before the hallway?,garden,,False,False,True,True,False,303,160
+3,kivi4,301532,Where was the milk before the bedroom?,bathroom,,False,False,False,False,True,303,90
+3,kivi4,306692,Where was the apple before the garden?,kitchen,kitchen,True,True,True,False,True,312,126
+3,kivi4,311439,Where was the apple before the hallway?,bedroom,bedroom,True,True,True,False,True,312,123
+3,kivi4,302587,Where was the milk before the office?,bathroom,hallway,False,False,False,False,True,314,119
+3,kivi4,310254,Where was the milk before the bathroom?,garden,kitchen,False,False,False,False,True,314,113
+3,kivi4,303234,Where was the football before the kitchen?,hallway,,False,False,True,True,False,314,160
+3,kivi4,312676,Where was the apple before the bedroom?,hallway,hallway,True,True,True,False,True,316,138
+3,kivi4,302449,Where was the apple before the bathroom?,bedroom,,False,False,False,True,False,321,160
+3,kivi4,315153,Where was the milk before the bedroom?,hallway,kitchen,False,False,False,False,True,324,117
+3,kivi4,300980,Where was the milk before the office?,bathroom,,False,False,True,True,False,325,160
+3,kivi4,314271,Where was the football before the bedroom?,garden,,False,False,True,True,False,328,160
+3,kivi4,308842,Where was the milk before the office?,garden,,False,False,False,True,False,337,160
+3,kivi4,302981,Where was the apple before the office?,bathroom,bathroom,True,True,True,False,True,342,97
+3,kivi4,307941,Where was the apple before the bathroom?,garden,kitchen,False,False,False,False,True,344,145
+3,kivi4,302214,Where was the football before the hallway?,bathroom,,False,False,False,True,False,344,160
+3,kivi4,306290,Where was the milk before the bathroom?,office,,False,False,False,True,False,365,160
+3,kivi4,301450,Where was the football before the kitchen?,bedroom,,False,False,False,True,False,397,160
+3,kivi4,301090,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,423,160
+3,kivi4,304118,Where was the football before the hallway?,garden,,False,False,True,True,False,435,160
+3,kivi4,313324,Where was the milk before the bathroom?,hallway,,False,False,True,True,False,471,160
+3,kivi4,305069,Where was the milk before the bedroom?,hallway,,False,False,False,True,False,477,160
+3,kivi4,307739,Where was the apple before the office?,garden,kitchen,False,False,False,False,True,485,135
+3,kivi4,300432,Where was the football before the office?,garden,,False,False,False,True,False,495,160
+3,kivi4,301377,Where was the milk before the bathroom?,garden,,False,False,False,True,False,495,160
+3,kivi4,300137,Where was the apple before the office?,kitchen,office,False,False,False,False,True,499,118
+3,kivi4,303367,Where was the apple before the bedroom?,hallway,bathroom,False,False,False,False,True,508,97
+3,kivi4,307479,Where was the milk before the bedroom?,garden,,False,False,False,True,False,515,160
+3,kivi4,315295,Where was the football before the garden?,hallway,kitchen,False,False,False,False,True,527,145
+3,kivi4,308687,Where was the football before the office?,bedroom,garden,False,False,False,False,True,528,155
+3,kivi4,315668,Where was the apple before the office?,hallway,,False,False,False,True,False,565,160
+3,kivi4,309169,Where was the football before the garden?,bathroom,,False,False,False,False,True,568,90
+3,kivi4,302719,Where was the football before the office?,bathroom,bedroom,False,False,False,False,True,580,94
+3,kivi4,306961,Where was the football before the hallway?,garden,bathroom,False,False,False,False,True,584,119
+3,kivi4,311546,Where was the football before the bathroom?,kitchen,,False,False,True,True,False,585,160
+3,kivi4,300572,Where was the apple before the kitchen?,bathroom,,False,False,True,True,False,603,160
+3,kivi4,303653,Where was the football before the bedroom?,garden,,False,False,False,True,False,632,160
+3,kivi4,304391,Where was the football before the kitchen?,office,,False,False,True,True,False,637,160
+3,kivi4,309552,Where was the apple before the bathroom?,bedroom,,False,False,True,True,False,659,160
+3,kivi4,305829,Where was the apple before the bedroom?,bathroom,,False,False,True,True,False,666,160
+3,kivi4,312544,Where was the apple before the garden?,kitchen,,False,False,False,True,False,680,160
+3,kivi4,314388,Where was the apple before the hallway?,bathroom,,False,False,True,True,False,755,160
+3,kivi4,302396,Where was the milk before the kitchen?,bathroom,kitchen,False,False,False,False,True,782,149
+3,kivi4,300705,Where was the football before the hallway?,bathroom,,False,False,True,True,False,785,160
+3,kivi4,313931,Where was the football before the bathroom?,hallway,hallway,True,True,True,False,True,788,133
+3,kivi4,310623,Where was the milk before the kitchen?,office,,False,False,True,True,False,824,160
+3,kivi4,304570,Where was the football before the bedroom?,hallway,,False,False,False,True,False,863,160
+3,kivi4,301675,Where was the milk before the bathroom?,office,,False,False,True,True,False,891,160
+3,kivi4,306556,Where was the milk before the bathroom?,office,,False,False,True,True,False,950,160
+3,kivi4,315556,Where was the milk before the bedroom?,hallway,,False,False,False,True,False,1319,160
+1,kivi2,101968,Where is Mary?,bathroom,bathroom,True,False,True,False,True,42,61
+1,kivi2,102103,Where is Mary?,hallway,hallway,True,True,True,False,True,42,78
+1,kivi2,102583,Where is Mary?,bathroom,bathroom,True,True,True,False,True,42,74
+2,kivi2,205172,Where is the football?,bedroom,,False,False,False,False,True,42,112
+1,kivi2,100708,Where is Mary?,bedroom,bedroom,True,True,True,False,True,42,56
+1,kivi2,101023,Where is Mary?,hallway,hallway,True,True,True,False,True,42,70
+1,kivi2,101143,Where is Mary?,bathroom,bathroom,True,True,True,False,True,42,42
+1,kivi2,100813,Where is Daniel?,kitchen,kitchen,True,True,True,False,True,42,61
+1,kivi2,100408,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,43,52
+1,kivi2,100618,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,43,58
+1,kivi2,100288,Where is John?,kitchen,kitchen,True,False,True,False,True,43,59
+1,kivi2,101758,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,43,60
+1,kivi2,102868,Where is John?,office,office,True,False,True,False,True,43,59
+1,kivi2,100138,Where is Mary?,kitchen,kitchen,True,True,True,False,True,44,73
+1,kivi2,101743,Where is John?,hallway,hallway,True,False,True,False,True,44,51
+1,kivi2,102283,Where is Sandra?,office,office,True,True,True,False,True,44,79
+1,kivi2,100078,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,44,49
+1,kivi2,100153,Where is John?,bedroom,,False,False,False,False,True,44,112
+1,kivi2,101548,Where is Mary?,bathroom,bathroom,True,False,True,False,True,44,73
+2,kivi2,204305,Where is the football?,bedroom,,False,False,False,False,True,45,142
+1,kivi2,102463,Where is Sandra?,garden,garden,True,True,True,False,True,45,80
+1,kivi2,101773,Where is Sandra?,office,office,True,False,True,False,True,46,90
+2,kivi2,204095,Where is the football?,office,office,True,False,True,False,True,54,156
+1,kivi2,100246,Where is John?,bathroom,bathroom,True,False,True,False,True,54,118
+2,kivi2,203375,Where is the apple?,garden,garden,True,True,True,False,True,54,100
+1,kivi2,102511,Where is John?,bathroom,bathroom,True,False,True,False,True,54,108
+1,kivi2,102886,Where is Daniel?,bathroom,bathroom,True,True,True,False,True,54,88
+1,kivi2,100471,Where is Daniel?,garden,,False,False,False,False,True,55,93
+1,kivi2,101101,Where is Sandra?,garden,,False,False,False,False,True,56,57
+1,kivi2,101416,Where is Mary?,office,office,True,True,True,False,True,56,105
+1,kivi2,101671,Where is Mary?,kitchen,kitchen,True,True,True,False,True,56,143
+1,kivi2,102766,Where is Mary?,hallway,hallway,True,False,True,False,True,56,101
+1,kivi2,102001,Where is Daniel?,office,,False,False,False,False,True,56,72
+2,kivi2,200244,Where is the milk?,bedroom,,False,False,True,True,False,56,160
+2,kivi2,205316,Where is the football?,kitchen,bathroom,False,False,False,False,True,56,133
+1,kivi2,102646,Where is Daniel?,hallway,hallway,True,True,True,False,True,56,103
+1,kivi2,101281,Where is John?,kitchen,,False,False,False,False,True,56,100
+1,kivi2,102301,Where is Daniel?,bathroom,bathroom,True,False,True,False,True,57,103
+1,kivi2,101656,Where is John?,bathroom,,False,False,False,False,True,57,94
+1,kivi2,102796,Where is Daniel?,office,office,True,False,True,False,True,57,110
+1,kivi2,102901,Where is Mary?,bathroom,bathroom,True,True,True,False,True,57,99
+1,kivi2,100846,Where is Daniel?,garden,garden,True,False,True,False,True,57,110
+2,kivi2,202238,Where is the football?,bedroom,,False,False,False,False,True,58,112
+1,kivi2,102496,Where is Sandra?,bathroom,,False,False,False,False,True,58,99
+2,kivi2,204181,Where is the milk?,kitchen,kitchen,True,True,True,False,True,58,157
+2,kivi2,201212,Where is the apple?,bedroom,bedroom,True,True,True,False,True,59,133
+1,kivi2,101941,Where is Sandra?,hallway,,False,False,False,False,True,59,119
+1,kivi2,101266,Where is Sandra?,hallway,hallway,True,False,True,False,True,59,83
+3,kivi2,302592,Where was the football before the bedroom?,office,office,True,False,True,False,True,59,121
+1,kivi2,100906,Where is Mary?,bathroom,,False,False,False,False,True,59,136
+2,kivi2,201006,Where is the apple?,garden,,False,False,True,True,False,65,160
+2,kivi2,202465,Where is the milk?,bedroom,bedroom,True,False,True,False,True,67,120
+1,kivi2,100309,Where is Mary?,office,,False,False,True,True,False,67,160
+1,kivi2,102574,Where is John?,bedroom,bedroom,True,False,True,False,True,68,81
+1,kivi2,101914,Where is John?,kitchen,kitchen,True,False,True,False,True,68,133
+1,kivi2,101899,Where is Mary?,bedroom,bedroom,True,True,True,False,True,68,106
+1,kivi2,102679,Where is John?,garden,garden,True,False,True,False,True,69,154
+1,kivi2,101449,Where is Daniel?,hallway,,False,False,False,False,True,69,135
+1,kivi2,100189,Where is Sandra?,bathroom,bathroom,True,False,True,False,True,69,111
+1,kivi2,100639,Where is Daniel?,hallway,hallway,True,False,True,False,True,69,94
+1,kivi2,102319,Where is John?,office,office,True,True,True,False,True,69,120
+1,kivi2,101404,Where is Daniel?,bedroom,bedroom,True,True,True,False,True,69,103
+1,kivi2,102214,Where is John?,bathroom,bathroom,True,True,True,False,True,70,88
+1,kivi2,101044,Where is John?,hallway,hallway,True,True,True,False,True,70,103
+1,kivi2,102154,Where is Daniel?,office,,False,False,True,True,False,70,160
+1,kivi2,102379,Where is Sandra?,garden,,False,False,False,False,True,70,50
+2,kivi2,204698,Where is the football?,hallway,,False,False,False,True,True,70,160
+1,kivi2,100204,Where is Daniel?,bathroom,,False,False,True,True,False,70,160
+1,kivi2,100804,Where is Sandra?,bedroom,,False,False,False,False,True,71,124
+1,kivi2,102274,Where is John?,office,,False,False,False,False,True,71,96
+1,kivi2,101509,Where is Daniel?,bathroom,,False,False,False,False,True,72,134
+1,kivi2,101389,Where is John?,bedroom,,False,False,False,False,True,72,106
+1,kivi2,100399,Where is Sandra?,bathroom,,False,False,False,False,True,74,159
+1,kivi2,102742,Where is Daniel?,hallway,hallway,True,True,True,False,True,78,127
+1,kivi2,100687,Where is John?,bathroom,bathroom,True,True,True,False,True,80,81
+1,kivi2,100597,Where is Mary?,bathroom,office,False,False,False,False,True,80,92
+1,kivi2,101377,Where is John?,garden,garden,True,True,True,False,True,81,124
+2,kivi2,203783,Where is the apple?,bedroom,bedroom,True,False,True,False,True,82,97
+1,kivi2,102967,Where is John?,bathroom,bathroom,True,False,True,False,True,82,128
+1,kivi2,101437,Where is John?,garden,garden,True,False,True,False,True,82,141
+3,kivi2,311096,Where was the apple before the bathroom?,hallway,,False,False,True,True,False,82,160
+1,kivi2,102937,Where is Mary?,bedroom,,False,False,False,False,True,83,122
+1,kivi2,102337,Where is John?,bathroom,bathroom,True,True,True,False,True,83,138
+1,kivi2,102232,Where is Sandra?,office,,False,False,False,False,True,83,126
+1,kivi2,102037,Where is Sandra?,hallway,,False,False,False,False,True,83,132
+2,kivi2,204288,Where is the football?,office,kitchen,False,False,False,False,True,83,139
+1,kivi2,102247,Where is John?,office,bathroom,False,False,False,False,True,83,105
+1,kivi2,101332,Where is Mary?,garden,garden,True,False,True,False,True,83,116
+1,kivi2,100492,Where is Mary?,garden,,False,False,False,True,True,84,160
+1,kivi2,101137,Where is Sandra?,bathroom,,False,False,False,False,True,84,139
+1,kivi2,101227,Where is Mary?,garden,,False,False,False,False,True,84,130
+2,kivi2,201472,Where is the milk?,hallway,,False,False,True,True,False,84,160
+1,kivi2,102787,Where is Daniel?,office,,False,False,True,True,False,84,160
+1,kivi2,102832,Where is John?,kitchen,,False,False,False,False,True,85,60
+1,kivi2,101167,Where is Mary?,office,,False,False,True,True,False,85,160
+1,kivi2,101242,Where is Daniel?,hallway,,False,False,False,True,False,85,160
+2,kivi2,202551,Where is the football?,garden,,False,False,True,True,False,86,160
+1,kivi2,100282,Where is Sandra?,bathroom,bathroom,True,True,True,False,True,87,104
+2,kivi2,200327,Where is the football?,kitchen,,False,False,False,True,False,92,160
+2,kivi2,200224,Where is the milk?,office,,False,False,False,True,False,93,160
+1,kivi2,102025,Where is Mary?,kitchen,,False,False,False,False,True,93,60
+2,kivi2,200014,Where is the football?,hallway,hallway,True,False,True,False,True,93,152
+2,kivi2,203655,Where is the football?,garden,,False,False,False,False,True,94,159
+1,kivi2,100555,Where is Sandra?,bedroom,bedroom,True,False,True,False,True,94,138
+2,kivi2,202586,Where is the football?,office,kitchen,False,False,False,False,True,94,154
+1,kivi2,102565,Where is Mary?,bedroom,bedroom,True,False,True,False,True,94,143
+1,kivi2,102370,Where is Sandra?,garden,garden,True,True,True,False,True,94,144
+2,kivi2,201944,Where is the milk?,office,hallway,False,False,False,False,True,94,130
+2,kivi2,205126,Where is the apple?,bedroom,,False,False,True,True,False,94,160
+1,kivi2,100840,Where is John?,bathroom,,False,False,False,False,True,94,60
+2,kivi2,205195,Where is the milk?,hallway,,False,False,False,True,False,95,160
+1,kivi2,102400,Where is Sandra?,office,office,True,False,True,False,True,95,81
+1,kivi2,100225,Where is Mary?,bathroom,bathroom,True,False,True,False,True,95,87
+2,kivi2,205009,Where is the football?,bedroom,bedroom,True,True,True,False,True,95,146
+1,kivi2,102535,Where is John?,kitchen,,False,False,False,False,True,95,154
+1,kivi2,100375,Where is Mary?,bedroom,,False,False,False,False,True,96,50
+1,kivi2,100075,Where is Daniel?,bedroom,,False,False,False,False,True,96,150
+1,kivi2,102865,Where is Sandra?,office,office,True,True,True,False,True,96,159
+2,kivi2,200771,Where is the football?,bedroom,bedroom,True,True,True,False,True,96,111
+1,kivi2,100705,Where is John?,hallway,,False,False,False,False,True,96,139
+1,kivi2,101500,Where is John?,hallway,,False,False,False,False,True,97,50
+1,kivi2,101065,Where is Sandra?,bedroom,kitchen,False,False,False,False,True,97,83
+2,kivi2,201805,Where is the football?,garden,kitchen,False,False,False,False,True,97,148
+1,kivi2,101695,Where is Sandra?,bedroom,,False,False,False,False,True,97,56
+1,kivi2,100450,Where is Daniel?,kitchen,,False,False,False,False,True,97,67
+1,kivi2,100180,Where is Sandra?,hallway,,False,False,False,False,True,97,75
+1,kivi2,102985,Where is Mary?,garden,,False,False,False,False,True,97,66
+2,kivi2,204980,Where is the milk?,kitchen,kitchen,True,True,True,False,True,98,143
+2,kivi2,200656,Where is the milk?,bedroom,,False,False,True,True,False,98,160
+2,kivi2,201906,Where is the apple?,garden,garden,True,False,True,False,True,98,135
+1,kivi2,100240,Where is Daniel?,office,,False,False,True,True,False,98,160
+3,kivi2,309057,Where was the football before the bedroom?,garden,bedroom,False,False,False,False,True,98,115
+1,kivi2,102490,Where is Daniel?,kitchen,,False,False,True,True,False,98,160
+2,kivi2,205156,Where is the football?,hallway,,False,False,True,True,False,98,160
+2,kivi2,204748,Where is the football?,garden,,False,False,True,True,False,98,160
+2,kivi2,202348,Where is the apple?,hallway,bathroom,False,False,False,False,True,99,130
+2,kivi2,203611,Where is the apple?,garden,kitchen,False,False,False,False,True,100,159
+2,kivi2,203855,Where is the football?,bedroom,kitchen,False,False,False,False,True,106,147
+2,kivi2,202220,Where is the milk?,garden,bathroom,False,False,False,False,True,107,148
+2,kivi2,204789,Where is the football?,kitchen,,False,False,False,True,False,109,160
+2,kivi2,204405,Where is the football?,bathroom,,False,False,True,True,False,109,160
+2,kivi2,202170,Where is the football?,garden,garden,True,True,True,False,True,109,155
+2,kivi2,202018,Where is the apple?,kitchen,kitchen,True,False,True,False,True,110,150
+2,kivi2,205277,Where is the football?,garden,,False,False,True,True,False,110,160
+2,kivi2,202278,Where is the apple?,kitchen,,False,False,True,True,False,111,160
+2,kivi2,202143,Where is the apple?,bedroom,,False,False,True,True,False,112,160
+2,kivi2,202391,Where is the milk?,hallway,,False,False,True,True,False,114,160
+2,kivi2,200062,Where is the milk?,garden,,False,False,True,True,False,117,160
+2,kivi2,204551,Where is the football?,kitchen,,False,False,True,True,False,117,160
+2,kivi2,203355,Where is the milk?,bedroom,,False,False,True,True,False,118,160
+2,kivi2,202980,Where is the milk?,kitchen,,False,False,True,True,False,118,160
+2,kivi2,200411,Where is the milk?,hallway,hallway,True,True,True,False,True,118,154
+2,kivi2,200607,Where is the football?,bedroom,,False,False,True,True,False,118,160
+2,kivi2,203500,Where is the football?,garden,,False,False,True,True,False,119,160
+2,kivi2,201617,Where is the football?,office,,False,False,True,True,False,120,160
+2,kivi2,204170,Where is the apple?,kitchen,,False,False,True,True,False,122,160
+2,kivi2,201362,Where is the apple?,hallway,hallway,True,True,True,False,True,122,122
+2,kivi2,204574,Where is the apple?,office,,False,False,False,True,False,127,160
+2,kivi2,205231,Where is the football?,bedroom,,False,False,True,True,False,130,160
+2,kivi2,203881,Where is the apple?,garden,,False,False,True,True,False,130,160
+3,kivi2,306573,Where was the apple before the garden?,hallway,,False,False,True,True,False,131,160
+2,kivi2,201301,Where is the apple?,kitchen,kitchen,True,True,True,False,True,134,113
+3,kivi2,304893,Where was the milk before the garden?,kitchen,,False,False,False,True,False,134,160
+2,kivi2,200912,Where is the football?,office,,False,False,True,True,False,135,160
+2,kivi2,201065,Where is the milk?,office,,False,False,True,True,False,136,160
+2,kivi2,204002,Where is the apple?,bathroom,,False,False,True,True,False,136,160
+2,kivi2,200480,Where is the apple?,kitchen,kitchen,True,False,True,False,True,139,90
+3,kivi2,308460,Where was the apple before the office?,garden,,False,False,False,False,True,142,137
+2,kivi2,200087,Where is the milk?,garden,,False,False,True,True,False,142,160
+2,kivi2,200501,Where is the milk?,kitchen,,False,False,False,True,False,146,160
+2,kivi2,203839,Where is the apple?,office,,False,False,False,True,False,146,160
+2,kivi2,202839,Where is the apple?,office,,False,False,True,True,False,147,160
+2,kivi2,201731,Where is the football?,bathroom,,False,False,True,True,False,148,160
+2,kivi2,203084,Where is the apple?,office,,False,False,True,True,False,148,160
+2,kivi2,202815,Where is the apple?,hallway,,False,False,False,True,False,152,160
+2,kivi2,203217,Where is the milk?,garden,,False,False,True,True,False,153,160
+2,kivi2,203011,Where is the apple?,bedroom,,False,False,True,True,False,154,160
+3,kivi2,309308,Where was the milk before the bathroom?,bedroom,,False,False,True,True,False,155,160
+2,kivi2,203411,Where is the football?,garden,garden,True,False,True,False,True,158,127
+2,kivi2,202105,Where is the apple?,hallway,,False,False,True,True,False,159,160
+2,kivi2,204920,Where is the football?,garden,,False,False,False,False,True,160,145
+2,kivi2,204691,Where is the milk?,hallway,,False,False,True,True,False,160,160
+3,kivi2,301984,Where was the milk before the garden?,kitchen,office,False,False,False,False,True,162,119
+2,kivi2,204820,Where is the apple?,bedroom,,False,False,True,True,False,163,160
+2,kivi2,201170,Where is the apple?,office,kitchen,False,False,False,False,True,163,151
+3,kivi2,305101,Where was the apple before the bathroom?,office,,False,False,False,True,False,166,160
+2,kivi2,201530,Where is the football?,bedroom,,False,False,True,True,False,167,160
+2,kivi2,200700,Where is the football?,bedroom,,False,False,True,True,False,168,160
+2,kivi2,204869,Where is the milk?,garden,,False,False,True,True,False,171,160
+2,kivi2,200386,Where is the apple?,bathroom,garden,False,False,False,False,True,171,133
+2,kivi2,204627,Where is the football?,office,kitchen,False,False,False,False,True,172,74
+2,kivi2,202623,Where is the football?,bathroom,,False,False,True,True,False,174,160
+2,kivi2,201255,Where is the football?,bathroom,,False,False,True,True,False,174,160
+3,kivi2,301749,Where was the football before the kitchen?,hallway,bathroom,False,False,False,False,True,175,91
+2,kivi2,200758,Where is the football?,bathroom,hallway,False,False,False,False,True,175,94
+2,kivi2,200177,Where is the apple?,kitchen,,False,False,True,True,False,175,160
+3,kivi2,311682,Where was the apple before the bathroom?,hallway,,False,False,False,True,False,177,160
+2,kivi2,200810,Where is the apple?,kitchen,,False,False,True,True,False,179,160
+2,kivi2,205263,Where is the apple?,office,kitchen,False,False,False,False,True,179,124
+2,kivi2,203978,Where is the football?,kitchen,,False,False,True,True,False,180,160
+2,kivi2,202662,Where is the apple?,bedroom,,False,False,True,True,False,181,160
+2,kivi2,201979,Where is the football?,bedroom,bedroom,True,True,True,False,True,183,106
+2,kivi2,200311,Where is the milk?,kitchen,,False,False,True,True,False,185,160
+2,kivi2,201590,Where is the milk?,hallway,,False,False,True,True,False,189,160
+3,kivi2,305935,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,191,78
+3,kivi2,307254,Where was the milk before the kitchen?,bedroom,,False,False,True,True,False,193,160
+3,kivi2,312915,Where was the football before the hallway?,bedroom,,False,False,False,True,False,193,160
+3,kivi2,308399,Where was the milk before the bedroom?,garden,,False,False,False,True,False,194,160
+3,kivi2,312345,Where was the milk before the hallway?,bathroom,,False,False,True,True,False,195,160
+2,kivi2,204666,Where is the apple?,bedroom,office,False,False,False,False,True,200,85
+3,kivi2,312033,Where was the football before the kitchen?,bedroom,bedroom,True,False,True,False,True,201,134
+3,kivi2,309618,Where was the apple before the bedroom?,office,hallway,False,False,False,False,True,201,73
+3,kivi2,309583,Where was the football before the garden?,bathroom,office,False,False,False,False,True,208,117
+2,kivi2,203336,Where is the apple?,garden,,False,False,True,True,False,210,160
+2,kivi2,203596,Where is the football?,garden,kitchen,False,False,False,False,True,211,77
+3,kivi2,300737,Where was the apple before the bathroom?,bedroom,hallway,False,False,False,False,True,215,80
+3,kivi2,312292,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,215,160
+2,kivi2,205051,Where is the milk?,garden,,False,False,True,True,False,218,160
+3,kivi2,314966,Where was the milk before the hallway?,bathroom,bathroom,True,True,True,False,True,220,86
+3,kivi2,301207,Where was the milk before the office?,hallway,garden,False,False,False,False,True,220,75
+3,kivi2,300470,Where was the apple before the kitchen?,office,garden,False,False,False,False,True,220,105
+3,kivi2,309671,Where was the milk before the kitchen?,bathroom,,False,False,False,False,True,230,119
+3,kivi2,307818,Where was the football before the hallway?,garden,,False,False,True,True,False,230,160
+3,kivi2,305138,Where was the milk before the bedroom?,garden,,False,False,True,True,False,231,160
+2,kivi2,200212,Where is the milk?,bedroom,,False,False,True,True,False,232,160
+3,kivi2,304153,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,238,160
+3,kivi2,303453,Where was the milk before the garden?,bedroom,bedroom,True,True,True,False,True,242,72
+3,kivi2,309957,Where was the milk before the office?,bedroom,hallway,False,False,False,False,True,245,76
+2,kivi2,204146,Where is the football?,bedroom,,False,False,True,True,False,246,160
+3,kivi2,303970,Where was the apple before the hallway?,bathroom,kitchen,False,False,False,False,True,250,87
+3,kivi2,300189,Where was the apple before the bedroom?,garden,,False,False,True,True,False,255,160
+3,kivi2,305458,Where was the milk before the hallway?,bedroom,hallway,False,False,False,False,True,262,126
+3,kivi2,308581,Where was the football before the bathroom?,office,bathroom,False,False,False,False,True,263,86
+3,kivi2,306732,Where was the football before the office?,kitchen,office,False,False,False,False,True,265,112
+3,kivi2,300042,Where was the apple before the hallway?,office,,False,False,False,True,False,269,160
+3,kivi2,310135,Where was the apple before the bedroom?,hallway,,False,False,True,True,False,273,160
+3,kivi2,314137,Where was the milk before the garden?,hallway,,False,False,True,True,False,276,160
+3,kivi2,311165,Where was the milk before the bathroom?,office,,False,False,False,True,False,277,160
+3,kivi2,301903,Where was the apple before the kitchen?,garden,,False,False,True,True,False,278,160
+3,kivi2,307082,Where was the milk before the garden?,kitchen,kitchen,True,True,True,False,True,281,106
+3,kivi2,315338,Where was the football before the office?,bedroom,,False,False,True,True,False,281,160
+2,kivi2,204464,Where is the apple?,garden,garden,True,True,True,False,True,283,71
+3,kivi2,309754,Where was the football before the bedroom?,kitchen,,False,False,False,True,False,288,160
+3,kivi2,312743,Where was the milk before the garden?,hallway,,False,False,False,True,False,291,160
+3,kivi2,308356,Where was the football before the bedroom?,garden,bedroom,False,False,False,False,True,291,159
+3,kivi2,313726,Where was the milk before the hallway?,bathroom,garden,False,False,False,False,True,297,80
+3,kivi2,307889,Where was the apple before the bedroom?,office,,False,False,True,True,False,298,160
+3,kivi2,310377,Where was the apple before the office?,kitchen,,False,False,True,True,False,300,160
+3,kivi2,300321,Where was the football before the garden?,hallway,,False,False,True,True,False,300,160
+3,kivi2,306081,Where was the milk before the bedroom?,office,garden,False,False,False,False,True,301,154
+3,kivi2,302263,Where was the football before the hallway?,garden,,False,False,True,True,False,303,160
+3,kivi2,301532,Where was the milk before the bedroom?,bathroom,bathroom,True,True,True,False,True,303,113
+3,kivi2,306692,Where was the apple before the garden?,kitchen,kitchen,True,True,True,False,True,312,139
+3,kivi2,311439,Where was the apple before the hallway?,bedroom,,False,False,True,True,False,312,160
+3,kivi2,302587,Where was the milk before the office?,bathroom,kitchen,False,False,False,False,True,314,138
+3,kivi2,310254,Where was the milk before the bathroom?,garden,,False,False,False,True,False,314,160
+3,kivi2,303234,Where was the football before the kitchen?,hallway,bedroom,False,False,False,False,True,314,106
+3,kivi2,312676,Where was the apple before the bedroom?,hallway,,False,False,False,True,False,316,160
+3,kivi2,302449,Where was the apple before the bathroom?,bedroom,,False,False,True,True,False,321,160
+3,kivi2,315153,Where was the milk before the bedroom?,hallway,kitchen,False,False,False,False,True,324,85
+3,kivi2,300980,Where was the milk before the office?,bathroom,kitchen,False,False,False,False,True,325,147
+3,kivi2,314271,Where was the football before the bedroom?,garden,bedroom,False,False,False,False,True,328,150
+3,kivi2,308842,Where was the milk before the office?,garden,garden,True,True,True,False,True,337,117
+3,kivi2,302981,Where was the apple before the office?,bathroom,,False,False,True,True,False,342,160
+3,kivi2,307941,Where was the apple before the bathroom?,garden,kitchen,False,False,False,False,True,344,148
+3,kivi2,302214,Where was the football before the hallway?,bathroom,,False,False,False,True,False,344,160
+3,kivi2,306290,Where was the milk before the bathroom?,office,kitchen,False,False,False,True,True,365,160
+3,kivi2,301450,Where was the football before the kitchen?,bedroom,,False,False,True,True,False,397,160
+3,kivi2,301090,Where was the apple before the bathroom?,kitchen,,False,False,True,True,False,423,160
+3,kivi2,304118,Where was the football before the hallway?,garden,,False,False,True,True,False,435,160
+3,kivi2,313324,Where was the milk before the bathroom?,hallway,,False,False,True,True,False,471,160
+3,kivi2,305069,Where was the milk before the bedroom?,hallway,hallway,True,True,True,False,True,477,116
+3,kivi2,307739,Where was the apple before the office?,garden,,False,False,True,True,False,485,160
+3,kivi2,300432,Where was the football before the office?,garden,bedroom,False,False,False,False,True,495,141
+3,kivi2,301377,Where was the milk before the bathroom?,garden,bathroom,False,False,False,False,True,495,102
+3,kivi2,300137,Where was the apple before the office?,kitchen,kitchen,True,True,True,False,True,499,134
+3,kivi2,303367,Where was the apple before the bedroom?,hallway,,False,False,True,True,False,508,160
+3,kivi2,307479,Where was the milk before the bedroom?,garden,,False,False,True,True,False,515,160
+3,kivi2,315295,Where was the football before the garden?,hallway,,False,False,False,True,False,527,160
+3,kivi2,308687,Where was the football before the office?,bedroom,,False,False,False,True,False,528,160
+3,kivi2,315668,Where was the apple before the office?,hallway,,False,False,True,True,False,565,160
+3,kivi2,309169,Where was the football before the garden?,bathroom,,False,False,True,True,False,568,160
+3,kivi2,302719,Where was the football before the office?,bathroom,,False,False,True,True,False,580,160
+3,kivi2,306961,Where was the football before the hallway?,garden,bathroom,False,False,False,False,True,584,137
+3,kivi2,311546,Where was the football before the bathroom?,kitchen,,False,False,True,True,False,585,160
+3,kivi2,300572,Where was the apple before the kitchen?,bathroom,,False,False,True,True,False,603,160
+3,kivi2,303653,Where was the football before the bedroom?,garden,bathroom,False,False,False,False,True,632,89
+3,kivi2,304391,Where was the football before the kitchen?,office,kitchen,False,False,False,False,True,637,156
+3,kivi2,309552,Where was the apple before the bathroom?,bedroom,bedroom,True,True,True,False,True,659,139
+3,kivi2,305829,Where was the apple before the bedroom?,bathroom,,False,False,False,True,False,666,160
+3,kivi2,312544,Where was the apple before the garden?,kitchen,bedroom,False,False,False,False,True,680,139
+3,kivi2,314388,Where was the apple before the hallway?,bathroom,,False,False,True,True,False,755,160
+3,kivi2,302396,Where was the milk before the kitchen?,bathroom,bedroom,False,False,False,False,True,782,103
+3,kivi2,300705,Where was the football before the hallway?,bathroom,kitchen,False,False,False,False,True,785,153
+3,kivi2,313931,Where was the football before the bathroom?,hallway,,False,False,True,True,False,788,160
+3,kivi2,310623,Where was the milk before the kitchen?,office,,False,False,False,True,False,824,160
+3,kivi2,304570,Where was the football before the bedroom?,hallway,bathroom,False,False,False,False,True,863,148
+3,kivi2,301675,Where was the milk before the bathroom?,office,kitchen,False,False,False,False,True,891,121
+3,kivi2,306556,Where was the milk before the bathroom?,office,,False,False,False,False,True,950,132
+3,kivi2,315556,Where was the milk before the bedroom?,hallway,kitchen,False,False,False,False,True,1319,122

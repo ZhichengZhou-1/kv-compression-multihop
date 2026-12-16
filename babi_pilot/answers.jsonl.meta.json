@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "gpu": "NVIDIA RTX A5000",
+  "dtype": "torch.bfloat16",
+  "limit": 160,
+  "prompt": "\n\nQuestion: {q}\nThink step by step using the facts above, then give the final answer on the last line as 'Answer: <name>'.",
+  "source": "b96826cc867735fee14999a8d91da39a5561a1f911cecea284f732fdfb647730",
+  "data": "d03a7890fc2e3227b8a3473bb58250ee2b9e8e059e43fd076e6d99f56dd16d34",
+  "code": "33d1d5231a12584f10bb8a2034421b0bbba5a4a0cb25cf9660235617c8891d20",
+  "scoring": "b78e2adf98ad7caf9dedd28b9e473d766f792ecd1c71cf0953e023146105cb9c",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.2.0",
+    "kvpress": "0.5.5"
+  }
+}

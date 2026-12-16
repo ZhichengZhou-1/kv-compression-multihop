@@ -1,0 +1,7 @@
+slurm-*.log
+scoring_review.jsonl
+rerun.jsonl*
+rerun/
+direct/evaluate.py
+direct/items.jsonl
+direct/score.py

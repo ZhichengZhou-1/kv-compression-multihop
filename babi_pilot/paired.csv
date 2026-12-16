@@ -1,0 +1,917 @@
+task,condition,id,outcome,gold,full_location,location,full_answer,answer,full_truncated,truncated
+1,rand0.25,101968,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,rand0.25,102103,right_both,hallway,hallway,hallway,mary is in the hallway,mary is in the hallway,False,False
+1,rand0.25,102583,loss,bathroom,bathroom,,mary is in the bathroom,mary's current location is not specified,False,False
+1,rand0.25,100708,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,rand0.25,101023,right_both,hallway,hallway,hallway,hallway,hallway,False,False
+1,rand0.25,101143,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,rand0.25,100813,right_both,kitchen,kitchen,kitchen,daniel is in the kitchen,kitchen,False,False
+1,rand0.25,100408,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,rand0.25,100618,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,rand0.25,100288,right_both,kitchen,kitchen,kitchen,john is in the kitchen,john is in the kitchen,False,False
+1,rand0.25,101758,gain,bedroom,,bedroom,sandra,sandra is in the bedroom,False,False
+1,rand0.25,102868,right_both,office,office,office,john is in the office,john is in the office,False,False
+1,rand0.25,100138,right_both,kitchen,kitchen,kitchen,mary is in the kitchen,kitchen,False,False
+1,rand0.25,101743,right_both,hallway,hallway,hallway,hallway,john is in the hallway,False,False
+1,rand0.25,102283,right_both,office,office,office,sandra is in the office,sandra is in the office,False,False
+1,rand0.25,100078,right_both,bedroom,bedroom,bedroom,sandra is in the bedroom,sandra is in the bedroom,False,False
+1,rand0.25,100153,wrong_both,bedroom,,,"since the facts do not provide information about john's current location, we cannot definitively determine where john is","john has been to both the hallway and the bedroom, but the current location is not specified",True,False
+1,rand0.25,101548,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,rand0.25,102463,right_both,garden,garden,garden,garden,garden,False,False
+1,rand0.25,101773,right_both,office,office,office,sandra journeyed to the office,office,False,False
+1,rand0.25,100246,right_both,bathroom,bathroom,bathroom,john is in the bathroom,bathroom,False,False
+1,rand0.25,102511,right_both,bathroom,bathroom,bathroom,john is in the bathroom,bathroom,False,False
+1,rand0.25,102886,gain,bathroom,,bathroom,daniel,bathroom,False,False
+1,rand0.25,100471,right_both,garden,garden,garden,daniel is in the garden,garden,False,False
+1,rand0.25,101101,loss,garden,garden,,sandra is in the garden,sandra,False,False
+1,rand0.25,101416,loss,office,office,,mary is in the office,mary,False,False
+1,rand0.25,101671,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+1,rand0.25,102766,loss,hallway,hallway,,mary is in the hallway,mary,False,False
+1,rand0.25,102001,wrong_both,office,,,daniel,daniel,False,False
+1,rand0.25,102646,right_both,hallway,hallway,hallway,daniel is in the hallway,daniel is in the hallway,False,False
+1,rand0.25,101281,right_both,kitchen,kitchen,kitchen,john is in the kitchen,kitchen,False,False
+1,rand0.25,102301,right_both,bathroom,bathroom,bathroom,daniel is in the bathroom,bathroom,False,False
+1,rand0.25,101656,right_both,bathroom,bathroom,bathroom,john is in the bathroom,bathroom,False,False
+1,rand0.25,102796,right_both,office,office,office,office,office,False,False
+1,rand0.25,102901,loss,bathroom,bathroom,office,mary is in the bathroom,office,False,False
+1,rand0.25,100846,gain,garden,,garden,daniel,garden,False,False
+1,rand0.25,102496,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,bathroom,False,False
+1,rand0.25,101941,right_both,hallway,hallway,hallway,sandra is in the hallway,hallway,False,False
+1,rand0.25,101266,loss,hallway,hallway,,sandra is in the hallway,sandra,False,False
+1,rand0.25,100906,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,rand0.25,100309,right_both,office,office,office,office,office,False,False
+1,rand0.25,102574,gain,bedroom,,bedroom,john,john is in the bedroom,False,False
+1,rand0.25,101914,gain,kitchen,,kitchen,john,john is in the kitchen,False,False
+1,rand0.25,101899,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,rand0.25,102679,gain,garden,,garden,"after considering all the facts, the last action that john took was",garden,True,False
+1,rand0.25,101449,right_both,hallway,hallway,hallway,daniel is in the hallway,hallway,False,False
+1,rand0.25,100189,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,bathroom,False,False
+1,rand0.25,100639,right_both,hallway,hallway,hallway,daniel is in the hallway,hallway,False,False
+1,rand0.25,102319,gain,office,,office,after analyzing each fact,office,True,False
+1,rand0.25,101404,right_both,bedroom,bedroom,bedroom,daniel is in the bedroom,daniel is in the bedroom,False,False
+1,rand0.25,102214,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,rand0.25,101044,right_both,hallway,hallway,hallway,john is in the hallway,john is in the hallway,False,False
+1,rand0.25,102154,right_both,office,office,office,daniel is in the office,daniel is in the office,False,False
+1,rand0.25,102379,wrong_both,garden,,,sandra,sandra,False,False
+1,rand0.25,100204,gain,bathroom,,bathroom,daniel,daniel is in the bathroom,False,False
+1,rand0.25,100804,gain,bedroom,,bedroom,sandra,bedroom,False,False
+1,rand0.25,102274,right_both,office,office,office,office,john is in the office,False,False
+1,rand0.25,101509,loss,bathroom,bathroom,,daniel is in the bathroom,daniel,False,False
+1,rand0.25,101389,loss,bedroom,bedroom,office,bedroom,office,False,False
+1,rand0.25,100399,loss,bathroom,bathroom,,sandra is in the bathroom,sandra,False,False
+1,rand0.25,102742,loss,hallway,hallway,,daniel is in the hallway,this fact,False,True
+1,rand0.25,100687,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,rand0.25,100597,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,bathroom,False,False
+1,rand0.25,101377,gain,garden,,garden,john,garden,False,False
+1,rand0.25,102967,right_both,bathroom,bathroom,bathroom,john is in the bathroom,bathroom,False,False
+1,rand0.25,101437,right_both,garden,garden,garden,garden,garden,False,False
+1,rand0.25,102937,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,rand0.25,102337,gain,bathroom,,bathroom,"7. ""sandra journeyed to the hallway."" - this fact is about sandra",john is in the bathroom,True,False
+1,rand0.25,102232,right_both,office,office,office,sandra is in the office,office,False,False
+1,rand0.25,102037,right_both,hallway,hallway,hallway,sandra is in the hallway,sandra is in the hallway,False,False
+1,rand0.25,102247,wrong_both,office,,,john moved from the bathroom,"8. ""john travelled to the office",True,True
+1,rand0.25,101332,loss,garden,garden,,garden,"8. ""daniel moved to the bathroom."" - this",False,True
+1,rand0.25,100492,gain,garden,,garden,8. sandra travelled to the office,mary is in the garden,True,False
+1,rand0.25,101137,wrong_both,bathroom,,,sandra,sandra,False,False
+1,rand0.25,101227,right_both,garden,garden,garden,mary is in the garden,garden,False,False
+1,rand0.25,102787,loss,office,office,,office,"therefore, the final answer",False,True
+1,rand0.25,102832,loss,kitchen,kitchen,,john is in the kitchen,this fact does not affect,False,True
+1,rand0.25,101167,gain,office,,office,"6. ""sandra journeyed to the office."" - this fact",office,True,False
+1,rand0.25,101242,gain,hallway,,hallway,daniel,hallway,False,False
+1,rand0.25,100282,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,bathroom,False,False
+1,rand0.25,102025,right_both,kitchen,kitchen,kitchen,mary is in the kitchen,kitchen,False,False
+1,rand0.25,100555,right_both,bedroom,bedroom,bedroom,bedroom,sandra is in the bedroom,False,False
+1,rand0.25,102565,loss,bedroom,bedroom,bathroom,bedroom,bathroom,False,False
+1,rand0.25,102370,wrong_both,garden,,bedroom,sandra,bedroom,False,False
+1,rand0.25,100840,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,rand0.25,102400,right_both,office,office,office,sandra is in the office,sandra is at the office,False,False
+1,rand0.25,100225,right_both,bathroom,bathroom,bathroom,bathroom,mary is in the bathroom,False,False
+1,rand0.25,102535,wrong_both,kitchen,,,john,john,False,False
+1,rand0.25,100375,gain,bedroom,,bedroom,"therefore, the last known location of mary is the",bedroom,True,False
+1,rand0.25,100075,right_both,bedroom,bedroom,bedroom,daniel is in the bedroom,bedroom,False,False
+1,rand0.25,102865,right_both,office,office,office,sandra is in the office,sandra is in the office,False,False
+1,rand0.25,100705,wrong_both,hallway,,,john is in,john,True,False
+1,rand0.25,101500,gain,hallway,,hallway,john,hallway,False,False
+1,rand0.25,101065,wrong_both,bedroom,,,sandra,last movement of sandra,False,True
+1,rand0.25,101695,gain,bedroom,,bedroom,sandra,sandra is in the bedroom,False,False
+1,rand0.25,100450,gain,kitchen,,kitchen,answer,"kitchen
+
+step-by-step reasoning:
+1. daniel went to the bedroom.
+2. daniel moved to the kitchen.
+3. daniel journeyed to the bedroom.
+4. daniel travelled to the kitchen.
+
+from the facts given, the last movement of daniel is that he travelled to the kitchen. therefore, the final answer is that daniel is in the kitchen",True,False
+1,rand0.25,100180,right_both,hallway,hallway,hallway,hallway,hallway,False,False
+1,rand0.25,102985,right_both,garden,garden,garden,mary is in the garden,mary is in the garden,False,False
+1,rand0.25,100240,right_both,office,office,office,daniel is in the office,daniel is in the office,False,False
+1,rand0.25,102490,loss,kitchen,kitchen,hallway,daniel is in the kitchen,hallway,False,False
+1,kivi4,101968,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi4,102103,right_both,hallway,hallway,hallway,mary is in the hallway,mary is in the hallway,False,False
+1,kivi4,102583,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi4,100708,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,kivi4,101023,right_both,hallway,hallway,hallway,hallway,mary is in the hallway,False,False
+1,kivi4,101143,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,bathroom,False,False
+1,kivi4,100813,right_both,kitchen,kitchen,kitchen,daniel is in the kitchen,daniel is in the kitchen,False,False
+1,kivi4,100408,right_both,bathroom,bathroom,bathroom,bathroom,sandra is in the bathroom,False,False
+1,kivi4,100618,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,kivi4,100288,right_both,kitchen,kitchen,kitchen,john is in the kitchen,john is in the kitchen,False,False
+1,kivi4,101758,wrong_both,bedroom,,,sandra,sandra,False,False
+1,kivi4,102868,right_both,office,office,office,john is in the office,john is in the office,False,False
+1,kivi4,100138,right_both,kitchen,kitchen,kitchen,mary is in the kitchen,mary is in the kitchen,False,False
+1,kivi4,101743,right_both,hallway,hallway,hallway,hallway,john is in the hallway,False,False
+1,kivi4,102283,loss,office,office,,sandra is in the office,sandra,False,False
+1,kivi4,100078,right_both,bedroom,bedroom,bedroom,sandra is in the bedroom,sandra is in the bedroom,False,False
+1,kivi4,100153,wrong_both,bedroom,,,"since the facts do not provide information about john's current location, we cannot definitively determine where john is",facts do not specify john's current location,True,False
+1,kivi4,101548,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi4,102463,right_both,garden,garden,garden,garden,sandra is in the garden,False,False
+1,kivi4,101773,right_both,office,office,office,sandra journeyed to the office,sandra is in the office,False,False
+1,kivi4,100246,right_both,bathroom,bathroom,bathroom,john is in the bathroom,john is in the bathroom,False,False
+1,kivi4,102511,loss,bathroom,bathroom,,john is in the bathroom,john,False,False
+1,kivi4,102886,wrong_both,bathroom,,,daniel,daniel,False,False
+1,kivi4,100471,right_both,garden,garden,garden,daniel is in the garden,daniel is in the garden,False,False
+1,kivi4,101101,loss,garden,garden,,sandra is in the garden,sandra,False,False
+1,kivi4,101416,right_both,office,office,office,mary is in the office,mary is in the office,False,False
+1,kivi4,101671,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+1,kivi4,102766,right_both,hallway,hallway,hallway,mary is in the hallway,mary is in the hallway,False,False
+1,kivi4,102001,wrong_both,office,,,daniel,daniel,False,False
+1,kivi4,102646,right_both,hallway,hallway,hallway,daniel is in the hallway,hallway,False,False
+1,kivi4,101281,right_both,kitchen,kitchen,kitchen,john is in the kitchen,john is in the kitchen,False,False
+1,kivi4,102301,right_both,bathroom,bathroom,bathroom,daniel is in the bathroom,daniel is in the bathroom,False,False
+1,kivi4,101656,right_both,bathroom,bathroom,bathroom,john is in the bathroom,john is in the bathroom,False,False
+1,kivi4,102796,right_both,office,office,office,office,daniel is at the office,False,False
+1,kivi4,102901,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi4,100846,gain,garden,,garden,daniel,daniel is in the garden,False,False
+1,kivi4,102496,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,kivi4,101941,right_both,hallway,hallway,hallway,sandra is in the hallway,sandra is in the hallway,False,False
+1,kivi4,101266,right_both,hallway,hallway,hallway,sandra is in the hallway,sandra is in the hallway,False,False
+1,kivi4,100906,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi4,100309,right_both,office,office,office,office,office,False,False
+1,kivi4,102574,wrong_both,bedroom,,,john,john,False,False
+1,kivi4,101914,gain,kitchen,,kitchen,john,john is in the kitchen,False,False
+1,kivi4,101899,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,kivi4,102679,wrong_both,garden,,,"after considering all the facts, the last action that john took was","after considering all the facts, the",True,True
+1,kivi4,101449,loss,hallway,hallway,,daniel is in the hallway,daniel,False,False
+1,kivi4,100189,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,kivi4,100639,right_both,hallway,hallway,hallway,daniel is in the hallway,daniel is in the hallway,False,False
+1,kivi4,102319,wrong_both,office,,,after analyzing each fact,john,True,False
+1,kivi4,101404,loss,bedroom,bedroom,,daniel is in the bedroom,daniel,False,False
+1,kivi4,102214,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,kivi4,101044,right_both,hallway,hallway,hallway,john is in the hallway,hallway,False,False
+1,kivi4,102154,loss,office,office,,daniel is in the office,daniel,False,False
+1,kivi4,102379,wrong_both,garden,,,sandra,sandra,False,False
+1,kivi4,100204,wrong_both,bathroom,,,daniel,daniel,False,False
+1,kivi4,100804,wrong_both,bedroom,,,sandra,sandra,False,False
+1,kivi4,102274,right_both,office,office,office,office,office,False,False
+1,kivi4,101509,right_both,bathroom,bathroom,bathroom,daniel is in the bathroom,daniel is in the bathroom,False,False
+1,kivi4,101389,right_both,bedroom,bedroom,bedroom,bedroom,john is in the bedroom,False,False
+1,kivi4,100399,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,kivi4,102742,right_both,hallway,hallway,hallway,daniel is in the hallway,daniel is in the hallway,False,False
+1,kivi4,100687,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,kivi4,100597,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi4,101377,wrong_both,garden,,,john,john,False,False
+1,kivi4,102967,right_both,bathroom,bathroom,bathroom,john is in the bathroom,john is in the bathroom,False,False
+1,kivi4,101437,right_both,garden,garden,garden,garden,garden,False,False
+1,kivi4,102937,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,kivi4,102337,wrong_both,bathroom,,,"7. ""sandra journeyed to the hallway."" - this fact is about sandra","7. ""sandra journeyed to the hallway."" - this fact",True,True
+1,kivi4,102232,right_both,office,office,office,sandra is in the office,sandra is in the office,False,False
+1,kivi4,102037,right_both,hallway,hallway,hallway,sandra is in the hallway,hallway,False,False
+1,kivi4,102247,wrong_both,office,,,john moved from the bathroom,john moved from the bathroom,True,True
+1,kivi4,101332,right_both,garden,garden,garden,garden,garden,False,False
+1,kivi4,100492,wrong_both,garden,,,8. sandra travelled to the office,8. sandra travelled to the office,True,True
+1,kivi4,101137,wrong_both,bathroom,,,sandra,sandra,False,False
+1,kivi4,101227,right_both,garden,garden,garden,mary is in the garden,mary is in the garden,False,False
+1,kivi4,102787,right_both,office,office,office,office,daniel is in the office,False,False
+1,kivi4,102832,right_both,kitchen,kitchen,kitchen,john is in the kitchen,john is in the kitchen,False,False
+1,kivi4,101167,gain,office,,office,"6. ""sandra journeyed to the office."" - this fact",mary is at the office,True,False
+1,kivi4,101242,gain,hallway,,hallway,daniel,daniel is in the hallway,False,False
+1,kivi4,100282,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,kivi4,102025,right_both,kitchen,kitchen,kitchen,mary is in the kitchen,mary is in the kitchen,False,False
+1,kivi4,100555,loss,bedroom,bedroom,,bedroom,sandra,False,False
+1,kivi4,102565,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,kivi4,102370,wrong_both,garden,,,sandra,sandra,False,False
+1,kivi4,100840,right_both,bathroom,bathroom,bathroom,bathroom,john is in the bathroom,False,False
+1,kivi4,102400,right_both,office,office,office,sandra is in the office,sandra is at the office,False,False
+1,kivi4,100225,right_both,bathroom,bathroom,bathroom,bathroom,mary is in the bathroom,False,False
+1,kivi4,102535,wrong_both,kitchen,,,john,john,False,False
+1,kivi4,100375,wrong_both,bedroom,,,"therefore, the last known location of mary is the","therefore, the last known location of mary",True,True
+1,kivi4,100075,right_both,bedroom,bedroom,bedroom,daniel is in the bedroom,daniel is in the bedroom,False,False
+1,kivi4,102865,loss,office,office,,sandra is in the office,sandra is in the,False,True
+1,kivi4,100705,gain,hallway,,hallway,john is in,john is in the hallway,True,False
+1,kivi4,101500,wrong_both,hallway,,,john,john,False,False
+1,kivi4,101065,wrong_both,bedroom,,kitchen,sandra,sandra is in the kitchen,False,False
+1,kivi4,101695,wrong_both,bedroom,,garden,sandra,sandra is in the garden,False,False
+1,kivi4,100450,wrong_both,kitchen,,,answer,"therefore, the last fact we have about daniel",True,True
+1,kivi4,100180,right_both,hallway,hallway,hallway,hallway,sandra is in the hallway,False,False
+1,kivi4,102985,right_both,garden,garden,garden,mary is in the garden,mary is in the garden,False,False
+1,kivi4,100240,right_both,office,office,office,daniel is in the office,daniel is in the office,False,False
+1,kivi4,102490,right_both,kitchen,kitchen,kitchen,daniel is in the kitchen,daniel is in the kitchen,False,False
+1,kivi2,101968,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi2,102103,right_both,hallway,hallway,hallway,mary is in the hallway,hallway,False,False
+1,kivi2,102583,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,bathroom,False,False
+1,kivi2,100708,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,kivi2,101023,right_both,hallway,hallway,hallway,hallway,hallway,False,False
+1,kivi2,101143,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,bathroom,False,False
+1,kivi2,100813,right_both,kitchen,kitchen,kitchen,daniel is in the kitchen,kitchen,False,False
+1,kivi2,100408,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,kivi2,100618,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,bathroom,False,False
+1,kivi2,100288,right_both,kitchen,kitchen,kitchen,john is in the kitchen,john is in the kitchen,False,False
+1,kivi2,101758,gain,bedroom,,bedroom,sandra,sandra is in the bedroom,False,False
+1,kivi2,102868,right_both,office,office,office,john is in the office,john is at the office,False,False
+1,kivi2,100138,right_both,kitchen,kitchen,kitchen,mary is in the kitchen,kitchen,False,False
+1,kivi2,101743,right_both,hallway,hallway,hallway,hallway,john is in the hallway,False,False
+1,kivi2,102283,right_both,office,office,office,sandra is in the office,office,False,False
+1,kivi2,100078,right_both,bedroom,bedroom,bedroom,sandra is in the bedroom,sandra is in the bedroom,False,False
+1,kivi2,100153,wrong_both,bedroom,,,"since the facts do not provide information about john's current location, we cannot definitively determine where john is",current location of john cannot be determined from the given information,True,False
+1,kivi2,101548,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,mary is in the bathroom,False,False
+1,kivi2,102463,right_both,garden,garden,garden,garden,garden,False,False
+1,kivi2,101773,right_both,office,office,office,sandra journeyed to the office,sandra is in the office,False,False
+1,kivi2,100246,right_both,bathroom,bathroom,bathroom,john is in the bathroom,john is in the bathroom,False,False
+1,kivi2,102511,right_both,bathroom,bathroom,bathroom,john is in the bathroom,john is in the bathroom,False,False
+1,kivi2,102886,gain,bathroom,,bathroom,daniel,bathroom,False,False
+1,kivi2,100471,loss,garden,garden,,daniel is in the garden,daniel,False,False
+1,kivi2,101101,loss,garden,garden,,sandra is in the garden,sandra,False,False
+1,kivi2,101416,right_both,office,office,office,mary is in the office,office,False,False
+1,kivi2,101671,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+1,kivi2,102766,right_both,hallway,hallway,hallway,mary is in the hallway,mary is in the hallway,False,False
+1,kivi2,102001,wrong_both,office,,,daniel,daniel,False,False
+1,kivi2,102646,right_both,hallway,hallway,hallway,daniel is in the hallway,hallway,False,False
+1,kivi2,101281,loss,kitchen,kitchen,,john is in the kitchen,john,False,False
+1,kivi2,102301,right_both,bathroom,bathroom,bathroom,daniel is in the bathroom,daniel is in the bathroom,False,False
+1,kivi2,101656,loss,bathroom,bathroom,,john is in the bathroom,john,False,False
+1,kivi2,102796,right_both,office,office,office,office,daniel is at the office,False,False
+1,kivi2,102901,right_both,bathroom,bathroom,bathroom,mary is in the bathroom,bathroom,False,False
+1,kivi2,100846,gain,garden,,garden,daniel,daniel is in the garden,False,False
+1,kivi2,102496,loss,bathroom,bathroom,,sandra is in the bathroom,sandra,False,False
+1,kivi2,101941,loss,hallway,hallway,,sandra is in the hallway,sandra,False,False
+1,kivi2,101266,right_both,hallway,hallway,hallway,sandra is in the hallway,sandra is in the hallway,False,False
+1,kivi2,100906,loss,bathroom,bathroom,,mary is in the bathroom,mary,False,False
+1,kivi2,100309,loss,office,office,,office,"after considering all the facts, we can conclude that mary is in",False,True
+1,kivi2,102574,gain,bedroom,,bedroom,john,john is in the bedroom,False,False
+1,kivi2,101914,gain,kitchen,,kitchen,john,john is in the kitchen,False,False
+1,kivi2,101899,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+1,kivi2,102679,gain,garden,,garden,"after considering all the facts, the last action that john took was",john is in the garden,True,False
+1,kivi2,101449,loss,hallway,hallway,,daniel is in the hallway,daniel,False,False
+1,kivi2,100189,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,sandra is in the bathroom,False,False
+1,kivi2,100639,right_both,hallway,hallway,hallway,daniel is in the hallway,daniel is in the hallway,False,False
+1,kivi2,102319,gain,office,,office,after analyzing each fact,office,True,False
+1,kivi2,101404,right_both,bedroom,bedroom,bedroom,daniel is in the bedroom,bedroom,False,False
+1,kivi2,102214,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,kivi2,101044,right_both,hallway,hallway,hallway,john is in the hallway,hallway,False,False
+1,kivi2,102154,loss,office,office,,daniel is in the office,"based on the sequence of events, the last known location of daniel is the office",False,True
+1,kivi2,102379,wrong_both,garden,,,sandra,sandra,False,False
+1,kivi2,100204,wrong_both,bathroom,,,daniel,"from the facts, we can see that daniel moved from the",False,True
+1,kivi2,100804,wrong_both,bedroom,,,sandra,sandra,False,False
+1,kivi2,102274,loss,office,office,,office,john,False,False
+1,kivi2,101509,loss,bathroom,bathroom,,daniel is in the bathroom,daniel,False,False
+1,kivi2,101389,loss,bedroom,bedroom,,bedroom,john,False,False
+1,kivi2,100399,loss,bathroom,bathroom,,sandra is in the bathroom,sandra,False,False
+1,kivi2,102742,right_both,hallway,hallway,hallway,daniel is in the hallway,hallway,False,False
+1,kivi2,100687,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+1,kivi2,100597,loss,bathroom,bathroom,office,mary is in the bathroom,mary is in the office,False,False
+1,kivi2,101377,gain,garden,,garden,john,garden,False,False
+1,kivi2,102967,right_both,bathroom,bathroom,bathroom,john is in the bathroom,john is in the bathroom,False,False
+1,kivi2,101437,right_both,garden,garden,garden,garden,john is in the garden,False,False
+1,kivi2,102937,loss,bedroom,bedroom,,bedroom,mary,False,False
+1,kivi2,102337,gain,bathroom,,bathroom,"7. ""sandra journeyed to the hallway."" - this fact is about sandra",bathroom,True,False
+1,kivi2,102232,loss,office,office,,sandra is in the office,sandra,False,False
+1,kivi2,102037,loss,hallway,hallway,,sandra is in the hallway,sandra,False,False
+1,kivi2,102247,wrong_both,office,,bathroom,john moved from the bathroom,bathroom,True,False
+1,kivi2,101332,right_both,garden,garden,garden,garden,mary is in the garden,False,False
+1,kivi2,100492,wrong_both,garden,,,8. sandra travelled to the office,,True,True
+1,kivi2,101137,wrong_both,bathroom,,,sandra,sandra,False,False
+1,kivi2,101227,loss,garden,garden,,mary is in the garden,mary,False,False
+1,kivi2,102787,loss,office,office,,office,7. **mary went back to the garden,False,True
+1,kivi2,102832,loss,kitchen,kitchen,,john is in the kitchen,john,False,False
+1,kivi2,101167,wrong_both,office,,,"6. ""sandra journeyed to the office."" - this fact",mary travelled,True,True
+1,kivi2,101242,wrong_both,hallway,,,daniel,"this is about sandra, so it doesn't",False,True
+1,kivi2,100282,right_both,bathroom,bathroom,bathroom,sandra is in the bathroom,bathroom,False,False
+1,kivi2,102025,loss,kitchen,kitchen,,mary is in the kitchen,mary,False,False
+1,kivi2,100555,right_both,bedroom,bedroom,bedroom,bedroom,sandra is in the bedroom,False,False
+1,kivi2,102565,right_both,bedroom,bedroom,bedroom,bedroom,mary is in the bedroom,False,False
+1,kivi2,102370,gain,garden,,garden,sandra,garden,False,False
+1,kivi2,100840,loss,bathroom,bathroom,,bathroom,john,False,False
+1,kivi2,102400,right_both,office,office,office,sandra is in the office,sandra is in the office,False,False
+1,kivi2,100225,right_both,bathroom,bathroom,bathroom,bathroom,mary is in the bathroom,False,False
+1,kivi2,102535,wrong_both,kitchen,,,john,john,False,False
+1,kivi2,100375,wrong_both,bedroom,,,"therefore, the last known location of mary is the",mary,True,False
+1,kivi2,100075,loss,bedroom,bedroom,,daniel is in the bedroom,daniel,False,False
+1,kivi2,102865,right_both,office,office,office,sandra is in the office,office,False,False
+1,kivi2,100705,wrong_both,hallway,,,john is in,john,True,False
+1,kivi2,101500,wrong_both,hallway,,,john,john,False,False
+1,kivi2,101065,wrong_both,bedroom,,kitchen,sandra,sandra is in the kitchen,False,False
+1,kivi2,101695,wrong_both,bedroom,,,sandra,sandra,False,False
+1,kivi2,100450,wrong_both,kitchen,,,answer,daniel,True,False
+1,kivi2,100180,loss,hallway,hallway,,hallway,sandra,False,False
+1,kivi2,102985,loss,garden,garden,,mary is in the garden,mary,False,False
+1,kivi2,100240,loss,office,office,,daniel is in the office,"8. ""s",False,True
+1,kivi2,102490,loss,kitchen,kitchen,,daniel is in the kitchen,6. **mary went back to the bedroom.** (this fact is about mary,False,True
+2,rand0.25,205172,wrong_both,bedroom,,,location of the football is unknown based on the given information,there,False,False
+2,rand0.25,204305,wrong_both,bedroom,,,location of the football is unknown based on the given information,football's location is unknown,False,False
+2,rand0.25,204095,wrong_both,office,,,"from the facts provided, we know that daniel got the football, but we don't have any information",answer,True,True
+2,rand0.25,203375,wrong_both,garden,office,office,office,apple is at the office,False,False
+2,rand0.25,200244,right_both,bedroom,bedroom,bedroom,bedroom,milk is in the bedroom,False,False
+2,rand0.25,205316,gain,kitchen,bathroom,kitchen,bathroom,kitchen,False,False
+2,rand0.25,202238,wrong_both,bedroom,,,discarded,discarded,False,False
+2,rand0.25,204181,gain,kitchen,,kitchen,"given these facts, we can conclude that the milk was picked up by sandra, but we don't have explicit information about where",sandra's kitchen,True,False
+2,rand0.25,201212,wrong_both,bedroom,,,"4. ""sandra journeyed to the bedroom."" - this fact tells us that sandra went to the",the,True,True
+2,rand0.25,201006,right_both,garden,garden,garden,garden,garden,False,False
+2,rand0.25,202465,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+2,rand0.25,204698,right_both,hallway,hallway,hallway,hallway,football is in the hallway,False,False
+2,rand0.25,203783,wrong_both,bedroom,,,discarded,apple is discarded,False,False
+2,rand0.25,204288,wrong_both,office,kitchen,,kitchen,"football is in the location where sandra left it, which is not specified in the last fact. however, based on the",False,True
+2,rand0.25,201472,gain,hallway,,hallway,location,hallway,True,False
+2,rand0.25,202551,wrong_both,garden,bathroom,bathroom,bathroom,football is in the bathroom,True,False
+2,rand0.25,200327,wrong_both,kitchen,,garden,"from the facts, we can see that john picked up the football in the garden and then dropped it there. therefore, the football is",football is in the garden,True,False
+2,rand0.25,200224,wrong_both,office,,,10. john left the milk. (this means john left the milk somewhere,"7. ""mary went back to the garden."" - this fact is not relevant to the question about",True,True
+2,rand0.25,200014,wrong_both,hallway,,,9. john went to the kitchen. (no mention,"8. ""sandra travelled to",True,True
+2,rand0.25,203655,gain,garden,,garden,"since mary put down the football, and there is no further mention of her or anyone else moving the football, the football must be in",football is in the garden,True,False
+2,rand0.25,202586,wrong_both,office,,kitchen,"based on the facts, the football was picked up by mary in the kitchen",kitchen,True,False
+2,rand0.25,201944,wrong_both,office,hallway,hallway,hallway,hallway,False,False
+2,rand0.25,205126,wrong_both,bedroom,,,"from the facts, we can see that daniel took the apple ""there"" (which we don't know where ""there"" is yet), and then later discarded the apple. the last action involving the apple","from the facts, we can deduce that daniel had the apple, discarded it, and then moved to the bathroom. therefore, the apple is likely in",True,True
+2,rand0.25,205195,wrong_both,hallway,,,"given the facts provided, we don't have a clear sequence of where the milk was dropped or taken. however, we can infer that the last action involving the milk was ""john took the milk there,"" but we don't know the destination of ""there",6. **daniel travelled to the garden,True,True
+2,rand0.25,205009,gain,bedroom,,bedroom,"6. ""sandra travelled to the bedroom."" - sandra's actions are not relevant to the football's location",bedroom,True,False
+2,rand0.25,200771,wrong_both,bedroom,,,"from the facts, we can conclude that sandra discarded the football in the kitchen",8. mary went back to the hallway,True,True
+2,rand0.25,201805,gain,garden,kitchen,garden,kitchen,garden,False,False
+2,rand0.25,204980,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+2,rand0.25,200656,wrong_both,bedroom,,,"from fact 6, we can see that mary grabbed the milk there. the ""there"" in this context refers to the location where mary grabbed the milk, which is not explicitly named in the facts. however, since no other location is mentioned in connection with the milk, we can infer that","6. ""john journeyed to the bedroom."" - this fact is about john and doesn't affect the location of the milk",True,True
+2,rand0.25,201906,loss,garden,garden,,garden,discarded,False,False
+2,rand0.25,205156,wrong_both,hallway,,,"7. ""john journey","7. ""sandra took the football there."" - this fact is about sandra and",True,True
+2,rand0.25,204748,wrong_both,garden,,,9. john,6. **s,True,True
+2,rand0.25,202348,wrong_both,hallway,bathroom,,bathroom,this fact tells us sandra's journey but does not mention the,False,True
+2,rand0.25,203611,wrong_both,garden,,,"from the sequence of events, we can see that daniel took the apple to the kitchen in step 7. the fact that sandra later went back to the kitchen does not change the location of the apple, as there is no mention of her taking",8. **sandra,True,True
+2,rand0.25,203855,wrong_both,bedroom,,,daniel,"since the last fact we have about the football is that daniel put it down but didn't specify where, and he journeyed to the kitchen, we can infer that the football is",True,True
+2,rand0.25,202220,wrong_both,garden,bathroom,,bathroom,"fact 10 states: ""john moved to the garden",False,True
+2,rand0.25,204789,wrong_both,kitchen,garden,garden,garden,garden,False,False
+2,rand0.25,204405,wrong_both,bathroom,,,12,"7. ""mary journeyed to the hallway."" - this doesn",True,True
+2,rand0.25,202170,gain,garden,,garden,based on the sequence,garden,True,False
+2,rand0.25,202018,loss,kitchen,kitchen,,kitchen,"this fact is about the milk, so it doesn't affect the apple's location",False,True
+2,rand0.25,205277,wrong_both,garden,,,,"from these steps, we can see that daniel picked up the football in the bathroom and then put it down in the garden. there is no mention of anyone else moving the football after daniel put",True,True
+2,rand0.25,202278,wrong_both,kitchen,,,since the only place where john,,True,True
+2,rand0.25,202143,wrong_both,bedroom,,,"therefore, the apple is in","therefore, the apple",True,True
+2,rand0.25,202391,wrong_both,hallway,,,sandra's location: bathroom,milk is in,True,True
+2,rand0.25,200062,wrong_both,garden,,,daniel picked up the milk in the kitchen (fact 7,"8. ""john moved to the hallway."" - this fact doesn't",True,True
+2,rand0.25,204551,wrong_both,kitchen,,,"from the facts, we can see that john got the football in the hallway and then went back to the kitchen. therefore",15. **daniel went,True,True
+2,rand0.25,203355,wrong_both,bedroom,,,"from the facts, we can see that john put down the milk in the bedroom (fact 11). the fact","from the facts, we can see that john grabbed the milk in the bedroom and put it down there. therefore, the",True,True
+2,rand0.25,202980,wrong_both,kitchen,,,12. daniel grabbed the milk,"from the sequence of events, we can see that daniel initially grabbed the milk in the bathroom (fact 8), then left the",True,True
+2,rand0.25,200411,gain,hallway,,hallway,"from the facts, we can see that mary grabbed the milk in the office (fact 8) and then moved to the hallway (fact",hallway,True,False
+2,rand0.25,200607,wrong_both,bedroom,,,"from the sequence of events, we can see that john picked up the football in the bedroom (fact 13","from the sequence of events, we can see that john is the one who picked up the football, and",True,True
+2,rand0.25,203500,wrong_both,garden,,,john,"from the sequence of events, we can see that the football was initially taken to the office by john, then moved to the garden, and then taken back to the garden by john. no other actions",True,True
+2,rand0.25,201617,gain,office,,office,this means mary is in the office and has discarded the football there,office,True,False
+2,rand0.25,204170,gain,kitchen,,kitchen,"from the sequence of events, we can see that sandra initially picked up the apple in the garden (fact 3). later",apple is in the kitchen,True,False
+2,rand0.25,201362,wrong_both,hallway,,,14,"from the facts, we can see that sandra got the apple in the bathroom (fact 8) and then put down the",True,True
+2,rand0.25,204574,wrong_both,office,,,15. john travelled to the,16. mary went to,True,True
+2,rand0.25,205231,gain,bedroom,,bedroom,8. **mary picked up the football there,bedroom,True,False
+2,rand0.25,203881,wrong_both,garden,,,"this means sandra no longer has the apple, but we","from the facts, we can see",True,True
+2,rand0.25,201301,wrong_both,kitchen,,,14. mary took the apple there,18. mary,True,True
+2,rand0.25,200912,loss,office,office,,office,14,False,True
+2,rand0.25,201065,gain,office,,office,from the sequence,office,True,False
+2,rand0.25,204002,wrong_both,bathroom,,,17. sandra took the,17. john travelled to,True,True
+2,rand0.25,200480,loss,kitchen,kitchen,,kitchen,discarded,False,False
+2,rand0.25,200087,loss,garden,garden,,garden,17. john went to the garden,False,True
+2,rand0.25,200501,loss,kitchen,kitchen,,kitchen,13. mary,False,True
+2,rand0.25,203839,wrong_both,office,,,17. john went,john,True,False
+2,rand0.25,202839,wrong_both,office,,,1,"from the facts, we can see that mary got the apple in the hallway",True,True
+2,rand0.25,201731,wrong_both,bathroom,,,17. mary,17. mary,True,True
+2,rand0.25,203084,wrong_both,office,,bathroom,17. john picked,bathroom,True,False
+2,rand0.25,202815,gain,hallway,garden,hallway,garden,apple is in the hallway,False,False
+2,rand0.25,203217,wrong_both,garden,,,"therefore, the",from the above sequence,True,True
+2,rand0.25,203011,gain,bedroom,,bedroom,17,bedroom,True,False
+2,rand0.25,203411,wrong_both,garden,,,14. **john got,17. sandra went back to the office,True,True
+2,rand0.25,202105,wrong_both,hallway,,bathroom,17. mary got the apple,bathroom,True,False
+2,rand0.25,204920,wrong_both,garden,kitchen,kitchen,kitchen,in the kitchen,False,False
+2,rand0.25,204691,wrong_both,hallway,,,10. sandra took the,"9. ""daniel",True,True
+2,rand0.25,204820,wrong_both,bedroom,,,17. daniel took,17. john took,True,True
+2,rand0.25,201170,wrong_both,office,bedroom,,bedroom,so,False,True
+2,rand0.25,201530,wrong_both,bedroom,,,17,17,True,True
+2,rand0.25,200700,wrong_both,bedroom,,kitchen,9. mary went to the kitchen. (no mention of the football here,football is in the kitchen,True,False
+2,rand0.25,204869,loss,garden,garden,,garden,17. john went to the,False,True
+2,rand0.25,200386,wrong_both,bathroom,garden,,garden,13. **sandra,False,True
+2,rand0.25,204627,right_both,office,office,office,office,office,False,False
+2,rand0.25,202623,wrong_both,bathroom,,,17. sandra,17. sandra,True,True
+2,rand0.25,201255,wrong_both,bathroom,,,discarded,17. daniel put down the apple,False,True
+2,rand0.25,200758,wrong_both,bathroom,hallway,,hallway,football,False,False
+2,rand0.25,200177,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+2,rand0.25,200810,loss,kitchen,kitchen,garden,kitchen,in the garden,False,False
+2,rand0.25,205263,gain,office,kitchen,office,kitchen,office,False,False
+2,rand0.25,203978,wrong_both,kitchen,,,14,with mary,True,False
+2,rand0.25,202662,wrong_both,bedroom,,,7. **john took the apple there,"15. ""mary journeyed to the kitchen",True,True
+2,rand0.25,201979,right_both,bedroom,bedroom,bedroom,bedroom,football is in the bedroom,False,False
+2,rand0.25,200311,wrong_both,kitchen,,,17. daniel,17. john left,True,True
+2,rand0.25,201590,wrong_both,hallway,bathroom,,bathroom,1,False,True
+2,rand0.25,204666,wrong_both,bedroom,,,apple is now on the floor,1,True,True
+2,rand0.25,203336,wrong_both,garden,,,17. sandra journeyed,17. daniel discarded the apple,True,True
+2,rand0.25,203596,wrong_both,garden,,hallway,"from the sequence of events, we can",hallway,True,False
+2,rand0.25,205051,loss,garden,garden,,garden,"from the facts, we can see that sandra initially picked up the milk, then",False,True
+2,rand0.25,200212,wrong_both,bedroom,,,17,"11. ""sandra put",True,True
+2,rand0.25,204146,loss,bedroom,bedroom,,bedroom,14. **john journeyed to,False,True
+2,rand0.25,204464,right_both,garden,garden,garden,garden,garden,False,False
+2,kivi4,205172,wrong_both,bedroom,,,location of the football is unknown based on the given information,since the facts do not provide enough information to determine the football's exact location after,False,True
+2,kivi4,204305,wrong_both,bedroom,,,location of the football is unknown based on the given information,location of the football is unknown based on the given,False,True
+2,kivi4,204095,wrong_both,office,,,"from the facts provided, we know that daniel got the football, but we don't have any information","given these facts, the only information we have about the football is that daniel got it, but we don",True,True
+2,kivi4,203375,wrong_both,garden,office,office,office,office,False,False
+2,kivi4,200244,loss,bedroom,bedroom,bathroom,bedroom,bathroom,False,False
+2,kivi4,205316,gain,kitchen,bathroom,kitchen,bathroom,kitchen,False,False
+2,kivi4,202238,wrong_both,bedroom,,,discarded,discarded,False,False
+2,kivi4,204181,gain,kitchen,,kitchen,"given these facts, we can conclude that the milk was picked up by sandra, but we don't have explicit information about where",kitchen,True,False
+2,kivi4,201212,wrong_both,bedroom,,,"4. ""sandra journeyed to the bedroom."" - this fact tells us that sandra went to the","from the facts provided, we can conclude",True,True
+2,kivi4,201006,loss,garden,garden,,garden,"since daniel left the apple and we have no further information about where he left it, the most logical conclusion is that the apple is left in the garden where daniel last had it",False,True
+2,kivi4,202465,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+2,kivi4,204698,right_both,hallway,hallway,hallway,hallway,hallway,False,False
+2,kivi4,203783,wrong_both,bedroom,,,discarded,discarded,False,False
+2,kivi4,204288,wrong_both,office,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi4,201472,wrong_both,hallway,,,location,"from the facts, we can see that sandra took the milk and put it down somewhere. the key fact here is ""sandra took the milk there"" and ""sandra put down the milk."" these two facts indicate that sandra placed the milk in a location, but we don't know the exact location from the given facts. however, the next fact ""sandra went back to the kitchen",True,True
+2,kivi4,202551,wrong_both,garden,bathroom,,bathroom,since the facts do not specify,True,True
+2,kivi4,200327,wrong_both,kitchen,,garden,"from the facts, we can see that john picked up the football in the garden and then dropped it there. therefore, the football is",garden,True,False
+2,kivi4,200224,wrong_both,office,,,10. john left the milk. (this means john left the milk somewhere,"from the facts, we can deduce that john initially got the milk from the kitchen and put it down",True,True
+2,kivi4,200014,wrong_both,hallway,,,9. john went to the kitchen. (no mention,8. mary went to the garden. (this fact doesn,True,True
+2,kivi4,203655,wrong_both,garden,,,"since mary put down the football, and there is no further mention of her or anyone else moving the football, the football must be in",since the,True,True
+2,kivi4,202586,wrong_both,office,,kitchen,"based on the facts, the football was picked up by mary in the kitchen",kitchen,True,False
+2,kivi4,201944,wrong_both,office,hallway,hallway,hallway,hallway,False,False
+2,kivi4,205126,wrong_both,bedroom,,,"from the facts, we can see that daniel took the apple ""there"" (which we don't know where ""there"" is yet), and then later discarded the apple. the last action involving the apple","from the facts, we can see that daniel took the apple ""there"" (which we don't know where ""there"" is), and then later discarded the apple. the last action involving the apple is",True,True
+2,kivi4,205195,wrong_both,hallway,,,"given the facts provided, we don't have a clear sequence of where the milk was dropped or taken. however, we can infer that the last action involving the milk was ""john took the milk there,"" but we don't know the destination of ""there",this fact is about daniel and,True,True
+2,kivi4,205009,wrong_both,bedroom,,,"6. ""sandra travelled to the bedroom."" - sandra's actions are not relevant to the football's location","6. ""sandra got the apple there",True,True
+2,kivi4,200771,wrong_both,bedroom,,,"from the facts, we can conclude that sandra discarded the football in the kitchen",discarded,True,False
+2,kivi4,201805,wrong_both,garden,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi4,204980,loss,kitchen,kitchen,,kitchen,discarded,False,False
+2,kivi4,200656,wrong_both,bedroom,,,"from fact 6, we can see that mary grabbed the milk there. the ""there"" in this context refers to the location where mary grabbed the milk, which is not explicitly named in the facts. however, since no other location is mentioned in connection with the milk, we can infer that","from fact 6, we can see that mary grabbed the milk there. the ""there"" in this context refers to the location where mary grabbed the milk, which is not explicitly named in the facts. however, since no other location is mentioned in connection with the milk, we can infer that",True,True
+2,kivi4,201906,loss,garden,garden,,garden,10. sandra discarded the apple,False,True
+2,kivi4,205156,wrong_both,hallway,,,"7. ""john journey","6. ""sandra left the football",True,True
+2,kivi4,204748,wrong_both,garden,,,9. john,"8. **john picked up the football there.** (this step is not possible based on the given facts, as the football was discarded in the bedroom and no information suggests it was moved elsewhere. we can assume this step is incorrect",True,True
+2,kivi4,202348,wrong_both,hallway,bathroom,bathroom,bathroom,bathroom,False,False
+2,kivi4,203611,wrong_both,garden,,kitchen,"from the sequence of events, we can see that daniel took the apple to the kitchen in step 7. the fact that sandra later went back to the kitchen does not change the location of the apple, as there is no mention of her taking",kitchen,True,False
+2,kivi4,203855,wrong_both,bedroom,,kitchen,daniel,kitchen,True,False
+2,kivi4,202220,wrong_both,garden,bathroom,,bathroom,"from the sequence of events, we can see that john got the milk in the bathroom (fact 8). after that, john moved to the garden (fact 10), but there is no mention of",False,True
+2,kivi4,204789,wrong_both,kitchen,garden,garden,garden,garden,False,False
+2,kivi4,204405,wrong_both,bathroom,,,12,12. sandra moved to,True,True
+2,kivi4,202170,wrong_both,garden,,,based on the sequence,11. john went back,True,True
+2,kivi4,202018,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi4,205277,wrong_both,garden,,,,john is now in the hallway,True,True
+2,kivi4,202278,wrong_both,kitchen,,,since the only place where john,since no other location is specified,True,True
+2,kivi4,202143,wrong_both,bedroom,,,"therefore, the apple is in","therefore, the apple is in",True,True
+2,kivi4,202391,wrong_both,hallway,,,sandra's location: bathroom,7. **sandra journeyed to the hallway.** - sandra is in the hallway with the milk,True,True
+2,kivi4,200062,wrong_both,garden,,,daniel picked up the milk in the kitchen (fact 7,"6. ""mary went back to the kitchen."" - this fact is about mary's movement but doesn",True,True
+2,kivi4,204551,wrong_both,kitchen,,,"from the facts, we can see that john got the football in the hallway and then went back to the kitchen. therefore","from the facts, we can see that john got the football in the hallway and then went back to the kitchen. therefore",True,True
+2,kivi4,203355,wrong_both,bedroom,,,"from the facts, we can see that john put down the milk in the bedroom (fact 11). the fact",14. **mary went back,True,True
+2,kivi4,202980,wrong_both,kitchen,,,12. daniel grabbed the milk,"12. daniel grabbed the milk there (implies daniel got the milk back, but we don't know",True,True
+2,kivi4,200411,wrong_both,hallway,,,"from the facts, we can see that mary grabbed the milk in the office (fact 8) and then moved to the hallway (fact",10,True,True
+2,kivi4,200607,wrong_both,bedroom,,,"from the sequence of events, we can see that john picked up the football in the bedroom (fact 13","from the facts, we can see that john picked up the football in the bedroom and then dropped it there. therefore",True,True
+2,kivi4,203500,wrong_both,garden,,,john,14. **sandra,True,True
+2,kivi4,201617,wrong_both,office,,,this means mary is in the office and has discarded the football there,"based on the sequence of events, the football is in the",True,True
+2,kivi4,204170,wrong_both,kitchen,,,"from the sequence of events, we can see that sandra initially picked up the apple in the garden (fact 3). later","from the sequence of events, we can see that sandra initially picked up the apple in the garden. later, sandra discarded the",True,True
+2,kivi4,201362,wrong_both,hallway,,,14,"from the facts, we can",True,True
+2,kivi4,204574,wrong_both,office,,,15. john travelled to the,"from the facts, we can see that daniel",True,True
+2,kivi4,205231,wrong_both,bedroom,,,8. **mary picked up the football there,8,True,True
+2,kivi4,203881,wrong_both,garden,,,"this means sandra no longer has the apple, but we",16. mary,True,True
+2,kivi4,201301,wrong_both,kitchen,,,14. mary took the apple there,14. mary took the apple there,True,True
+2,kivi4,200912,right_both,office,office,office,office,office,False,False
+2,kivi4,201065,wrong_both,office,,,from the sequence,from the sequence,True,True
+2,kivi4,204002,wrong_both,bathroom,,,17. sandra took the,17. sandra took the,True,True
+2,kivi4,200480,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi4,200087,right_both,garden,garden,garden,garden,garden,False,False
+2,kivi4,200501,loss,kitchen,kitchen,,kitchen,dropped,False,False
+2,kivi4,203839,wrong_both,office,,,17. john went,17. john went,True,True
+2,kivi4,202839,wrong_both,office,,,1,1,True,True
+2,kivi4,201731,wrong_both,bathroom,,,17. mary,17. mary,True,True
+2,kivi4,203084,wrong_both,office,,,17. john picked,7. **sandra went back to the bathroom,True,True
+2,kivi4,202815,wrong_both,hallway,garden,garden,garden,garden,False,False
+2,kivi4,203217,wrong_both,garden,,,"therefore, the","since the last action involving the milk is john leaving it in the garden, and there",True,True
+2,kivi4,203011,wrong_both,bedroom,,,17,1,True,True
+2,kivi4,203411,gain,garden,,garden,14. **john got,garden,True,False
+2,kivi4,202105,wrong_both,hallway,,,17. mary got the apple,14,True,True
+2,kivi4,204920,wrong_both,garden,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi4,204691,wrong_both,hallway,,,10. sandra took the,10. sandra took the,True,True
+2,kivi4,204820,wrong_both,bedroom,,,17. daniel took,17. daniel took,True,True
+2,kivi4,201170,wrong_both,office,bedroom,bedroom,bedroom,bedroom,False,True
+2,kivi4,201530,wrong_both,bedroom,,,17,13. **sandra went back to the garden,True,True
+2,kivi4,200700,wrong_both,bedroom,,,9. mary went to the kitchen. (no mention of the football here,9. mary went to the kitchen. (no mention of the football here,True,True
+2,kivi4,204869,right_both,garden,garden,garden,garden,garden,False,False
+2,kivi4,200386,wrong_both,bathroom,garden,,garden,10,False,True
+2,kivi4,204627,loss,office,office,hallway,office,hallway,False,False
+2,kivi4,202623,wrong_both,bathroom,,,17. sandra,17. sandra,True,True
+2,kivi4,201255,gain,bathroom,,bathroom,discarded,bathroom,False,False
+2,kivi4,200758,wrong_both,bathroom,hallway,,hallway,"this means sandra took the football from wherever mary dropped it, which is likely still in",False,True
+2,kivi4,200177,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi4,200810,loss,kitchen,kitchen,,kitchen,on the ground,False,False
+2,kivi4,205263,wrong_both,office,kitchen,,kitchen,"since the last action involving the apple was mary leaving it in the kitchen, the apple must be in the kitchen",False,True
+2,kivi4,203978,wrong_both,kitchen,,,14,"based on the sequence of events, the football was taken",True,True
+2,kivi4,202662,wrong_both,bedroom,,,7. **john took the apple there,14. **mary went to,True,True
+2,kivi4,201979,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+2,kivi4,200311,wrong_both,kitchen,,,17. daniel,17. daniel,True,True
+2,kivi4,201590,wrong_both,hallway,bathroom,bathroom,bathroom,bathroom,False,False
+2,kivi4,204666,wrong_both,bedroom,,,apple is now on the floor,apple is now on the,True,True
+2,kivi4,203336,wrong_both,garden,,,17. sandra journeyed,17. sandra journeyed,True,True
+2,kivi4,203596,wrong_both,garden,,,"from the sequence of events, we can","from the sequence of events, we can see that daniel took the football somewhere, left it, got it back, and then dropped it. however, the exact location where he dropped the football is not specified in the given facts",True,True
+2,kivi4,205051,right_both,garden,garden,garden,garden,garden,False,False
+2,kivi4,200212,wrong_both,bedroom,,,17,16. sandra went back to the bedroom,True,True
+2,kivi4,204146,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+2,kivi4,204464,right_both,garden,garden,garden,garden,garden,False,False
+2,kivi2,205172,wrong_both,bedroom,,,location of the football is unknown based on the given information,"location of the football is ""there",False,False
+2,kivi2,204305,wrong_both,bedroom,,,location of the football is unknown based on the given information,sandra has the football with her,False,False
+2,kivi2,204095,gain,office,,office,"from the facts provided, we know that daniel got the football, but we don't have any information",football is in the office,True,False
+2,kivi2,203375,gain,garden,office,garden,office,garden,False,False
+2,kivi2,200244,loss,bedroom,bedroom,,bedroom,"4. ""mary went back to the bedroom."" - this tells us where mary went after picking up the milk, but it doesn't confirm if she left the milk in the bedroom or",False,True
+2,kivi2,205316,wrong_both,kitchen,bathroom,bathroom,bathroom,football is in the bathroom,False,False
+2,kivi2,202238,wrong_both,bedroom,,,discarded,discarded,False,False
+2,kivi2,204181,gain,kitchen,,kitchen,"given these facts, we can conclude that the milk was picked up by sandra, but we don't have explicit information about where",kitchen,True,False
+2,kivi2,201212,gain,bedroom,,bedroom,"4. ""sandra journeyed to the bedroom."" - this fact tells us that sandra went to the",bedroom,True,False
+2,kivi2,201006,loss,garden,garden,,garden,since daniel left the,False,True
+2,kivi2,202465,right_both,bedroom,bedroom,bedroom,bedroom,milk is in the bedroom,False,False
+2,kivi2,204698,loss,hallway,hallway,,hallway,football is in,False,True
+2,kivi2,203783,gain,bedroom,,bedroom,discarded,in the bedroom,False,False
+2,kivi2,204288,wrong_both,office,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi2,201472,wrong_both,hallway,,,location,"steps 5, 6, and 7 do not mention the milk, so we don't need to consider them for the milk's location",True,True
+2,kivi2,202551,wrong_both,garden,bathroom,,bathroom,"therefore, the football must be",True,True
+2,kivi2,200327,wrong_both,kitchen,,,"from the facts, we can see that john picked up the football in the garden and then dropped it there. therefore, the football is","8. daniel went back to the office (we don't know if he picked up the football, but it's",True,True
+2,kivi2,200224,wrong_both,office,,,10. john left the milk. (this means john left the milk somewhere,7. **john went back to the bedroom.** (this doesn't involve the milk,True,True
+2,kivi2,200014,gain,hallway,,hallway,9. john went to the kitchen. (no mention,football is in the hallway,True,False
+2,kivi2,203655,wrong_both,garden,,,"since mary put down the football, and there is no further mention of her or anyone else moving the football, the football must be in",football is put down,True,False
+2,kivi2,202586,wrong_both,office,,kitchen,"based on the facts, the football was picked up by mary in the kitchen",in the kitchen,True,False
+2,kivi2,201944,wrong_both,office,hallway,hallway,hallway,hallway,False,False
+2,kivi2,205126,wrong_both,bedroom,,,"from the facts, we can see that daniel took the apple ""there"" (which we don't know where ""there"" is yet), and then later discarded the apple. the last action involving the apple",10. daniel moved,True,True
+2,kivi2,205195,wrong_both,hallway,,,"given the facts provided, we don't have a clear sequence of where the milk was dropped or taken. however, we can infer that the last action involving the milk was ""john took the milk there,"" but we don't know the destination of ""there","7. ""john took the milk there."" - this is a bit confusing because john already dropped the",True,True
+2,kivi2,205009,gain,bedroom,,bedroom,"6. ""sandra travelled to the bedroom."" - sandra's actions are not relevant to the football's location",bedroom,True,False
+2,kivi2,200771,gain,bedroom,,bedroom,"from the facts, we can conclude that sandra discarded the football in the kitchen",bedroom,True,False
+2,kivi2,201805,wrong_both,garden,kitchen,kitchen,kitchen,football is in the kitchen,False,False
+2,kivi2,204980,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi2,200656,wrong_both,bedroom,,,"from fact 6, we can see that mary grabbed the milk there. the ""there"" in this context refers to the location where mary grabbed the milk, which is not explicitly named in the facts. however, since no other location is mentioned in connection with the milk, we can infer that","therefore, the milk is in the bedroom",True,True
+2,kivi2,201906,right_both,garden,garden,garden,garden,apple is in the garden,False,False
+2,kivi2,205156,wrong_both,hallway,,,"7. ""john journey",6. **s,True,True
+2,kivi2,204748,wrong_both,garden,,,9. john,"however, the last action involving the football is john picking it up in the",True,True
+2,kivi2,202348,wrong_both,hallway,bathroom,bathroom,bathroom,bathroom,False,False
+2,kivi2,203611,wrong_both,garden,,kitchen,"from the sequence of events, we can see that daniel took the apple to the kitchen in step 7. the fact that sandra later went back to the kitchen does not change the location of the apple, as there is no mention of her taking",kitchen,True,False
+2,kivi2,203855,wrong_both,bedroom,,kitchen,daniel,football is in the kitchen,True,False
+2,kivi2,202220,wrong_both,garden,bathroom,bathroom,bathroom,milk is in the bathroom,False,False
+2,kivi2,204789,wrong_both,kitchen,garden,,garden,"6. ""john picked up the milk there."" - john picked up the milk, but no football is mentioned",False,True
+2,kivi2,204405,wrong_both,bathroom,,,12,11. daniel went,True,True
+2,kivi2,202170,gain,garden,,garden,based on the sequence,garden,True,False
+2,kivi2,202018,right_both,kitchen,kitchen,kitchen,kitchen,in the kitchen,False,False
+2,kivi2,205277,wrong_both,garden,,,,"therefore, the final location",True,True
+2,kivi2,202278,wrong_both,kitchen,,,since the only place where john,answer,True,True
+2,kivi2,202143,wrong_both,bedroom,,,"therefore, the apple is in",from the,True,True
+2,kivi2,202391,wrong_both,hallway,,,sandra's location: bathroom,sandra then picked up the milk and discarded it in the,True,True
+2,kivi2,200062,wrong_both,garden,,,daniel picked up the milk in the kitchen (fact 7,"from the sequence, we",True,True
+2,kivi2,204551,wrong_both,kitchen,,,"from the facts, we can see that john got the football in the hallway and then went back to the kitchen. therefore","from the sequence, we can see that john got the football in the hallway and then went back to the",True,True
+2,kivi2,203355,wrong_both,bedroom,,,"from the facts, we can see that john put down the milk in the bedroom (fact 11). the fact",14. **john left the,True,True
+2,kivi2,202980,wrong_both,kitchen,,,12. daniel grabbed the milk,11. john moved to the garden,True,True
+2,kivi2,200411,gain,hallway,,hallway,"from the facts, we can see that mary grabbed the milk in the office (fact 8) and then moved to the hallway (fact",hallway,True,False
+2,kivi2,200607,wrong_both,bedroom,,,"from the sequence of events, we can see that john picked up the football in the bedroom (fact 13","from the sequence, we can see that john picked up the football in the bedroom and then dropped it in",True,True
+2,kivi2,203500,wrong_both,garden,,,john,14. **s,True,True
+2,kivi2,201617,wrong_both,office,,,this means mary is in the office and has discarded the football there,13. **mary discarded the football there,True,True
+2,kivi2,204170,wrong_both,kitchen,,,"from the sequence of events, we can see that sandra initially picked up the apple in the garden (fact 3). later",sandra then went to the kitchen and discarded the,True,True
+2,kivi2,201362,gain,hallway,,hallway,14,hallway,True,False
+2,kivi2,204574,wrong_both,office,,,15. john travelled to the,8. daniel,True,True
+2,kivi2,205231,wrong_both,bedroom,,,8. **mary picked up the football there,7. **mary picked up the football there.** (mary has the,True,True
+2,kivi2,203881,wrong_both,garden,,,"this means sandra no longer has the apple, but we",16. mary,True,True
+2,kivi2,201301,gain,kitchen,,kitchen,14. mary took the apple there,kitchen,True,False
+2,kivi2,200912,loss,office,office,,office,from the sequence,False,True
+2,kivi2,201065,wrong_both,office,,,from the sequence,"from the sequence, we can see that sandra is the one who",True,True
+2,kivi2,204002,wrong_both,bathroom,,,17. sandra took the,14. (no mention of the apple or where it,True,True
+2,kivi2,200480,right_both,kitchen,kitchen,kitchen,kitchen,apple is in the kitchen,False,False
+2,kivi2,200087,loss,garden,garden,,garden,"from the sequence of events, we can see",False,True
+2,kivi2,200501,loss,kitchen,kitchen,,kitchen,"none of these actions mention the milk again. therefore, based on the sequence of events, the milk is no longer in the possession of anyone and is likely somewhere it was dropped",False,True
+2,kivi2,203839,wrong_both,office,,,17. john went,14. **john,True,True
+2,kivi2,202839,wrong_both,office,,,1,"from the sequence of events, we",True,True
+2,kivi2,201731,wrong_both,bathroom,,,17. mary,17. daniel left,True,True
+2,kivi2,203084,wrong_both,office,,,17. john picked,17. daniel journey,True,True
+2,kivi2,202815,wrong_both,hallway,garden,,garden,13. **john picked up the milk there,False,True
+2,kivi2,203217,wrong_both,garden,,,"therefore, the","from the facts, we can see that john picked up the milk in the garden (fact 2). there are no",True,True
+2,kivi2,203011,wrong_both,bedroom,,,17,17,True,True
+2,kivi2,203411,gain,garden,,garden,14. **john got,football is in the garden,True,False
+2,kivi2,202105,wrong_both,hallway,,,17. mary got the apple,"from the sequence of events, we can see that mary",True,True
+2,kivi2,204920,wrong_both,garden,kitchen,,kitchen,john,False,False
+2,kivi2,204691,wrong_both,hallway,,,10. sandra took the,16. daniel left the milk there,True,True
+2,kivi2,204820,wrong_both,bedroom,,,17. daniel took,17. daniel journey,True,True
+2,kivi2,201170,wrong_both,office,bedroom,kitchen,bedroom,apple is in the kitchen,False,False
+2,kivi2,201530,wrong_both,bedroom,,,17,13. sandra went back to the garden,True,True
+2,kivi2,200700,wrong_both,bedroom,,,9. mary went to the kitchen. (no mention of the football here,17,True,True
+2,kivi2,204869,loss,garden,garden,,garden,daniel got the milk,False,True
+2,kivi2,200386,wrong_both,bathroom,garden,garden,garden,garden,False,False
+2,kivi2,204627,loss,office,office,kitchen,office,kitchen,False,False
+2,kivi2,202623,wrong_both,bathroom,,,17. sandra,17. mary,True,True
+2,kivi2,201255,wrong_both,bathroom,,,discarded,17. daniel,False,True
+2,kivi2,200758,wrong_both,bathroom,hallway,hallway,hallway,hallway,False,False
+2,kivi2,200177,loss,kitchen,kitchen,,kitchen,17. sandra went to the,False,True
+2,kivi2,200810,loss,kitchen,kitchen,,kitchen,14. **sandra went to,False,True
+2,kivi2,205263,wrong_both,office,kitchen,kitchen,kitchen,kitchen,False,False
+2,kivi2,203978,wrong_both,kitchen,,,14,17. john moved,True,True
+2,kivi2,202662,wrong_both,bedroom,,,7. **john took the apple there,17. john went back to,True,True
+2,kivi2,201979,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+2,kivi2,200311,wrong_both,kitchen,,,17. daniel,"therefore, the final location of the milk is the kitchen",True,True
+2,kivi2,201590,wrong_both,hallway,bathroom,,bathroom,1,False,True
+2,kivi2,204666,wrong_both,bedroom,,office,apple is now on the floor,office,True,False
+2,kivi2,203336,wrong_both,garden,,,17. sandra journeyed,17. john went to the,True,True
+2,kivi2,203596,wrong_both,garden,,kitchen,"from the sequence of events, we can",kitchen,True,False
+2,kivi2,205051,loss,garden,garden,,garden,"from the above sequence, we can see that sandra initially picked up the milk",False,True
+2,kivi2,200212,wrong_both,bedroom,,,17,17. sandra,True,True
+2,kivi2,204146,loss,bedroom,bedroom,,bedroom,13. **john went back to the,False,True
+2,kivi2,204464,right_both,garden,garden,garden,garden,garden,False,False
+3,rand0.25,302592,wrong_both,office,,,location x,sandra then,False,True
+3,rand0.25,311096,wrong_both,hallway,,,answer,"therefore, before daniel went to the bathroom, the apple was in the hallway",True,True
+3,rand0.25,309057,loss,garden,garden,bedroom,garden,bedroom,False,False
+3,rand0.25,306573,wrong_both,hallway,,,from the,from,True,True
+3,rand0.25,304893,loss,kitchen,kitchen,hallway,kitchen,hallway,False,False
+3,rand0.25,308460,loss,garden,garden,,garden,sandra,False,False
+3,rand0.25,309308,wrong_both,bedroom,,,"from the sequence of events, we can see that daniel picked up the milk (step 6) and then put it down in the bathroom (step 12). the",daniel's possession,True,False
+3,rand0.25,301984,wrong_both,kitchen,bedroom,bedroom,bedroom,bedroom,False,False
+3,rand0.25,305101,wrong_both,office,garden,,garden,17. sandra went,False,True
+3,rand0.25,301749,wrong_both,hallway,bathroom,,bathroom,19,False,True
+3,rand0.25,311682,gain,hallway,,hallway,1,hallway,True,False
+3,rand0.25,305935,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,rand0.25,307254,loss,bedroom,bedroom,,bedroom,sandra,False,False
+3,rand0.25,312915,wrong_both,bedroom,kitchen,,kitchen,key fact is that mary got the football and then moved to the kitchen,False,True
+3,rand0.25,308399,wrong_both,garden,kitchen,,kitchen,"5. **mary's movements**: mary moved to the garden, mary picked up",False,True
+3,rand0.25,312345,wrong_both,bathroom,,,16. mary picked up the football,17. sandra went to the garden,True,True
+3,rand0.25,312033,loss,bedroom,bedroom,kitchen,bedroom,kitchen,False,False
+3,rand0.25,309618,wrong_both,office,,hallway,16. daniel got the,hallway,True,False
+3,rand0.25,309583,wrong_both,bathroom,,,15,"from the sequence of events, we can see that john got the football in the hallway and then moved to the garden",True,True
+3,rand0.25,300737,wrong_both,bedroom,hallway,hallway,hallway,hallway,False,False
+3,rand0.25,312292,wrong_both,kitchen,,,"3. daniel dropped the apple there. (this ""there"" is not specified, but we know it's not the bathroom yet","from the sequence, we can see that the apple was dropped in the bathroom twice, and each time it was dropped",True,True
+3,rand0.25,314966,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+3,rand0.25,301207,wrong_both,hallway,,office,this,office,True,False
+3,rand0.25,300470,gain,office,garden,office,garden,office,False,False
+3,rand0.25,309671,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,rand0.25,307818,wrong_both,garden,,,17,the,True,True
+3,rand0.25,305138,wrong_both,garden,office,bathroom,office,bathroom,False,False
+3,rand0.25,304153,wrong_both,kitchen,,bedroom,17. sandra,bedroom,True,False
+3,rand0.25,303453,wrong_both,bedroom,,,daniel,with daniel,False,False
+3,rand0.25,309957,wrong_both,bedroom,hallway,hallway,hallway,hallway,False,False
+3,rand0.25,303970,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,rand0.25,300189,wrong_both,garden,,,16. mary went to the,from,True,True
+3,rand0.25,305458,wrong_both,bedroom,,,16. john travelled to the hallway,16. john travelled to,True,True
+3,rand0.25,308581,wrong_both,office,,bedroom,since sandra discarded the football before,bedroom,True,False
+3,rand0.25,306732,wrong_both,kitchen,,,football,"7. ""john journeyed to the bathroom."" - john left the football at the",True,True
+3,rand0.25,300042,wrong_both,office,,,"from the sequence of events, we can deduce that the","8. ""john dropped the apple."" - john dropped the apple in",True,True
+3,rand0.25,310135,right_both,hallway,hallway,hallway,hallway,hallway,False,False
+3,rand0.25,314137,wrong_both,hallway,,,15. john,13. mary travelled to the,True,True
+3,rand0.25,311165,wrong_both,office,,,"6. ""john dropped the milk there."" - this indicates that john dropped","question asks where the milk was before it was in the bathroom. from the sequence, we can see that the milk was dropped in",True,True
+3,rand0.25,301903,wrong_both,garden,,,mary,"from the sequence, we can see that",False,True
+3,rand0.25,307082,right_both,kitchen,kitchen,kitchen,kitchen,milk was in the kitchen before the garden,False,False
+3,rand0.25,315338,wrong_both,bedroom,hallway,,hallway,"9. ""daniel travelled to the garden."" - no mention of the football",False,True
+3,rand0.25,309754,wrong_both,kitchen,,,16. john grabbed the football there,1,True,True
+3,rand0.25,312743,wrong_both,hallway,,,17,16. sandra got the,True,True
+3,rand0.25,308356,wrong_both,garden,,bedroom,"from the sequence of events, we can see that the football was",bedroom,True,False
+3,rand0.25,313726,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,rand0.25,307889,wrong_both,office,garden,,garden,13. **sandra dropped the football,False,True
+3,rand0.25,310377,wrong_both,kitchen,bedroom,,bedroom,8. mary moved to the hallway,False,True
+3,rand0.25,300321,wrong_both,hallway,,,17,17,True,True
+3,rand0.25,306081,wrong_both,office,garden,,garden,"8. ""daniel went to the bedroom."" - daniel took the",False,True
+3,rand0.25,302263,wrong_both,garden,bedroom,bedroom,bedroom,bedroom,False,False
+3,rand0.25,301532,wrong_both,bathroom,,,john,answer,False,True
+3,rand0.25,306692,loss,kitchen,kitchen,,kitchen,"therefore, the apple was in the kitchen",False,True
+3,rand0.25,311439,wrong_both,bedroom,,hallway,mary,hallway,False,False
+3,rand0.25,302587,wrong_both,bathroom,,kitchen,,kitchen,True,False
+3,rand0.25,310254,wrong_both,garden,kitchen,,kitchen,16. daniel went back,False,True
+3,rand0.25,303234,wrong_both,hallway,bedroom,,bedroom,16,False,True
+3,rand0.25,312676,loss,hallway,hallway,,hallway,since the,False,True
+3,rand0.25,302449,wrong_both,bedroom,,,"before discarding, sandra had the apple in step 7","from the sequence of events, we can see that the apple was in the bathroom before john took",True,True
+3,rand0.25,315153,wrong_both,hallway,kitchen,kitchen,kitchen,milk was in the kitchen before the bedroom,False,False
+3,rand0.25,300980,wrong_both,bathroom,,,"from the sequence of events, we can see that sandra initially took the milk, then discarded it, and then got the milk again before traveling to the office. the only time the milk is mentioned in relation to the office is when sandra got the milk and then traveled to the office",18. sandra moved,True,True
+3,rand0.25,314271,wrong_both,garden,,bedroom,14. mary went back,bedroom,True,False
+3,rand0.25,308842,wrong_both,garden,,,"since sandra went back to the office after getting the milk again, and there are no other mentions of her moving the milk between the time she left it and going to the office, we can conclude that the milk was","from the facts, we can see that the milk was dropped in the hallway before sandra went to the office",True,True
+3,rand0.25,302981,loss,bathroom,bathroom,,bathroom,this means sandra moved to the,False,True
+3,rand0.25,307941,wrong_both,garden,kitchen,hallway,kitchen,hallway,False,False
+3,rand0.25,302214,wrong_both,bathroom,,hallway,"however, we need",hallway,True,False
+3,rand0.25,306290,wrong_both,office,,kitchen,"from the sequence of events, we can see that the milk was in the kitchen when john dropped it, and then he moved to the bathroom. therefore, the milk was in the kitchen before it was",kitchen,True,False
+3,rand0.25,301450,wrong_both,bedroom,,,from,15. john put down the football,True,True
+3,rand0.25,301090,wrong_both,kitchen,office,,office,13. **sandra went to the bathroom,False,True
+3,rand0.25,304118,wrong_both,garden,,,17,1,True,True
+3,rand0.25,313324,wrong_both,hallway,,,from the,17. john picked up the milk,True,True
+3,rand0.25,305069,wrong_both,hallway,,,17,"16. ""john travelled to the",True,True
+3,rand0.25,307739,wrong_both,garden,,office,13,office,True,False
+3,rand0.25,300432,wrong_both,garden,,bedroom,last event before sandra dropped the football in the office was,bedroom,True,False
+3,rand0.25,301377,wrong_both,garden,kitchen,,kitchen,13. **sandra grabbed the milk,False,True
+3,rand0.25,300137,wrong_both,kitchen,office,,office,"12. ""mary went to the",False,True
+3,rand0.25,303367,wrong_both,hallway,bathroom,,bathroom,16. sandra travelled to the garden,False,True
+3,rand0.25,307479,wrong_both,garden,,,"9. **john discarded the apple there.** (this ""there"" likely refers to the bedroom, as","6. ""john grabbed the milk there."" - this could be the",True,True
+3,rand0.25,315295,wrong_both,hallway,,,last known location of the football before it was taken to the garden,19,True,True
+3,rand0.25,308687,wrong_both,bedroom,,,,"14. ""s",True,True
+3,rand0.25,315668,wrong_both,hallway,kitchen,,kitchen,19. mary picked up,False,True
+3,rand0.25,309169,wrong_both,bathroom,hallway,,hallway,18. daniel went to,False,True
+3,rand0.25,302719,wrong_both,bathroom,,,17,football was,True,True
+3,rand0.25,306961,wrong_both,garden,,bathroom,from the sequence of events,bathroom,True,False
+3,rand0.25,311546,wrong_both,kitchen,,office,8. daniel took the football,office,True,False
+3,rand0.25,300572,gain,bathroom,,bathroom,"from the sequence of events, we can see that the apple was with mary in the bathroom before she moved to the kitchen and took the apple. however, the question asks where the apple was",bathroom,True,False
+3,rand0.25,303653,wrong_both,garden,bathroom,bathroom,bathroom,bathroom,False,False
+3,rand0.25,304391,wrong_both,office,,bathroom,17. mary,bathroom,True,False
+3,rand0.25,309552,wrong_both,bedroom,,,"since the apple was not mentioned to be in the bathroom until the last step where mary grabbed the football, and",13. **s,True,True
+3,rand0.25,305829,wrong_both,bathroom,,,7. **sandra went to the office,7. **sandra dropped the football there,True,True
+3,rand0.25,312544,wrong_both,kitchen,,,6. **sandra went to,17,True,True
+3,rand0.25,314388,wrong_both,bathroom,garden,bedroom,garden,bedroom,False,False
+3,rand0.25,302396,wrong_both,bathroom,,,16. daniel went to the hallway,17. daniel,True,True
+3,rand0.25,300705,wrong_both,bathroom,,,11. john travelled to the hallway,with john,True,False
+3,rand0.25,313931,gain,hallway,,hallway,11. **s,"hallway
+
+step-by-step reasoning:
+1. sandra took the football.
+2. sandra went back to the hallway.
+3. sandra went to the bathroom.
+4. the football was last with sandra in the hallway before she went to the bathroom.
+
+therefore, the football was in the hallway before sandra went to the bathroom",True,False
+3,rand0.25,310623,loss,office,office,,office,from these,False,True
+3,rand0.25,304570,wrong_both,hallway,,bathroom,17. mary dropped,bathroom,True,False
+3,rand0.25,301675,wrong_both,office,,kitchen,13. **mary journeyed to the hallway,kitchen,True,False
+3,rand0.25,306556,wrong_both,office,,,1,16. daniel went back to the,True,True
+3,rand0.25,315556,gain,hallway,kitchen,hallway,kitchen,hallway,False,False
+3,kivi4,302592,wrong_both,office,,,location x,location x,False,False
+3,kivi4,311096,wrong_both,hallway,,,answer,,True,True
+3,kivi4,309057,right_both,garden,garden,garden,garden,garden,False,False
+3,kivi4,306573,wrong_both,hallway,,,from the,8,True,True
+3,kivi4,304893,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,308460,right_both,garden,garden,garden,garden,garden,False,False
+3,kivi4,309308,wrong_both,bedroom,,,"from the sequence of events, we can see that daniel picked up the milk (step 6) and then put it down in the bathroom (step 12). the",from the,True,True
+3,kivi4,301984,wrong_both,kitchen,bedroom,bedroom,bedroom,bedroom,False,False
+3,kivi4,305101,wrong_both,office,garden,garden,garden,garden,False,False
+3,kivi4,301749,wrong_both,hallway,bathroom,,bathroom,17,False,True
+3,kivi4,311682,wrong_both,hallway,,,1,1,True,True
+3,kivi4,305935,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,307254,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+3,kivi4,312915,wrong_both,bedroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,308399,wrong_both,garden,kitchen,bathroom,kitchen,bathroom,False,False
+3,kivi4,312345,wrong_both,bathroom,,,16. mary picked up the football,"from the sequence of events, we can see that mary got the milk in step 5, which is before she journeyed to the bathroom in step 6. since mary got the milk ""there"" (presumably in the garden, as that's the last place mentioned before getting the milk), and she",True,True
+3,kivi4,312033,right_both,bedroom,bedroom,bedroom,bedroom,bedroom,False,False
+3,kivi4,309618,wrong_both,office,,,16. daniel got the,16. daniel,True,True
+3,kivi4,309583,wrong_both,bathroom,,,15,16. john went back to the bathroom,True,True
+3,kivi4,300737,wrong_both,bedroom,hallway,hallway,hallway,hallway,False,False
+3,kivi4,312292,wrong_both,kitchen,,,"3. daniel dropped the apple there. (this ""there"" is not specified, but we know it's not the bathroom yet",since the apple was first dropped in the bathroom and then daniel went back to the bathroom and dropped it again,True,True
+3,kivi4,314966,loss,bathroom,bathroom,,bathroom,"from the sequence of events, we can see that sandra initially grabbed the milk, but there's no indication that she moved the milk to the hallway. the first time the milk is mentioned in the hallway is when sandra left the milk there. therefore, the milk was in sandra's possession",False,True
+3,kivi4,301207,wrong_both,hallway,,,this,since john moved to the,True,True
+3,kivi4,300470,wrong_both,office,garden,garden,garden,garden,False,False
+3,kivi4,309671,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,307818,wrong_both,garden,,,17,"from the sequence of events, we can see that the football was left in the hallway by daniel in step 12. since we are asked where the football",True,True
+3,kivi4,305138,wrong_both,garden,office,office,office,office,False,False
+3,kivi4,304153,wrong_both,kitchen,,,17. sandra,17,True,True
+3,kivi4,303453,wrong_both,bedroom,,,daniel,daniel,False,False
+3,kivi4,309957,wrong_both,bedroom,hallway,hallway,hallway,hallway,False,False
+3,kivi4,303970,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,300189,wrong_both,garden,,,16. mary went to the,15. mary went to the bedroom and picked up the football,True,True
+3,kivi4,305458,wrong_both,bedroom,,hallway,16. john travelled to the hallway,hallway,True,False
+3,kivi4,308581,wrong_both,office,,bedroom,since sandra discarded the football before,bedroom,True,False
+3,kivi4,306732,wrong_both,kitchen,,,football,"daniel is now in the hallway, and the",True,True
+3,kivi4,300042,wrong_both,office,,,"from the sequence of events, we can deduce that the","from the sequence of events, we can see that the apple was",True,True
+3,kivi4,310135,right_both,hallway,hallway,hallway,hallway,sandra (in the hallway,False,False
+3,kivi4,314137,wrong_both,hallway,,,15. john,13. john moved to the,True,True
+3,kivi4,311165,wrong_both,office,,,"6. ""john dropped the milk there."" - this indicates that john dropped",6,True,True
+3,kivi4,301903,wrong_both,garden,,,mary,mary,False,False
+3,kivi4,307082,loss,kitchen,kitchen,bathroom,kitchen,bathroom,False,False
+3,kivi4,315338,wrong_both,bedroom,hallway,kitchen,hallway,kitchen,False,False
+3,kivi4,309754,wrong_both,kitchen,,,16. john grabbed the football there,16. john grabbed the football there,True,True
+3,kivi4,312743,wrong_both,hallway,,kitchen,17,kitchen,True,False
+3,kivi4,308356,wrong_both,garden,,,"from the sequence of events, we can see that the football was","from the sequence of events, we can see that the football was in the bathroom before john took it to the",True,True
+3,kivi4,313726,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,307889,wrong_both,office,garden,bathroom,garden,bathroom,False,False
+3,kivi4,310377,wrong_both,kitchen,bedroom,,bedroom,13. **daniel went to the bathroom,False,True
+3,kivi4,300321,wrong_both,hallway,,,17,17,True,True
+3,kivi4,306081,gain,office,garden,office,garden,office,False,False
+3,kivi4,302263,wrong_both,garden,bedroom,,bedroom,11. daniel went,False,True
+3,kivi4,301532,wrong_both,bathroom,,,john,john,False,False
+3,kivi4,306692,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,311439,gain,bedroom,,bedroom,mary,bedroom,False,False
+3,kivi4,302587,wrong_both,bathroom,,hallway,,hallway,True,False
+3,kivi4,310254,wrong_both,garden,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,303234,wrong_both,hallway,bedroom,,bedroom,7,False,True
+3,kivi4,312676,right_both,hallway,hallway,hallway,hallway,hallway,False,False
+3,kivi4,302449,wrong_both,bedroom,,,"before discarding, sandra had the apple in step 7",,True,True
+3,kivi4,315153,wrong_both,hallway,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,300980,wrong_both,bathroom,,,"from the sequence of events, we can see that sandra initially took the milk, then discarded it, and then got the milk again before traveling to the office. the only time the milk is mentioned in relation to the office is when sandra got the milk and then traveled to the office",13. **sandra moved to the office,True,True
+3,kivi4,314271,wrong_both,garden,,,14. mary went back,14. sandra put down the football,True,True
+3,kivi4,308842,wrong_both,garden,,,"since sandra went back to the office after getting the milk again, and there are no other mentions of her moving the milk between the time she left it and going to the office, we can conclude that the milk was",since the milk was,True,True
+3,kivi4,302981,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+3,kivi4,307941,wrong_both,garden,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi4,302214,wrong_both,bathroom,,,"however, we need",last known location of the football,True,True
+3,kivi4,306290,wrong_both,office,,,"from the sequence of events, we can see that the milk was in the kitchen when john dropped it, and then he moved to the bathroom. therefore, the milk was in the kitchen before it was",10. **john,True,True
+3,kivi4,301450,wrong_both,bedroom,,,from,16. john put down the football,True,True
+3,kivi4,301090,wrong_both,kitchen,office,,office,14,False,True
+3,kivi4,304118,wrong_both,garden,,,17,17,True,True
+3,kivi4,313324,wrong_both,hallway,,,from the,"from the sequence of events, we can see that the milk was put down in the bathroom by",True,True
+3,kivi4,305069,wrong_both,hallway,,,17,13. **mary put down the football there,True,True
+3,kivi4,307739,wrong_both,garden,,kitchen,13,kitchen,True,False
+3,kivi4,300432,wrong_both,garden,,,last event before sandra dropped the football in the office was,football was in the bathroom before it was dropped in,True,True
+3,kivi4,301377,wrong_both,garden,kitchen,,kitchen,9,False,True
+3,kivi4,300137,wrong_both,kitchen,office,office,office,office,False,False
+3,kivi4,303367,wrong_both,hallway,bathroom,bathroom,bathroom,bathroom,False,False
+3,kivi4,307479,wrong_both,garden,,,"9. **john discarded the apple there.** (this ""there"" likely refers to the bedroom, as",9,True,True
+3,kivi4,315295,wrong_both,hallway,,kitchen,last known location of the football before it was taken to the garden,kitchen,True,False
+3,kivi4,308687,wrong_both,bedroom,,garden,,garden,True,False
+3,kivi4,315668,wrong_both,hallway,kitchen,,kitchen,13. **mary journeyed to,False,True
+3,kivi4,309169,wrong_both,bathroom,hallway,,hallway,mary,False,False
+3,kivi4,302719,wrong_both,bathroom,,bedroom,17,bedroom,True,False
+3,kivi4,306961,wrong_both,garden,,bathroom,from the sequence of events,bathroom,True,False
+3,kivi4,311546,wrong_both,kitchen,,,8. daniel took the football,13. daniel got,True,True
+3,kivi4,300572,wrong_both,bathroom,,,"from the sequence of events, we can see that the apple was with mary in the bathroom before she moved to the kitchen and took the apple. however, the question asks where the apple was",1,True,True
+3,kivi4,303653,wrong_both,garden,bathroom,,bathroom,"from the sequence of events, we can see that the football was in the bathroom before it was in the bedroom. however, the question asks where the football was before it was in the bedroom, and the last movement of the football to the bedroom was after it was in the bathroom",False,True
+3,kivi4,304391,wrong_both,office,,,17. mary,17. mary,True,True
+3,kivi4,309552,wrong_both,bedroom,,,"since the apple was not mentioned to be in the bathroom until the last step where mary grabbed the football, and",13. **john went back to the kitchen,True,True
+3,kivi4,305829,wrong_both,bathroom,,,7. **sandra went to the office,9. **john put down the apple.** (john is in,True,True
+3,kivi4,312544,wrong_both,kitchen,,,6. **sandra went to,6. **sandra dropped the apple,True,True
+3,kivi4,314388,wrong_both,bathroom,garden,,garden,"from the above steps, we can see that the apple was in the",False,True
+3,kivi4,302396,wrong_both,bathroom,,kitchen,16. daniel went to the hallway,kitchen,True,False
+3,kivi4,300705,wrong_both,bathroom,,,11. john travelled to the hallway,11. **john went to the,True,True
+3,kivi4,313931,gain,hallway,,hallway,11. **s,hallway,True,False
+3,kivi4,310623,loss,office,office,,office,14. **mary picked,False,True
+3,kivi4,304570,wrong_both,hallway,,,17. mary dropped,17,True,True
+3,kivi4,301675,wrong_both,office,,,13. **mary journeyed to the hallway,"from the sequence of events, we can see that the milk was in the kitchen before it was in the bathroom. mary took the milk from the kitchen and then discarded it in the bathroom",True,True
+3,kivi4,306556,wrong_both,office,,,1,16. mary journeyed to the kitchen,True,True
+3,kivi4,315556,wrong_both,hallway,kitchen,,kitchen,1,False,True
+3,kivi2,302592,gain,office,,office,location x,football was in the office before sandra travelled to the bedroom,False,False
+3,kivi2,311096,wrong_both,hallway,,,answer,"5. **john went back to the hallway.** - this fact doesn't mention the apple, so it's not",True,True
+3,kivi2,309057,loss,garden,garden,bedroom,garden,bedroom,False,False
+3,kivi2,306573,wrong_both,hallway,,,from the,from the,True,True
+3,kivi2,304893,loss,kitchen,kitchen,,kitchen,14. **daniel,False,True
+3,kivi2,308460,loss,garden,garden,,garden,with sandra,False,False
+3,kivi2,309308,wrong_both,bedroom,,,"from the sequence of events, we can see that daniel picked up the milk (step 6) and then put it down in the bathroom (step 12). the",1,True,True
+3,kivi2,301984,wrong_both,kitchen,bedroom,office,bedroom,office,False,False
+3,kivi2,305101,wrong_both,office,garden,,garden,14,False,True
+3,kivi2,301749,wrong_both,hallway,bathroom,bathroom,bathroom,bathroom,False,False
+3,kivi2,311682,wrong_both,hallway,,,1,"from the sequence, we can see that the apple was put down in the kitchen before john took it to the bathroom. therefore, the apple was in",True,True
+3,kivi2,305935,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi2,307254,loss,bedroom,bedroom,,bedroom,"since the milk was grabbed by sandra and she went to the bedroom before going back to the kitchen, the milk must have been in the",False,True
+3,kivi2,312915,wrong_both,bedroom,kitchen,,kitchen,1,False,True
+3,kivi2,308399,wrong_both,garden,kitchen,,kitchen,"therefore, before mary",False,True
+3,kivi2,312345,wrong_both,bathroom,,,16. mary picked up the football,"from the sequence, we can see that mary got the milk at some point, but it's not explicitly stated when she put it down. however, we know she journeyed to the hallway after putting down the apple in the bathroom. the last action before mary went to the hallway was her putting down the apple in the bathroom",True,True
+3,kivi2,312033,right_both,bedroom,bedroom,bedroom,bedroom,football was in the bedroom before it was left in the kitchen,False,False
+3,kivi2,309618,wrong_both,office,,hallway,16. daniel got the,hallway,True,False
+3,kivi2,309583,wrong_both,bathroom,,office,15,office,True,False
+3,kivi2,300737,wrong_both,bedroom,hallway,hallway,hallway,hallway,False,False
+3,kivi2,312292,wrong_both,kitchen,,,"3. daniel dropped the apple there. (this ""there"" is not specified, but we know it's not the bathroom yet",12. **s,True,True
+3,kivi2,314966,right_both,bathroom,bathroom,bathroom,bathroom,bathroom,False,False
+3,kivi2,301207,wrong_both,hallway,,garden,this,garden,True,False
+3,kivi2,300470,wrong_both,office,garden,garden,garden,garden,False,False
+3,kivi2,309671,wrong_both,bathroom,kitchen,,kitchen,sandra,False,False
+3,kivi2,307818,wrong_both,garden,,,17,13. **sandra dropped the milk,True,True
+3,kivi2,305138,wrong_both,garden,office,,office,"therefore, the milk was in the garden before mary went to the bedroom",False,True
+3,kivi2,304153,wrong_both,kitchen,,,17. sandra,17,True,True
+3,kivi2,303453,gain,bedroom,,bedroom,daniel,bedroom,False,False
+3,kivi2,309957,wrong_both,bedroom,hallway,hallway,hallway,hallway,False,False
+3,kivi2,303970,wrong_both,bathroom,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi2,300189,wrong_both,garden,,,16. mary went to the,"from the sequence, we can see that the apple was with daniel in the kitchen before mary went to the bedroom. therefore, the apple was in the",True,True
+3,kivi2,305458,wrong_both,bedroom,,hallway,16. john travelled to the hallway,hallway,True,False
+3,kivi2,308581,wrong_both,office,,bathroom,since sandra discarded the football before,bathroom,True,False
+3,kivi2,306732,wrong_both,kitchen,,office,football,football was in the office,True,False
+3,kivi2,300042,wrong_both,office,,,"from the sequence of events, we can deduce that the",this happened after he was in the,True,True
+3,kivi2,310135,loss,hallway,hallway,,hallway,therefore,False,True
+3,kivi2,314137,wrong_both,hallway,,,15. john,john went back to the office (step 17,True,True
+3,kivi2,311165,wrong_both,office,,,"6. ""john dropped the milk there."" - this indicates that john dropped",last event before john went to the bathroom was when he took the milk there. therefore,True,True
+3,kivi2,301903,wrong_both,garden,,,mary,6. **john took the apple,False,True
+3,kivi2,307082,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi2,315338,wrong_both,bedroom,hallway,,hallway,daniel,False,True
+3,kivi2,309754,wrong_both,kitchen,,,16. john grabbed the football there,16. john went to the bedroom,True,True
+3,kivi2,312743,wrong_both,hallway,,,17,9. **sandra went back to the kitchen** (no,True,True
+3,kivi2,308356,wrong_both,garden,,bedroom,"from the sequence of events, we can see that the football was",football was in the bedroom,True,False
+3,kivi2,313726,wrong_both,bathroom,kitchen,garden,kitchen,garden,False,False
+3,kivi2,307889,wrong_both,office,garden,,garden,12,False,True
+3,kivi2,310377,wrong_both,kitchen,bedroom,,bedroom,1,False,True
+3,kivi2,300321,wrong_both,hallway,,,17,10,True,True
+3,kivi2,306081,wrong_both,office,garden,garden,garden,milk was in the garden before it was taken to the bedroom,False,False
+3,kivi2,302263,wrong_both,garden,bedroom,,bedroom,"from the sequence, we can see that the football was dropped in the garden before it",False,True
+3,kivi2,301532,gain,bathroom,,bathroom,john,bathroom,False,False
+3,kivi2,306692,right_both,kitchen,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi2,311439,wrong_both,bedroom,,,mary,mary moved to the hallway,False,True
+3,kivi2,302587,wrong_both,bathroom,,kitchen,,kitchen,True,False
+3,kivi2,310254,wrong_both,garden,kitchen,,kitchen,,False,True
+3,kivi2,303234,wrong_both,hallway,bedroom,bedroom,bedroom,bedroom,False,False
+3,kivi2,312676,loss,hallway,hallway,,hallway,we can see that the apple was moved to the bedroom multiple,False,True
+3,kivi2,302449,wrong_both,bedroom,,,"before discarding, sandra had the apple in step 7",13. **sandra moved to the bathroom,True,True
+3,kivi2,315153,wrong_both,hallway,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi2,300980,wrong_both,bathroom,,kitchen,"from the sequence of events, we can see that sandra initially took the milk, then discarded it, and then got the milk again before traveling to the office. the only time the milk is mentioned in relation to the office is when sandra got the milk and then traveled to the office",kitchen,True,False
+3,kivi2,314271,wrong_both,garden,,bedroom,14. mary went back,bedroom,True,False
+3,kivi2,308842,gain,garden,,garden,"since sandra went back to the office after getting the milk again, and there are no other mentions of her moving the milk between the time she left it and going to the office, we can conclude that the milk was",garden,True,False
+3,kivi2,302981,loss,bathroom,bathroom,,bathroom,12. **sandra picked,False,True
+3,kivi2,307941,wrong_both,garden,kitchen,kitchen,kitchen,kitchen,False,False
+3,kivi2,302214,wrong_both,bathroom,,,"however, we need",15. mary moved,True,True
+3,kivi2,306290,wrong_both,office,,kitchen,"from the sequence of events, we can see that the milk was in the kitchen when john dropped it, and then he moved to the bathroom. therefore, the milk was in the kitchen before it was",milk was in the kitchen before,True,True
+3,kivi2,301450,wrong_both,bedroom,,,from,9. sandra leaves the milk,True,True
+3,kivi2,301090,wrong_both,kitchen,office,,office,14,False,True
+3,kivi2,304118,wrong_both,garden,,,17,"from these steps, we can see that john got the football again, discarded it, and then went back to the hallway. this means the football",True,True
+3,kivi2,313324,wrong_both,hallway,,,from the,16. mary went to the kitchen,True,True
+3,kivi2,305069,gain,hallway,,hallway,17,hallway,True,False
+3,kivi2,307739,wrong_both,garden,,,13,from the sequence,True,True
+3,kivi2,300432,wrong_both,garden,,bedroom,last event before sandra dropped the football in the office was,bedroom,True,False
+3,kivi2,301377,wrong_both,garden,kitchen,bathroom,kitchen,bathroom,False,False
+3,kivi2,300137,gain,kitchen,office,kitchen,office,kitchen,False,False
+3,kivi2,303367,wrong_both,hallway,bathroom,,bathroom,1,False,True
+3,kivi2,307479,wrong_both,garden,,,"9. **john discarded the apple there.** (this ""there"" likely refers to the bedroom, as",5,True,True
+3,kivi2,315295,wrong_both,hallway,,,last known location of the football before it was taken to the garden,"football was discarded by sandra before she moved to the garden. therefore, the football was",True,True
+3,kivi2,308687,wrong_both,bedroom,,,,15. sandra journeyed to,True,True
+3,kivi2,315668,wrong_both,hallway,kitchen,,kitchen,17,False,True
+3,kivi2,309169,wrong_both,bathroom,hallway,,hallway,daniel went to the bathroom,False,True
+3,kivi2,302719,wrong_both,bathroom,,,17,18. sandra went to the,True,True
+3,kivi2,306961,wrong_both,garden,,bathroom,from the sequence of events,bathroom,True,False
+3,kivi2,311546,wrong_both,kitchen,,,8. daniel took the football,11. **sandra picked up the football in the kitchen,True,True
+3,kivi2,300572,wrong_both,bathroom,,,"from the sequence of events, we can see that the apple was with mary in the bathroom before she moved to the kitchen and took the apple. however, the question asks where the apple was",18. sandra went to the garden,True,True
+3,kivi2,303653,wrong_both,garden,bathroom,bathroom,bathroom,bathroom,False,False
+3,kivi2,304391,wrong_both,office,,kitchen,17. mary,kitchen,True,False
+3,kivi2,309552,gain,bedroom,,bedroom,"since the apple was not mentioned to be in the bathroom until the last step where mary grabbed the football, and",bedroom,True,False
+3,kivi2,305829,wrong_both,bathroom,,,7. **sandra went to the office,john got,True,True
+3,kivi2,312544,wrong_both,kitchen,,bedroom,6. **sandra went to,bedroom,True,False
+3,kivi2,314388,wrong_both,bathroom,garden,,garden,16. sandra discarded the milk,False,True
+3,kivi2,302396,wrong_both,bathroom,,bedroom,16. daniel went to the hallway,bedroom,True,False
+3,kivi2,300705,wrong_both,bathroom,,kitchen,11. john travelled to the hallway,kitchen,True,False
+3,kivi2,313931,wrong_both,hallway,,,11. **s,"4. **final location**: ""sandra dropped",True,True
+3,kivi2,310623,loss,office,office,,office,20. john dropped,False,True
+3,kivi2,304570,wrong_both,hallway,,bathroom,17. mary dropped,bathroom,True,False
+3,kivi2,301675,wrong_both,office,,kitchen,13. **mary journeyed to the hallway,kitchen,True,False
+3,kivi2,306556,wrong_both,office,,,1,daniel,True,False
+3,kivi2,315556,wrong_both,hallway,kitchen,kitchen,kitchen,kitchen,False,False
